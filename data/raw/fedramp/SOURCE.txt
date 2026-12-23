@@ -1,0 +1,9 @@
+Exact copies from https://github.com/FedRAMP/marketplace-fedramp-gov-data
+commit deb6dc3d52d8c20e6ffcb85b3b8f42ead963641a (2026-12-23T00:05:34-05:00)
+
+1a6ddb44e526a42b57a26d5b8c719ca6a836347034e9fccd25550c59d0f34976  data.json  last changed 2026-11-16
+c60bd8f0db59d52b70e404b32c0c5920f741e58e9f14c761e569bf3d0ec2940b  fedramp-status-changelog.json  last changed 2026-12-23
+b030e05d87b2c7237c71255a2f19b630fed0c559e71797ad47d900f2cb31afd1  products/FR2633053633.json  last changed 2026-12-22
+
+first_listed/ holds the listing's record from the last version without each AI service and the first version with it.
+Those are extracts, not whole files. Each names the commit it came from.

@@ -1,0 +1,21 @@
+vendor,product,level,date,basis,status
+OpenAI,"Azure OpenAI, sold by Microsoft (commercial cloud)",High,2023-07-26,Added to Microsoft Azure,authorized
+OpenAI,"Azure OpenAI, sold by Microsoft (government cloud)",High,2024-06-05,Added to Azure Government,authorized
+OpenAI,ChatGPT Enterprise and API,Low,2026-01-09,Its own,authorized
+OpenAI,ChatGPT Enterprise and API,Moderate,2026-04-25,"Its own, upgraded",authorized
+Anthropic,Claude models in Amazon Bedrock (GovCloud),High,2025-05-23,Added to AWS GovCloud,authorized
+Anthropic,Claude for Government,High,2025-07-18,Added to Palantir Federal Cloud Service,authorized
+Microsoft Copilot,Copilot Studio (government cloud),High,2024-10-09,Added to Azure Government,authorized
+Microsoft Copilot,Microsoft 365 Copilot (GCC),Moderate,2025-06-16,Added to Microsoft 365 GCC,authorized
+Microsoft Copilot,Microsoft 365 Copilot (GCC High),High,2025-12-09,Added to Microsoft 365 GCC High,authorized
+Google Gemini / Vertex AI,Gemini app and Gemini in Workspace,High,2025-03-28,Added to Google Workspace,authorized
+Google Gemini / Vertex AI,Generative AI on Vertex AI,High,2025-03-28,Added to Google Cloud,authorized
+Google Gemini / Vertex AI,Gemini for Government,Low,2026-01-21,Its own,authorized
+Perplexity,Perplexity Enterprise and API,Low,2026-02-01,Its own,authorized
+Perplexity,Perplexity Enterprise and API,Moderate,2026-10-28,"Its own, upgraded",authorized
+Amazon Bedrock / Q,Amazon Bedrock (US East/West),Moderate,2024-05-14,Added to AWS US East/West,authorized
+Amazon Bedrock / Q,Amazon Bedrock (GovCloud),High,2024-07-24,Added to AWS GovCloud,authorized
+Amazon Bedrock / Q,Amazon Q Business,Moderate,2025-02-28,Added to AWS US East/West,authorized
+Meta Llama,Llama models in Amazon Bedrock (GovCloud),High,2025-05-23,Added to AWS GovCloud,authorized
+xAI Grok,Grok for Government,High,2026-04-10,In process with an agency sponsor. Not authorized.,not authorized
+Anthropic,Claude Enterprise and API,Not set,2026-09-01,Application filed. Not authorized.,not authorized

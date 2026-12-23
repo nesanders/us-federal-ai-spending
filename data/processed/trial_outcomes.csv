@@ -1,0 +1,121 @@
+vendor,agency,outcome,reported_use_in_2025_inventory,first_trial_order,first_paid_contract,latest_paid_end,paid_obligated
+OpenAI,Agency for International Development,"Paid contract ended, no new one found",False,,2024-09-20,2025-02-26,65226.18
+OpenAI,Court Services and Offender Supervision Agency,"Reports use, no contract found",True,,,,0
+OpenAI,Department of Commerce,Started paying after the offer began,True,,2025-09-18,2027-09-29,290412.0
+OpenAI,Department of Defense,Paid before the offer and still paying,False,,2024-11-26,2027-09-23,240713.27000000002
+OpenAI,Department of Education,Started paying after the offer began,False,,2026-09-25,2027-09-30,711000.0
+OpenAI,Department of Energy,"Reports use, no contract found",True,,,,0
+OpenAI,Department of Health and Human Services,"Paid contract ended, no new one found",True,,2025-02-25,2026-02-23,252683.6
+OpenAI,Department of Homeland Security,"Paid contract ended, no new one found",True,,2023-09-07,2024-09-06,50000.0
+OpenAI,Department of Housing and Urban Development,"Reports use, no contract found",True,,,,0
+OpenAI,Department of Justice,"Reports use, no contract found",True,,,,0
+OpenAI,Department of Labor,Started paying after the offer began,True,,2026-09-24,2027-09-29,875000.0
+OpenAI,Department of State,Paid before the offer and still paying,True,,2025-03-13,2027-08-18,46032.0
+OpenAI,Department of Transportation,Paid before the offer and still paying,False,,2024-03-14,2027-10-29,1388111.07
+OpenAI,Department of Veterans Affairs,"Reports use, no contract found",True,,,,0
+OpenAI,Department of the Interior,Started paying after the offer began,True,,2026-11-30,2027-11-30,10000.0
+OpenAI,Department of the Treasury,Paid before the offer and still paying,False,,2024-09-10,2027-09-29,9665096.0
+OpenAI,Election Assistance Commission,"Reports use, no contract found",True,,,,0
+OpenAI,Environmental Protection Agency,"Reports use, no contract found",True,,,,0
+OpenAI,Federal Communications Commission,Trial became a paid contract,True,2026-02-24,2026-10-09,2027-09-30,93333.33
+OpenAI,Federal Energy Regulatory Commission,"Reports use, no contract found",True,,,,0
+OpenAI,Federal Labor Relations Authority,"Reports use, no contract found",True,,,,0
+OpenAI,General Services Administration,Started paying after the offer began,False,,2026-09-29,2027-09-29,1600000.0
+OpenAI,National Aeronautics and Space Administration,Paid before the offer and still paying,True,,2024-07-09,2027-09-17,258000.0
+OpenAI,National Endowment for the Arts,Started paying after the offer began,True,,2026-04-17,2027-04-17,59400.0
+OpenAI,National Endowment for the Humanities,"Reports use, no contract found",True,,,,0
+OpenAI,National Gallery of Art,Paid before the offer and still paying,False,,2024-08-28,2027-08-13,369820.01
+OpenAI,Office of Personnel Management,"Reports use, no contract found",True,,,,0
+OpenAI,Pension Benefit Guaranty Corporation,Started paying after the offer began,False,,2026-09-28,2027-09-29,130000.0
+OpenAI,Securities and Exchange Commission,Started paying after the offer began,False,,2026-11-17,2027-11-17,250000.0
+OpenAI,Small Business Administration,"Reports use, no contract found",True,,,,0
+OpenAI,Social Security Administration,"Reports use, no contract found",True,,,,0
+Anthropic,Commodity Futures Trading Commission,Started paying after the offer began,False,,2026-12-04,2027-11-24,150000.0
+Anthropic,Department of Commerce,Started paying after the offer began,False,,2026-12-01,2027-11-30,238800.0
+Anthropic,Department of Energy,"Bought recently, end date unclear",True,,2026-10-21,2026-10-22,59244.36
+Anthropic,Department of Health and Human Services,Started paying after the offer began,True,,2026-10-27,2027-04-25,9000000.0
+Anthropic,Department of Homeland Security,"Reports use, no contract found",True,,,,0
+Anthropic,Department of Labor,Started paying after the offer began,True,,2026-09-09,2027-09-29,898539.46
+Anthropic,Department of State,"Paid contract ended, no new one found",True,,2026-02-11,2026-03-12,18960.0
+Anthropic,Department of the Interior,"Reports use, no contract found",True,,,,0
+Anthropic,Election Assistance Commission,"Reports use, no contract found",True,,,,0
+Anthropic,Federal Communications Commission,Trial became a paid contract,False,2026-02-23,2026-11-13,2027-11-14,121000.0
+Anthropic,General Services Administration,Started paying after the offer began,True,,2026-11-16,2027-11-15,1000000.0
+Anthropic,National Aeronautics and Space Administration,"Reports use, no contract found",True,,,,0
+Anthropic,National Endowment for the Arts,Started paying after the offer began,False,,2026-10-15,2027-10-14,29760.0
+Anthropic,Smithsonian Institution,"Bought recently, end date unclear",False,,2026-10-09,2026-10-19,114000.0
+Anthropic,Social Security Administration,Started paying after the offer began,False,,2026-12-11,2027-12-10,300000.0
+Google Gemini / Vertex AI,Agency for International Development,"Paid contract ended, no new one found",False,,2024-03-19,2025-02-26,129600.0
+Google Gemini / Vertex AI,Department of Defense,"Paid contract ended, no new one found",False,,2024-12-12,2026-09-29,907072.0
+Google Gemini / Vertex AI,Department of Energy,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Department of Health and Human Services,"Paid contract ended, no new one found",True,,2025-09-30,2026-09-29,1554875.23
+Google Gemini / Vertex AI,Department of Homeland Security,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Department of Justice,Started paying after the offer began,False,,2026-09-14,2027-09-13,465300.0
+Google Gemini / Vertex AI,Department of Labor,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Department of State,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Department of Transportation,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Department of the Interior,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Election Assistance Commission,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Federal Communications Commission,Trial still running,False,2026-03-26,,,0
+Google Gemini / Vertex AI,Federal Labor Relations Authority,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,General Services Administration,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,National Aeronautics and Space Administration,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,National Archives and Records Administration,"Reports use, no contract found",True,,,,0
+Google Gemini / Vertex AI,Small Business Administration,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Court Services and Offender Supervision Agency,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of Agriculture,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of Commerce,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of Defense,Paid before the offer and still paying,False,,2025-08-11,2026-12-28,1462843.9
+Microsoft Copilot,Department of Education,"Paid contract ended, no new one found",False,,2025-05-07,2025-05-30,1532.5
+Microsoft Copilot,Department of Energy,Started paying after the offer began,True,,2026-04-01,2027-04-30,182016.2
+Microsoft Copilot,Department of Health and Human Services,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of Homeland Security,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of Housing and Urban Development,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of Labor,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of Transportation,"Trial ended, no paid contract found",False,2026-04-15,,,0
+Microsoft Copilot,Department of Veterans Affairs,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Department of the Interior,"Paid contract ended, no new one found",True,,2025-03-26,2026-02-28,3473.8
+Microsoft Copilot,Department of the Treasury,"Paid contract ended, no new one found",False,,2025-07-11,2026-05-31,470431.08
+Microsoft Copilot,Election Assistance Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Environmental Protection Agency,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Export-Import Bank of the U.S.,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Federal Communications Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Federal Deposit Insurance Corporation,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Federal Energy Regulatory Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Federal Housing Finance Agency,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Federal Labor Relations Authority,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Federal Trade Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,General Services Administration,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Government Accountability Office,Started paying after the offer began,False,,2026-06-12,2027-06-14,899999.1
+Microsoft Copilot,Morris K. Udall and Stewart L. Udall Foundation,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,National Aeronautics and Space Administration,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,National Endowment for the Arts,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,National Endowment for the Humanities,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,National Indian Gaming Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,National Labor Relations Board,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,National Science Foundation,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,National Transportation Safety Board,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Nuclear Regulatory Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Office of Personnel Management,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Office of Special Counsel,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Pension Benefit Guaranty Corporation,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Securities and Exchange Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Small Business Administration,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Social Security Administration,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Surface Transportation Board,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,Tennessee Valley Authority,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,United States International Trade Commission,"Reports use, no contract found",True,,,,0
+Microsoft Copilot,United States Trade and Development Agency,"Reports use, no contract found",True,,,,0
+Perplexity,Department of Health and Human Services,"Reports use, no contract found",True,,,,0
+Perplexity,Department of Justice,"Reports use, no contract found",True,,,,0
+Perplexity,Department of Labor,"Reports use, no contract found",True,,,,0
+Perplexity,Department of State,"Reports use, no contract found",True,,,,0
+Perplexity,Election Assistance Commission,"Reports use, no contract found",True,,,,0
+Perplexity,General Services Administration,Started paying after the offer began,False,,2026-06-15,2027-06-14,1513750.0
+Perplexity,Small Business Administration,"Reports use, no contract found",True,,,,0
+Perplexity,U.S. International Development Finance Corporation,Started paying after the offer began,False,,2026-06-09,2027-06-07,100000.0
+xAI Grok,Department of Energy,"Reports use, no contract found",True,,,,0
+xAI Grok,Department of Health and Human Services,"Reports use, no contract found",True,,,,0
+xAI Grok,Election Assistance Commission,"Reports use, no contract found",True,,,,0
+xAI Grok,Office of Personnel Management,"Reports use, no contract found",True,,,,0

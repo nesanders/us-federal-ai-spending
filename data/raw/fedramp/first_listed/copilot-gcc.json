@@ -1,0 +1,1343 @@
+{
+ "last_without": {
+  "date": "2025-06-16",
+  "source": "https://github.com/GSA/marketplace-fedramp-gov-data/blob/0a4d0125cada47666394d7b7cdbd2143da2de8d3/data.json",
+  "record": {
+   "id": "MSO365MT",
+   "name": "Microsoft",
+   "csp": "Microsoft",
+   "cso": "Office 365 Multi-Tenant & Supporting Services",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Microsoft%20Logo.png",
+   "service_offering": "Office 365 Multi-Tenant & Supporting Services",
+   "status": "FedRAMP Authorized",
+   "authorization": 95,
+   "reuse": 362,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "Not Active",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "2014-05-11T20:00:00.000Z",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "2015-08-14T20:00:00.000Z",
+   "auth_date": "2014-11-20T20:00:00.000Z",
+   "auth_type": "Agency",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "HHS Office of the Inspector General",
+   "fedramp_auth": "2014-11-20T20:00:00.000Z",
+   "annual_assessment": "04/22",
+   "independent_assessor": "Kratos",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Public Cloud",
+   "impact_level": "Moderate",
+   "impact_level_number": "3",
+   "leveraged_systems": [
+    {
+     "id": "FR2000174962",
+     "csp": "Abbott, Inc.",
+     "cso": "LibreView for US Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2425960757",
+     "csp": "Abnormal AI ",
+     "cso": "Abnormal AI for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2106555313",
+     "csp": "AchieveIt Online, LLC",
+     "cso": "AchieveIt",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Low",
+     "impact_level_number": "2"
+    },
+    {
+     "id": "FR2031936863",
+     "csp": "Armis Federal LLC",
+     "cso": "Armis FedRAMP Edition (AFE)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2031222637",
+     "csp": "Aurigo Software Technologies, Inc.",
+     "cso": "Masterworks Cloud Platform",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2410056366",
+     "csp": "Avature Federal Platform",
+     "cso": "Avature Limited",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2025827270",
+     "csp": "AvePoint Inc.",
+     "cso": "AvePoint Online Services for US Government (AOS-UG)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2401047002",
+     "csp": "Axonius Federal Systems",
+     "cso": "Axonius Asset Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2035056105",
+     "csp": "Bluescape",
+     "cso": "Bluescape for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "F1609087941",
+     "csp": "CFI Group",
+     "cso": "Customer Feedback Management System (CFMS)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "F1605107897",
+     "csp": "Cisco Systems Inc.",
+     "cso": "Cisco Cloudlock for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "F1511207635",
+     "csp": "Cisco Systems Inc.",
+     "cso": "Webex for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2304757473",
+     "csp": "Cisco Systems Inc.",
+     "cso": "Cisco Umbrella for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2306445868",
+     "csp": "Cohesity",
+     "cso": "Cohesity Cloud Services for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2234550858",
+     "csp": "Concur Technologies, Inc.",
+     "cso": "Concur Cloud for Public Sector",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2029183077",
+     "csp": "Cority Software Inc.",
+     "cso": "CorityOne",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2402468053",
+     "csp": "Darktrace Federal Inc.",
+     "cso": "Cyber AI Mission Defense and Email Protection",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1834740315",
+     "csp": "Databricks, Inc.",
+     "cso": "Databricks on AWS US East/West",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2419537309",
+     "csp": "DocketScope, Inc.",
+     "cso": "DocketScope®",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2016131254",
+     "csp": "Dynatrace",
+     "cso": "Dynatrace Platform",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2023601671",
+     "csp": "eGain Corporation",
+     "cso": "eGain Suite",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1811073663A",
+     "csp": "ESRI",
+     "cso": "ArcGIS Online (AGO)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "F1311252651",
+     "csp": "ESRI",
+     "cso": "Esri Managed Cloud Services Advanced Plus",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2234334891",
+     "csp": "Glassbeam, Inc.",
+     "cso": "Glassbeam Clinsights",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2035860874",
+     "csp": "Global Telehealth Services, inc.",
+     "cso": "GTS VirtualHealth Platform (GTS-VP)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2417469779",
+     "csp": "IBM Envizi ESG Reporting",
+     "cso": "IBM Envizi ",
+     "status": "FedRAMP Authorized",
+     "impact_level": "LI-SaaS",
+     "impact_level_number": "1"
+    },
+    {
+     "id": "FR2029331613",
+     "csp": "Informatica LLC",
+     "cso": "Informatica Intelligent Cloud Services (IICS)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1821933307",
+     "csp": "Innovest Systems, LLC",
+     "cso": "Trust & Wealth Management Solutions",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2027958176",
+     "csp": "Issio Solutions, Inc.",
+     "cso": "Issio Information System",
+     "status": "FedRAMP Ready",
+     "impact_level": "Low",
+     "impact_level_number": "2"
+    },
+    {
+     "id": "FR2324452533",
+     "csp": "Joint Commission Resources",
+     "cso": "Tracers with AMP®",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2032565438",
+     "csp": "Kahua, Inc.",
+     "cso": "Kahua Federal Network (KFN)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2116544598",
+     "csp": "Keeper Security",
+     "cso": "Keeper Security Government Cloud Password Manager and Privileged Access Manager",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2118080669",
+     "csp": "Knightscope, Inc.",
+     "cso": "Knightscope Autonomous Security Robot (Knightscope ASR)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2129953050",
+     "csp": "Manhattan Associates, Inc.",
+     "cso": "Manhattan Government Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2225648574",
+     "csp": "Mathematica Inc.",
+     "cso": "Mathematica Cloud Support System",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1902240018",
+     "csp": "MDRC",
+     "cso": "SPROUT",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2126176344",
+     "csp": "MicroStrategy",
+     "cso": "MicroStrategy Cloud for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1711546389",
+     "csp": "Monster Government Solutions",
+     "cso": "Monster Hiring Management Enterprise (MHME)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2226846287",
+     "csp": "National Institute of Building Sciences (NIBS)",
+     "cso": "ProjNet™",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "F1508127183",
+     "csp": "NetComm",
+     "cso": "Beacon",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2100059668",
+     "csp": "OnSolve LLC",
+     "cso": "OnSolve Platform for Critical Event Management",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2434554673",
+     "csp": "Palantir Technologies Inc.",
+     "cso": "Palantir Federal Cloud Service - High",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2202555908",
+     "csp": "Pexip Inc.",
+     "cso": "Pexip Government Cloud (PGC)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2432218524",
+     "csp": "Power Settlements Consulting and Software, LLC (PSCS), a subsidiary of Yes Energy, LLC",
+     "cso": "PowerCore™ (PC-GOV)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2224752400",
+     "csp": "Privoro LLC",
+     "cso": "Privoro Fulcrum Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2322855016",
+     "csp": "ProjectTeam, Inc.",
+     "cso": "ProjectTeam for Government (Construction Project and Program Management)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2125653037",
+     "csp": "Qlik Technologies Inc.",
+     "cso": "Qlik Cloud Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "F1605027892",
+     "csp": "QuestionMark",
+     "cso": "Questionmark Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2418039495",
+     "csp": "ScienceLogic, Inc.",
+     "cso": "ScienceLogic Government Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2214346691",
+     "csp": "Secunetics, Inc.",
+     "cso": "Gobo Framework (Gobo)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1919071020A",
+     "csp": "SentinelOne",
+     "cso": "SentinelOne Singularity Platform High",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2000945223",
+     "csp": "Software AG Government Solutions",
+     "cso": "ARIS Government Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1730842236",
+     "csp": "T-Metrics, Inc.",
+     "cso": "T-Metrics Cloud Contact Center (TCCC)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1913835324",
+     "csp": "TalaTek, LLC",
+     "cso": "TalaTek intelligent Governance and Risk Integrated Solution (TiGRIS)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2100740435",
+     "csp": "Tango",
+     "cso": "Tango",
+     "status": "FedRAMP Authorized",
+     "impact_level": "LI-SaaS",
+     "impact_level_number": "1"
+    },
+    {
+     "id": "FR2110342613",
+     "csp": "Tanium",
+     "cso": "Tanium Cloud for US Government (TC-USG)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "F1512017637",
+     "csp": "Trellix",
+     "cso": "Trellix Email Security GovCloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2226231529",
+     "csp": "Trend Micro Inc.",
+     "cso": "Trend Vision One for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2110836406",
+     "csp": "Trustwave Government Solutions",
+     "cso": "Trustwave Fusion",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2421252636",
+     "csp": "Varonis",
+     "cso": "Varonis Data Security Platform",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR1924344515",
+     "csp": "Wellspring Worldwide, Inc.",
+     "cso": "Sophia Knowledge Management System",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2207643307",
+     "csp": "Wolters Kluwer",
+     "cso": "TeamMate+ FedRAMP",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "3"
+    }
+   ],
+   "agency_authorizations": [
+    "Alcohol and Tobacco Tax and Trade Bureau",
+    "American Battle Monuments Commission",
+    "Argonne National Laboratory",
+    "Bureau of Economic Analysis",
+    "Centers for Disease Control and Prevention",
+    "Commodity Futures Trading Commission",
+    "Consumer Financial Protection Bureau",
+    "Consumer Product Safety Commission",
+    "Corporation for National & Community Service",
+    "Council of the Inspectors General on Integrity and Efficiency",
+    "Court Services and Offender Supervision Agency",
+    "Customs and Border Protection",
+    "Cybersecurity & Infrastructure Security Agency",
+    "DHS Headquarters",
+    "Defense Acquisition University",
+    "Defense Information Systems Agency",
+    "Defense Nuclear Facilities Safety Board",
+    "Department of Agriculture",
+    "Department of Commerce",
+    "Department of Education",
+    "Department of Energy",
+    "Department of Health and Human Services",
+    "Department of Housing and Urban Development",
+    "Department of Justice",
+    "Department of Labor",
+    "Department of State",
+    "Department of Transportation",
+    "Department of the Interior",
+    "Environmental Management Consolidated Business Center",
+    "Environmental Protection Agency",
+    "FHFA Office of the Inspector General",
+    "Farm Credit Administration",
+    "Federal Aviation Administration",
+    "Federal Communications Commission",
+    "Federal Deposit Insurance Corporation",
+    "Federal Emergency Management Agency",
+    "Federal Energy Regulatory Commission",
+    "Federal Housing Finance Agency",
+    "Federal Maritime Commission",
+    "Federal Reserve System",
+    "Federal Retirement Thrift Investment Board",
+    "Federal Trade Commission",
+    "First Responder Network Authority",
+    "Food and Drug Administration",
+    "Golden Field Office",
+    "HHS Office of the Inspector General",
+    "Health Resources and Services Administration",
+    "Immigration and Customs Enforcement",
+    "Indian Health Services",
+    "Internal Revenue Service",
+    "International Trade Administration",
+    "Millennium Challenge Corporation",
+    "National Aeronautics and Space Administration",
+    "National Capital Planning Commission",
+    "National Energy Technology Laboratory",
+    "National Institute of Standards and Technology",
+    "National Institutes of Health",
+    "National Labor Relations Board",
+    "National Nuclear Security Administration / Kansas City Field Office",
+    "National Nuclear Security Administration / Lawrence Livermore National Laboratory",
+    "National Science Foundation",
+    "National Technical Information Service",
+    "National Telecommunications and Information Administration",
+    "National Training Center",
+    "Nuclear Regulatory Commission",
+    "Oak Ridge National Laboratory",
+    "Office of Financial Research",
+    "Office of the Comptroller of the Currency",
+    "Pension Benefit Guaranty Corporation",
+    "Postal Regulatory Commission",
+    "Small Business Administration",
+    "Southwestern Power Administration",
+    "State Office of the Inspector General",
+    "Surface Transportation Board",
+    "Tennessee Valley Authority",
+    "Transportation Security Administration",
+    "U.S. Election Assistance Commission",
+    "U.S. Office of Special Counsel",
+    "United States Agency for International Development",
+    "United States Census Bureau",
+    "United States Equal Employment Opportunity Commission",
+    "United States International Trade Commission",
+    "United States Mint",
+    "United States Patent and Trademark Office",
+    "United States Secret Service",
+    "United States Securities and Exchange Commission",
+    "United States Trade and Development Agency",
+    "Universal Service Administrative Company"
+   ],
+   "agency_reuse": [
+    ""
+   ],
+   "service_desc": "Office 365 (O365) Multi-Tenant & Supporting Services (MT) is a product family of cloud-hosted messaging and collaboration services with non-government and government instances. These cloud-based services are designed to provide organizations with streamlined communication, high availability, comprehensive security, and simplified information technology (IT) management. O365 MT provides the interactivity of on-premises client and server applications with the flexibility and scalability of web-based services. O365 leverages Azure as the IaaS/PaaS for the underlying infrastructure and hardware. Therefore, O365 relies on Azure-inherited services. For more information on these Azure services, refer to the Azure ATO package.  ",
+   "fedramp_msg": "N/A",
+   "sales_email": "",
+   "security_email": "O365FedRAMP@microsoft.com",
+   "website": "https://www.microsoft.com/",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Collaboration",
+    "Communication",
+    "Data Management",
+    "Storage"
+   ],
+   "service_last_90": [
+    ""
+   ],
+   "all_others": [
+    "Activity Feed Service (AFS)",
+    "Cloud Input Intelligence (CII) (A.K.A. Windows Ink)",
+    "Customer Insight and Analysis (CIA) (A.K.A. Usage Reports)",
+    "Exchange Online (EXO)",
+    "Falcon",
+    "Hauk",
+    "Information Protection (IP)",
+    "Microsoft Teams (MS Teams)",
+    "ObjectStore",
+    "Office 365 Remote Access Service (ORAS)",
+    "Office 365 Suite User Experience (SUE)",
+    "Office Intelligent Services (IS)",
+    "Office Service Infrastructure (OSI)",
+    "Office for Web",
+    "People Card",
+    "Query Annotation Service (QAS)",
+    "Search Content Service (SCS)",
+    "SharePoint Online (SPO) (including Project Online and OneDrive for Business)",
+    "Skype for Business (SFB)"
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-Moderate filter-auth-type-Agency filter-deployment-model-Public-Cloud filter-small-business-No filter-assessor-Kratos filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Collaboration filter-business-function-Communication filter-business-function-Data-Management filter-business-function-Storage"
+  }
+ },
+ "first_with": {
+  "date": "2025-06-16",
+  "source": "https://github.com/GSA/marketplace-fedramp-gov-data/blob/1bec8b447f2a2420c5bf4b311f7a0874f01163fe/data.json",
+  "record": {
+   "id": "MSO365MT",
+   "name": "Microsoft",
+   "csp": "Microsoft",
+   "cso": "Microsoft 365 Government Community Cloud & Supporting Services",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Microsoft%20Logo.png",
+   "service_offering": "Microsoft 365 Government Community Cloud & Supporting Services",
+   "status": "FedRAMP Authorized",
+   "authorization": 95,
+   "reuse": 362,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "Not Active",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "2014-05-11T20:00:00.000Z",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "2015-08-14T20:00:00.000Z",
+   "auth_date": "2014-11-20T20:00:00.000Z",
+   "auth_type": "Agency",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "HHS Office of the Inspector General",
+   "fedramp_auth": "2014-11-20T20:00:00.000Z",
+   "annual_assessment": "04/22",
+   "independent_assessor": "Kratos",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Public Cloud",
+   "impact_level": "Moderate",
+   "impact_level_number": "4",
+   "leveraged_systems": [
+    {
+     "id": "FR2000174962",
+     "csp": "Abbott, Inc.",
+     "cso": "LibreView for US Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2425960757",
+     "csp": "Abnormal AI ",
+     "cso": "Abnormal AI for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2106555313",
+     "csp": "AchieveIt Online, LLC",
+     "cso": "AchieveIt",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Low",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2031936863",
+     "csp": "Armis Federal LLC",
+     "cso": "Armis FedRAMP Edition (AFE)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2031222637",
+     "csp": "Aurigo Software Technologies, Inc.",
+     "cso": "Masterworks Cloud Platform",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2410056366",
+     "csp": "Avature Federal Platform",
+     "cso": "Avature Limited",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2025827270",
+     "csp": "AvePoint Inc.",
+     "cso": "AvePoint Online Services for US Government (AOS-UG)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2401047002",
+     "csp": "Axonius Federal Systems",
+     "cso": "Axonius Asset Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2035056105",
+     "csp": "Bluescape",
+     "cso": "Bluescape for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1609087941",
+     "csp": "CFI Group",
+     "cso": "Customer Feedback Management System (CFMS)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1605107897",
+     "csp": "Cisco Systems Inc.",
+     "cso": "Cisco Cloudlock for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1511207635",
+     "csp": "Cisco Systems Inc.",
+     "cso": "Webex for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2304757473",
+     "csp": "Cisco Systems Inc.",
+     "cso": "Cisco Umbrella for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2306445868",
+     "csp": "Cohesity",
+     "cso": "Cohesity Cloud Services for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2234550858",
+     "csp": "Concur Technologies, Inc.",
+     "cso": "Concur Cloud for Public Sector",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2029183077",
+     "csp": "Cority Software Inc.",
+     "cso": "CorityOne",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2402468053",
+     "csp": "Darktrace Federal Inc.",
+     "cso": "Cyber AI Mission Defense and Email Protection",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "5"
+    },
+    {
+     "id": "FR1834740315",
+     "csp": "Databricks, Inc.",
+     "cso": "Databricks on AWS US East/West",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2419537309",
+     "csp": "DocketScope, Inc.",
+     "cso": "DocketScope®",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2016131254",
+     "csp": "Dynatrace",
+     "cso": "Dynatrace Platform",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2023601671",
+     "csp": "eGain Corporation",
+     "cso": "eGain Suite",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1811073663A",
+     "csp": "ESRI",
+     "cso": "ArcGIS Online (AGO)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1311252651",
+     "csp": "ESRI",
+     "cso": "Esri Managed Cloud Services Advanced Plus",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2234334891",
+     "csp": "Glassbeam, Inc.",
+     "cso": "Glassbeam Clinsights",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2035860874",
+     "csp": "Global Telehealth Services, inc.",
+     "cso": "GTS VirtualHealth Platform (GTS-VP)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2417469779",
+     "csp": "IBM Envizi ESG Reporting",
+     "cso": "IBM Envizi ",
+     "status": "FedRAMP Authorized",
+     "impact_level": "LI-SaaS",
+     "impact_level_number": "2"
+    },
+    {
+     "id": "FR2029331613",
+     "csp": "Informatica LLC",
+     "cso": "Informatica Intelligent Cloud Services (IICS)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1821933307",
+     "csp": "Innovest Systems, LLC",
+     "cso": "Trust & Wealth Management Solutions",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2027958176",
+     "csp": "Issio Solutions, Inc.",
+     "cso": "Issio Information System",
+     "status": "FedRAMP Ready",
+     "impact_level": "Low",
+     "impact_level_number": "3"
+    },
+    {
+     "id": "FR2324452533",
+     "csp": "Joint Commission Resources",
+     "cso": "Tracers with AMP®",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2032565438",
+     "csp": "Kahua, Inc.",
+     "cso": "Kahua Federal Network (KFN)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2116544598",
+     "csp": "Keeper Security",
+     "cso": "Keeper Security Government Cloud Password Manager and Privileged Access Manager",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2118080669",
+     "csp": "Knightscope, Inc.",
+     "cso": "Knightscope Autonomous Security Robot (Knightscope ASR)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2129953050",
+     "csp": "Manhattan Associates, Inc.",
+     "cso": "Manhattan Government Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2225648574",
+     "csp": "Mathematica Inc.",
+     "cso": "Mathematica Cloud Support System",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1902240018",
+     "csp": "MDRC",
+     "cso": "SPROUT",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2126176344",
+     "csp": "MicroStrategy",
+     "cso": "MicroStrategy Cloud for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1711546389",
+     "csp": "Monster Government Solutions",
+     "cso": "Monster Hiring Management Enterprise (MHME)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2226846287",
+     "csp": "National Institute of Building Sciences (NIBS)",
+     "cso": "ProjNet™",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1508127183",
+     "csp": "NetComm",
+     "cso": "Beacon",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2100059668",
+     "csp": "OnSolve LLC",
+     "cso": "OnSolve Platform for Critical Event Management",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2434554673",
+     "csp": "Palantir Technologies Inc.",
+     "cso": "Palantir Federal Cloud Service - High",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "5"
+    },
+    {
+     "id": "FR2202555908",
+     "csp": "Pexip Inc.",
+     "cso": "Pexip Government Cloud (PGC)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2432218524",
+     "csp": "Power Settlements Consulting and Software, LLC (PSCS), a subsidiary of Yes Energy, LLC",
+     "cso": "PowerCore™ (PC-GOV)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2224752400",
+     "csp": "Privoro LLC",
+     "cso": "Privoro Fulcrum Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2322855016",
+     "csp": "ProjectTeam, Inc.",
+     "cso": "ProjectTeam for Government (Construction Project and Program Management)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2125653037",
+     "csp": "Qlik Technologies Inc.",
+     "cso": "Qlik Cloud Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1605027892",
+     "csp": "QuestionMark",
+     "cso": "Questionmark Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2418039495",
+     "csp": "ScienceLogic, Inc.",
+     "cso": "ScienceLogic Government Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2214346691",
+     "csp": "Secunetics, Inc.",
+     "cso": "Gobo Framework (Gobo)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1919071020A",
+     "csp": "SentinelOne",
+     "cso": "SentinelOne Singularity Platform High",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "5"
+    },
+    {
+     "id": "FR2000945223",
+     "csp": "Software AG Government Solutions",
+     "cso": "ARIS Government Cloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1730842236",
+     "csp": "T-Metrics, Inc.",
+     "cso": "T-Metrics Cloud Contact Center (TCCC)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1913835324",
+     "csp": "TalaTek, LLC",
+     "cso": "TalaTek intelligent Governance and Risk Integrated Solution (TiGRIS)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2100740435",
+     "csp": "Tango",
+     "cso": "Tango",
+     "status": "FedRAMP Authorized",
+     "impact_level": "LI-SaaS",
+     "impact_level_number": "2"
+    },
+    {
+     "id": "FR2110342613",
+     "csp": "Tanium",
+     "cso": "Tanium Cloud for US Government (TC-USG)",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1512017637",
+     "csp": "Trellix",
+     "cso": "Trellix Email Security GovCloud",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2226231529",
+     "csp": "Trend Micro Inc.",
+     "cso": "Trend Vision One for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2110836406",
+     "csp": "Trustwave Government Solutions",
+     "cso": "Trustwave Fusion",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2421252636",
+     "csp": "Varonis",
+     "cso": "Varonis Data Security Platform",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR1924344515",
+     "csp": "Wellspring Worldwide, Inc.",
+     "cso": "Sophia Knowledge Management System",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "FR2207643307",
+     "csp": "Wolters Kluwer",
+     "cso": "TeamMate+ FedRAMP",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    }
+   ],
+   "agency_authorizations": [
+    "Alcohol and Tobacco Tax and Trade Bureau",
+    "American Battle Monuments Commission",
+    "Argonne National Laboratory",
+    "Bureau of Economic Analysis",
+    "Centers for Disease Control and Prevention",
+    "Commodity Futures Trading Commission",
+    "Consumer Financial Protection Bureau",
+    "Consumer Product Safety Commission",
+    "Corporation for National & Community Service",
+    "Council of the Inspectors General on Integrity and Efficiency",
+    "Court Services and Offender Supervision Agency",
+    "Customs and Border Protection",
+    "Cybersecurity & Infrastructure Security Agency",
+    "DHS Headquarters",
+    "Defense Acquisition University",
+    "Defense Information Systems Agency",
+    "Defense Nuclear Facilities Safety Board",
+    "Department of Agriculture",
+    "Department of Commerce",
+    "Department of Education",
+    "Department of Energy",
+    "Department of Health and Human Services",
+    "Department of Housing and Urban Development",
+    "Department of Justice",
+    "Department of Labor",
+    "Department of State",
+    "Department of Transportation",
+    "Department of the Interior",
+    "Environmental Management Consolidated Business Center",
+    "Environmental Protection Agency",
+    "FHFA Office of the Inspector General",
+    "Farm Credit Administration",
+    "Federal Aviation Administration",
+    "Federal Communications Commission",
+    "Federal Deposit Insurance Corporation",
+    "Federal Emergency Management Agency",
+    "Federal Energy Regulatory Commission",
+    "Federal Housing Finance Agency",
+    "Federal Maritime Commission",
+    "Federal Reserve System",
+    "Federal Retirement Thrift Investment Board",
+    "Federal Trade Commission",
+    "First Responder Network Authority",
+    "Food and Drug Administration",
+    "Golden Field Office",
+    "HHS Office of the Inspector General",
+    "Health Resources and Services Administration",
+    "Immigration and Customs Enforcement",
+    "Indian Health Services",
+    "Internal Revenue Service",
+    "International Trade Administration",
+    "Millennium Challenge Corporation",
+    "National Aeronautics and Space Administration",
+    "National Capital Planning Commission",
+    "National Energy Technology Laboratory",
+    "National Institute of Standards and Technology",
+    "National Institutes of Health",
+    "National Labor Relations Board",
+    "National Nuclear Security Administration / Kansas City Field Office",
+    "National Nuclear Security Administration / Lawrence Livermore National Laboratory",
+    "National Science Foundation",
+    "National Technical Information Service",
+    "National Telecommunications and Information Administration",
+    "National Training Center",
+    "Nuclear Regulatory Commission",
+    "Oak Ridge National Laboratory",
+    "Office of Financial Research",
+    "Office of the Comptroller of the Currency",
+    "Pension Benefit Guaranty Corporation",
+    "Postal Regulatory Commission",
+    "Small Business Administration",
+    "Southwestern Power Administration",
+    "State Office of the Inspector General",
+    "Surface Transportation Board",
+    "Tennessee Valley Authority",
+    "Transportation Security Administration",
+    "U.S. Election Assistance Commission",
+    "U.S. Office of Special Counsel",
+    "United States Agency for International Development",
+    "United States Census Bureau",
+    "United States Equal Employment Opportunity Commission",
+    "United States International Trade Commission",
+    "United States Mint",
+    "United States Patent and Trademark Office",
+    "United States Secret Service",
+    "United States Securities and Exchange Commission",
+    "United States Trade and Development Agency",
+    "Universal Service Administrative Company"
+   ],
+   "agency_reuse": [
+    ""
+   ],
+   "service_desc": "Microsoft 365 (M365) Government Community Cloud (GCC) is a suite of cloud-hosted messaging and collaboration services to meet the unique and evolving requirements of the United States Federal, State, Local, and Tribal governments, as well as contractors holding or processing data on behalf of the US Government. These cloud-based services are designed to provide organizations with streamlined communication, high availability, comprehensive security, and simplified information technology (IT) management. M365 GCC provides the interactivity of on-premises client and server applications with the flexibility and scalability of web-based services. M365 GCC leverages Azure Government as the IaaS/PaaS for the underlying infrastructure and hardware. Therefore, M365 GCC relies on Azure Government-inherited services. For more information on these Azure Government services, refer to the Azure Government ATO package.",
+   "fedramp_msg": "N/A",
+   "sales_email": "",
+   "security_email": "O365FedRAMP@microsoft.com",
+   "website": "https://www.microsoft.com/",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Collaboration",
+    "Communication",
+    "Data Management",
+    "Storage"
+   ],
+   "service_last_90": [
+    ""
+   ],
+   "all_others": [
+    "Aesir (including Profile Card)",
+    "Cloud Input Intelligence (CII)",
+    "Containers on Substrate-Managed Intelligent Clusters (COSMIC)",
+    "Customer Insight and Analysis (CIA)",
+    "Exchange Online (EXO) (including Customer Lockbox, Exchange Foundation, Exchange Online (Plan 1 & 2), Exchange Online Kiosk, Microsoft Customer Key)",
+    "Falcon",
+    "IDEAs Personalization Service – RunTime (IPS-RT)",
+    "Microsoft 365 Copilot",
+    "Microsoft 365 Suite User Experience (SUE) (including Admin Center to Administer M365, Manage core service settings from M365, Windows PowerShell to Manage M365)",
+    "Microsoft Purview (including 10-year Audit Log Retention, Adoption Score, Advanced Message Encryption, Audit (Premium), Audit (Standard), Basic Message Encryption, Basic org-wide or location-wide retention policies, Communication Compliance, Compliance Management, Content Search, DLP for emails & files, DLP for Teams chat, eDiscovery (Premium), eDiscovery (Standard) (including Hold and Export), Endpoint DLP, Information Barriers, Insider Risk Management, Litigation Hold, Machine Learning-based retention, Manual retention labels, Microsoft 365 F5 Compliance, Microsoft 365 F5 eDiscovery and Audit, Microsoft 365 F5 Information Protection and Governance, Microsoft 365 F5 Insider Risk Management, Microsoft 365 F5 Security, Microsoft 365 F5 Security + Compliance, Microsoft 365 G5 Compliance, Microsoft 365 G5 eDiscovery and Audit, Microsoft 365 G5 Info Protection and Governance, Microsoft 365 G5 Insider Risk Management, Microsoft 365 G5 Security, Microsoft Defender for Office 365 Plan 1, Microsoft Defender for Office 365 Plan 2, Microsoft Purview Data Loss Prevention (for email and files), Microsoft Purview Insider Risk Management forensic evidence, Premium Assessments add-on for Compliance Manager, Priva Privacy Risk Management, Priva Subject Rights Requests, Records Management, Rules-based automatic retention policies, Safe Documents, Secure Score, Teams message retention policies)",
+    "Microsoft Teams (MSTeams) (including Microsoft 365 Audio Conferencing, Microsoft 365 Phone System, Azure Communication Services)",
+    "ObjectStore",
+    "Office Intelligent Services (IS) (including Augmentation Loop, Templates, PowerPoint Designer, M365 Apps for Enterprise, Microsoft Forms (G1, G3, G5, F1, and F3), Microsoft Planner, Project Online (Essentials & Services))",
+    "Office Service Infrastructure (OSI)",
+    "Office for Web",
+    "OneDrive SharePoint (ODSP) (including OneDrive for Business, SharePoint (Plan 1 & 2), SharePoint Kiosk)",
+    "Profile Data Roaming Service (PDRS)",
+    "Search Content Service (SCS)",
+    "Substrate Intelligence Platform (SIP)",
+    "Terminal Service Gateway (TSG)",
+    "Torus",
+    "Windows 365 (W365)"
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-Moderate filter-auth-type-Agency filter-deployment-model-Public-Cloud filter-small-business-No filter-assessor-Kratos filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Collaboration filter-business-function-Communication filter-business-function-Data-Management filter-business-function-Storage"
+  }
+ }
+}

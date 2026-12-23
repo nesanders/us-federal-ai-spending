@@ -20,6 +20,7 @@ Every vendor, department, use, contract and reported use case has its own page. 
 | `data/raw/usaspending/` | USAspending API responses, saved byte for byte |
 | `data/raw/usaspending/manifest.csv` | URL, request body, time, size and SHA-256 for each response |
 | `data/raw/omb/` | Exact copies of OMB's 2023, 2024 and 2025 AI use case inventories, with source commits and hashes |
+| `data/raw/fedramp/` | Exact copies of FedRAMP's marketplace data, plus extracts showing when each AI product was first listed |
 | `data/processed/` | CSVs behind the site, including every rejected match and its reason |
 | `pipeline/rules.py` | Product matching and exclusion rules |
 | `docs/` | The generated site. Do not edit the HTML by hand. |
@@ -37,9 +38,10 @@ To refresh the records first:
 
 ```bash
 python3 pipeline/fetch_usaspending.py
+python3 pipeline/fetch_fedramp.py /tmp/fedramp-clones   # needs git
 ```
 
-After a refresh, review new rows in `data/processed/contracts.csv` and `rejected_matches.csv`. The rules were checked by hand against the December 23, 2026 records, and new wording can fool them. Also reread the "What can these records support?" text in `pipeline/build.py`: its figures update, but its conclusions do not.
+After a refresh, review new rows in `data/processed/contracts.csv` and `rejected_matches.csv`. The rules were checked by hand against the December 23, 2026 records, and new wording can fool them. Also reread the "What can these records support?" text in `pipeline/build.py`: its figures update, but its conclusions do not. The trial prices and dates on the Trials page are typed into `OFFERS` in the same file, and the FedRAMP product list into `MS`.
 
 ## Credits
 

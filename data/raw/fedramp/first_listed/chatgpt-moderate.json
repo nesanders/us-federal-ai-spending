@@ -1,0 +1,142 @@
+{
+ "last_without": {
+  "date": "2026-04-24",
+  "source": "https://github.com/FedRAMP/marketplace-fedramp-gov-data/blob/6608772e89b5b7f4c98060eb1c0d8014d74d4c9f/data.json",
+  "record": {
+   "id": "FR2533155773",
+   "name": "OpenAI",
+   "csp": "OpenAI",
+   "cso": "ChatGPT Enterprise and API Platform",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/OpenAI%20Logo.png",
+   "service_offering": "ChatGPT Enterprise and API Platform",
+   "status": "FedRAMP Authorized",
+   "authorization": 1,
+   "reuse": 0,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "2025-09-02T20:00:00.000Z",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "Not Active",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "Not In Process",
+   "auth_date": "2026-01-09T20:00:00.000Z",
+   "auth_type": "Program",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "",
+   "fedramp_auth": "2026-01-09T20:00:00.000Z",
+   "annual_assessment": "01/09",
+   "independent_assessor": "Schellman Compliance, LLC",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Public Cloud",
+   "impact_level": "20x Low",
+   "impact_level_number": "6",
+   "leveraged_systems": [],
+   "agency_authorizations": [
+    "Federal Risk and Authorization Management Program"
+   ],
+   "agency_reuse": [
+    ""
+   ],
+   "service_desc": "OpenAI's ChatGPT services allow users to interact with OpenAI's models through a conversational interface.  Users can request the models to analyze or generate text.  OpenAI's API Platform enables developers to integrate the capabilities of our models into their own applications.  The API can be utilized for a wide range of tasks involving the understanding or generation of natural language, code, and other content.  Business services include robust security controls such as SAML SSO, enhanced administrative controls, and priority support.  ",
+   "fedramp_msg": "",
+   "sales_email": "fmillon@openai.com",
+   "security_email": "fedramp@openai.com",
+   "website": "https://openai.com",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Communication",
+    "Data Management",
+    "Design & Multimedia",
+    "Grant Management",
+    "Legal & Policy",
+    "Operations Management",
+    "Research"
+   ],
+   "service_last_90": [
+    ""
+   ],
+   "all_others": [
+    ""
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-20x-Low filter-auth-type-Program filter-deployment-model-Public-Cloud filter-small-business-No filter-assessor-Schellman-Compliance-LLC filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Communication filter-business-function-Data-Management filter-business-function-Design-Multimedia filter-business-function-Grant-Management filter-business-function-Legal-Policy filter-business-function-Operations-Management filter-business-function-Research"
+  }
+ },
+ "first_with": {
+  "date": "2026-04-25",
+  "source": "https://github.com/FedRAMP/marketplace-fedramp-gov-data/blob/b6e8fc689788197a8f1cc4668bf3e5cdaead4908/data.json",
+  "record": {
+   "id": "FR2533155773",
+   "name": "OpenAI",
+   "csp": "OpenAI",
+   "cso": "ChatGPT Enterprise and API Platform",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/OpenAI%20Logo.png",
+   "service_offering": "ChatGPT Enterprise and API Platform",
+   "status": "FedRAMP Authorized",
+   "authorization": 1,
+   "reuse": 0,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "2025-09-02T20:00:00.000Z",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "Not Active",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "Not In Process",
+   "auth_date": "2026-01-09T20:00:00.000Z",
+   "auth_type": "Program",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "",
+   "fedramp_auth": "2026-01-09T20:00:00.000Z",
+   "annual_assessment": "01/09",
+   "independent_assessor": "Schellman Compliance, LLC",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Public Cloud",
+   "impact_level": "20x Moderate",
+   "impact_level_number": "6",
+   "leveraged_systems": [],
+   "agency_authorizations": [
+    "Federal Risk and Authorization Management Program"
+   ],
+   "agency_reuse": [
+    ""
+   ],
+   "service_desc": "OpenAI's ChatGPT services allow users to interact with OpenAI's models through a conversational interface.  Users can request the models to analyze or generate text.  OpenAI's API Platform enables developers to integrate the capabilities of our models into their own applications.  The API can be utilized for a wide range of tasks involving the understanding or generation of natural language, code, and other content.  Business services include robust security controls such as SAML SSO, enhanced administrative controls, and priority support.  ",
+   "fedramp_msg": "",
+   "sales_email": "fmillon@openai.com",
+   "security_email": "fedramp@openai.com",
+   "website": "https://openai.com",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Communication",
+    "Data Management",
+    "Design & Multimedia",
+    "Grant Management",
+    "Legal & Policy",
+    "Operations Management",
+    "Research"
+   ],
+   "service_last_90": [
+    ""
+   ],
+   "all_others": [
+    ""
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-20x-Moderate filter-auth-type-Program filter-deployment-model-Public-Cloud filter-small-business-No filter-assessor-Schellman-Compliance-LLC filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Communication filter-business-function-Data-Management filter-business-function-Design-Multimedia filter-business-function-Grant-Management filter-business-function-Legal-Policy filter-business-function-Operations-Management filter-business-function-Research"
+  }
+ }
+}

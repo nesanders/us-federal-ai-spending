@@ -92,3 +92,37 @@ footer.site { border-top: 1px solid var(--border); padding: 20px 0 40px; color: 
 footer.site a { color: var(--text-secondary); }
 @media (max-width: 600px) { .card { padding: 14px; } nav.toc a { padding: 6px 9px; } }
 .nowrap { white-space: nowrap; }
+
+/* date tracks (trials and FedRAMP pages) */
+.lanes { min-width: 760px; }
+.lane { display: grid; grid-template-columns: 250px 1fr; gap: 12px; align-items: center; border-bottom: 1px solid var(--gridline); min-height: 40px; }
+.lane.axis { min-height: 24px; }
+.lane-label { font-size: 0.82rem; line-height: 1.3; padding: 4px 0; }
+.lane-label a { color: var(--accent); text-decoration: none; }
+.lane-label a:hover { text-decoration: underline; }
+.lane-label small { display: block; color: var(--text-muted); font-size: 0.74rem; }
+h3.lane-group { margin: 20px 0 4px; font-size: 1rem; }
+.lane-group a { color: inherit; }
+.track { position: relative; align-self: stretch; }
+.track .tick { position: absolute; bottom: 4px; font-size: 0.74rem; color: var(--text-muted); white-space: nowrap; border-left: 1px solid var(--baseline); padding-left: 4px; }
+.track .shade { position: absolute; top: 0; bottom: 0; background: var(--gridline); opacity: 0.6; }
+.track .now { position: absolute; top: 0; bottom: 0; border-left: 1px dashed var(--text-muted); }
+.track .mark { position: absolute; top: 50%; height: 12px; margin-top: -6px; border-radius: 2px; box-sizing: border-box; border: 2px solid var(--c); z-index: 1; }
+.track .mark.paid { background: var(--c); border: 1px solid var(--surface-1); }
+.track .mark.trial { background: var(--surface-1); }
+.track .dot, .track .ring { width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; }
+.track .dot { background: var(--c); border-color: var(--surface-1); }
+.track .ring { background: var(--surface-1); }
+.track .mark:hover, .track .mark:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 1px; }
+.lane-key i { display: inline-block; box-sizing: border-box; width: 18px; height: 10px; vertical-align: middle; }
+.lane-key .k-trial { border: 2px solid var(--text-secondary); border-radius: 2px; }
+.lane-key .k-paid { background: var(--text-secondary); border-radius: 2px; }
+.lane-key .k-shade { background: var(--gridline); }
+.lane-key .k-now { width: 0; height: 14px; border-left: 1px dashed var(--text-muted); }
+.lane-key .k-dot, .lane-key .k-ring { width: 12px; height: 12px; border-radius: 50%; }
+.lane-key .k-dot { background: var(--text-secondary); }
+.lane-key .k-ring { border: 2px solid var(--text-secondary); }
+@media (max-width: 600px) { .lanes { min-width: 640px; } .lane { grid-template-columns: 170px 1fr; } }
+.lane-key { margin-bottom: 12px; }
+.lane-key li { display: flex; align-items: center; gap: 6px; }
+.table-block + .note, .scroll-wrap + .note { margin-top: 12px; }

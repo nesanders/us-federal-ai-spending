@@ -1,0 +1,205 @@
+{
+ "last_without": {
+  "date": "2025-07-17",
+  "source": "https://github.com/GSA/marketplace-fedramp-gov-data/blob/89c16ca65e573b388b3864e1fbbe653459f72697/data.json",
+  "record": {
+   "id": "FR2315464863",
+   "name": "Palantir Technologies",
+   "csp": "Palantir Technologies",
+   "cso": "Palantir Federal Cloud Service – Supporting Services (PFCS-SS)",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Palantir%20Logo.png",
+   "service_offering": "Palantir Federal Cloud Service – Supporting Services (PFCS-SS)",
+   "status": "FedRAMP Authorized",
+   "authorization": 2,
+   "reuse": 10,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "Not Active",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "2023-08-30T20:00:00.000Z",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "2024-01-26T20:00:00.000Z",
+   "auth_date": "2024-11-19T20:00:00.000Z",
+   "auth_type": "Agency",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "Not In Process",
+   "fedramp_auth": "2024-11-19T20:00:00.000Z",
+   "annual_assessment": "01/26",
+   "independent_assessor": "Schellman Compliance, LLC",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Public Cloud",
+   "impact_level": "High",
+   "impact_level_number": "5",
+   "leveraged_systems": [
+    {
+     "id": "FR2434554673",
+     "csp": "Palantir Technologies Inc.",
+     "cso": "Palantir Federal Cloud Service - High",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "5"
+    }
+   ],
+   "agency_authorizations": [
+    "Department of Health and Human Services",
+    "State Office of the Inspector General"
+   ],
+   "agency_reuse": [
+    "22-005",
+    "22-005-03",
+    "22-005-22",
+    "22-007-13",
+    "22-016-01",
+    "22-027-01",
+    "22-034",
+    "22-036",
+    "22-042"
+   ],
+   "service_desc": "The PFCS-SS is a dedicated environment for the purpose of delivering best-of-breed commercial software to federal government customers as a secure cloud service at the FedRAMP High baseline. The software deployed to PFCS-SS is commercially available software configured to run on PFCS’ Kubernetes infrastructure and leverage PFCS’ management plane services.  This includes:\n\nGrafana Federal Cloud - A fully managed, highly scalable observability platform, powered by Grafana Mimir for Prometheus metrics, Grafana Loki for logs, Grafana Tempo for traces, and Grafana, the de facto standard for data visualization.\n\nSpecterOps BloodHound Enterprise - See your organization from the attacker’s view, BloodHound Enterprise is an Attack Path Management solution that continuously maps and quantifies identity Attack Paths in Active Directory and Azure.\n\nRizkly - a compliance program management platform that automates documentation, control evidence, monitoring, SSP, OSCAL and audit success so organizations can achieve and sustain FedRAMP, 800-53 and CMMC compliance with confidence. \n\nManifest Cyber - provides software supply chain security, generating and ingesting SBOMs and AIBOMs, monitoring vulnerability databases like NVD and OSV, contextualizing with EPSS and KEV exploitability databases, supporting compliance with regulations such as Executive Order 14028 and the EU's Cyber Resilience Act, and aiding in copyleft-licensed software identification and third-party risk management.\n\nHyperscience Hypercell - an AI platform with a proprietary model-based architecture that reads and understands all forms of content with 99% accuracy and 98.5% automation, scaling across the enterprise while ensuring auditability, governance, and security using private enterprise data.\n\nTRM Labs - provides blockchain intelligence to combat crypto-facilitated crime and support agency compliance, enabling investigation, monitoring, and detection of fraud by tracing cryptocurrency transactions across 30 blockchains and over 70 million digital assets in a unified graph.  \n\nWindsurf - provides a suite of AI coding tools to accelerate developer productivity, including the Windsurf Plugins for popular IDEs like VSCode, JetBrains IDEs, and Eclipse as well as its own A-native IDE, the Windsurf Editor. Windsurf leverages state-of-the-art AI models and advanced context-awareness capabilities to deliver tools like fast autocomplete, codebase-aware Chat, and agentic coding capabilities. Enterprise developer teams rely on Windsurf to increase developer velocity, reduce onboarding times, and reduce tech debt. Windsurf was previously known as Codeium. \n\nDescope - Descope is a drag & drop platform to help organizations manage all their external identities. Our no / low code solution helps organizations create, modify, and secure authentication and authorization journeys for end users, business customers, partner applications, and APIs / AI agents.\n \nEpsilon3 - Epsilon3 is software for complex engineering, assembly, manufacturing, testing, and operations. Its solutions for advanced process control support planning, tracking, and analyzing a wide range of complex operations and procedures from manufacturing and testing through operations and maintenance.",
+   "fedramp_msg": "N/A",
+   "sales_email": "fedramp@palantir.com",
+   "security_email": "fedramp-isso@palantir.com",
+   "website": "https://www.palantir.com/",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Collaboration",
+    "Cybersecurity & Risk Management",
+    "Data Management",
+    "Development Tools",
+    "Finance",
+    "Fleet Management",
+    "Law Enforcement",
+    "Operations Management",
+    "Research"
+   ],
+   "service_last_90": [
+    "Descope",
+    "Epsilon3",
+    "Windsurf Editor"
+   ],
+   "all_others": [
+    "AzureHound",
+    "Grafana Alloy",
+    "Grafana Federal Cloud",
+    "Hyperscience Hypercell",
+    "Manifest Cyber",
+    "Rizkly",
+    "SharpHound",
+    "SpecterOps BloodHound Enterprise",
+    "TRM Labs",
+    "Windsurf"
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-High filter-auth-type-Agency filter-deployment-model-Public-Cloud filter-small-business-No filter-assessor-Schellman-Compliance-LLC filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Collaboration filter-business-function-Cybersecurity-Risk-Management filter-business-function-Data-Management filter-business-function-Development-Tools filter-business-function-Finance filter-business-function-Fleet-Management filter-business-function-Law-Enforcement filter-business-function-Operations-Management filter-business-function-Research"
+  }
+ },
+ "first_with": {
+  "date": "2025-07-18",
+  "source": "https://github.com/GSA/marketplace-fedramp-gov-data/blob/eabb3d4fe80aea6cf067c24b562e73c34d8c9dcf/data.json",
+  "record": {
+   "id": "FR2315464863",
+   "name": "Palantir Technologies",
+   "csp": "Palantir Technologies",
+   "cso": "Palantir Federal Cloud Service – Supporting Services (PFCS-SS)",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Palantir%20Logo.png",
+   "service_offering": "Palantir Federal Cloud Service – Supporting Services (PFCS-SS)",
+   "status": "FedRAMP Authorized",
+   "authorization": 2,
+   "reuse": 10,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "Not Active",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "2023-08-30T20:00:00.000Z",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "2024-01-26T20:00:00.000Z",
+   "auth_date": "2024-11-19T20:00:00.000Z",
+   "auth_type": "Agency",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "Not In Process",
+   "fedramp_auth": "2024-11-19T20:00:00.000Z",
+   "annual_assessment": "01/26",
+   "independent_assessor": "Schellman Compliance, LLC",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Public Cloud",
+   "impact_level": "High",
+   "impact_level_number": "5",
+   "leveraged_systems": [
+    {
+     "id": "FR2434554673",
+     "csp": "Palantir Technologies Inc.",
+     "cso": "Palantir Federal Cloud Service - High",
+     "status": "FedRAMP Authorized",
+     "impact_level": "High",
+     "impact_level_number": "5"
+    }
+   ],
+   "agency_authorizations": [
+    "Department of Health and Human Services",
+    "State Office of the Inspector General"
+   ],
+   "agency_reuse": [
+    "22-005",
+    "22-005-03",
+    "22-005-22",
+    "22-007-13",
+    "22-016-01",
+    "22-027-01",
+    "22-034",
+    "22-036",
+    "22-042"
+   ],
+   "service_desc": "The PFCS-SS is a dedicated environment for the purpose of delivering best-of-breed commercial software to federal government customers as a secure cloud service at the FedRAMP High baseline. The software deployed to PFCS-SS is commercially available software configured to run on PFCS’ Kubernetes infrastructure and leverage PFCS’ management plane services.  This includes:\n\nGrafana Federal Cloud - A fully managed, highly scalable observability platform, powered by Grafana Mimir for Prometheus metrics, Grafana Loki for logs, Grafana Tempo for traces, and Grafana, the de facto standard for data visualization.\n\nSpecterOps BloodHound Enterprise - See your organization from the attacker’s view, BloodHound Enterprise is an Attack Path Management solution that continuously maps and quantifies identity Attack Paths in Active Directory and Azure.\n\nRizkly - a compliance program management platform that automates documentation, control evidence, monitoring, SSP, OSCAL and audit success so organizations can achieve and sustain FedRAMP, 800-53 and CMMC compliance with confidence. \n\nManifest Cyber - provides software supply chain security, generating and ingesting SBOMs and AIBOMs, monitoring vulnerability databases like NVD and OSV, contextualizing with EPSS and KEV exploitability databases, supporting compliance with regulations such as Executive Order 14028 and the EU's Cyber Resilience Act, and aiding in copyleft-licensed software identification and third-party risk management.\n\nHyperscience Hypercell - an AI platform with a proprietary model-based architecture that reads and understands all forms of content with 99% accuracy and 98.5% automation, scaling across the enterprise while ensuring auditability, governance, and security using private enterprise data.\n\nTRM Labs - provides blockchain intelligence to combat crypto-facilitated crime and support agency compliance, enabling investigation, monitoring, and detection of fraud by tracing cryptocurrency transactions across 30 blockchains and over 70 million digital assets in a unified graph.  \n\nWindsurf - provides a suite of AI coding tools to accelerate developer productivity, including the Windsurf Plugins for popular IDEs like VSCode, JetBrains IDEs, and Eclipse as well as its own A-native IDE, the Windsurf Editor. Windsurf leverages state-of-the-art AI models and advanced context-awareness capabilities to deliver tools like fast autocomplete, codebase-aware Chat, and agentic coding capabilities. Enterprise developer teams rely on Windsurf to increase developer velocity, reduce onboarding times, and reduce tech debt. Windsurf was previously known as Codeium. \n\nDescope - Descope is a drag & drop platform to help organizations manage all their external identities. Our no / low code solution helps organizations create, modify, and secure authentication and authorization journeys for end users, business customers, partner applications, and APIs / AI agents.\n \nEpsilon3 - Epsilon3 is software for complex engineering, assembly, manufacturing, testing, and operations. Its solutions for advanced process control support planning, tracking, and analyzing a wide range of complex operations and procedures from manufacturing and testing through operations and maintenance.\r\nClaude for Government (C4G) is Anthropic's AI chat assistant designed for highly regulated environments. Purpose-built to meet FedRAMP High security controls, it delivers Claude's advanced reasoning capabilities with enhanced security, administrative controls, and expanded context windows. Claude for Government seamlessly integrates into existing workflows while maintaining the data protection and compliance standards required for critical business processes in government agencies and other security-conscious organizations.",
+   "fedramp_msg": "N/A",
+   "sales_email": "fedramp@palantir.com",
+   "security_email": "fedramp-isso@palantir.com",
+   "website": "https://www.palantir.com/",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Collaboration",
+    "Cybersecurity & Risk Management",
+    "Data Management",
+    "Development Tools",
+    "Finance",
+    "Fleet Management",
+    "Law Enforcement",
+    "Operations Management",
+    "Research"
+   ],
+   "service_last_90": [
+    "Claude for Government (C4G)",
+    "Descope",
+    "Epsilon3",
+    "Windsurf Editor"
+   ],
+   "all_others": [
+    "AzureHound",
+    "Grafana Alloy",
+    "Grafana Federal Cloud",
+    "Hyperscience Hypercell",
+    "Manifest Cyber",
+    "Rizkly",
+    "SharpHound",
+    "SpecterOps BloodHound Enterprise",
+    "TRM Labs",
+    "Windsurf"
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-High filter-auth-type-Agency filter-deployment-model-Public-Cloud filter-small-business-No filter-assessor-Schellman-Compliance-LLC filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Collaboration filter-business-function-Cybersecurity-Risk-Management filter-business-function-Data-Management filter-business-function-Development-Tools filter-business-function-Finance filter-business-function-Fleet-Management filter-business-function-Law-Enforcement filter-business-function-Operations-Management filter-business-function-Research"
+  }
+ }
+}

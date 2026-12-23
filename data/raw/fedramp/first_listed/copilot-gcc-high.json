@@ -1,0 +1,193 @@
+{
+ "last_without": {
+  "date": "2025-12-08",
+  "source": "https://github.com/GSA/marketplace-fedramp-gov-data/blob/bb636e5bd60870d2250120e0523ffc3d6f919e1f/data.json",
+  "record": {
+   "id": "FR1824057433",
+   "name": "Microsoft",
+   "csp": "Microsoft",
+   "cso": "Microsoft Office 365 GCC High",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Microsoft%20Logo.png",
+   "service_offering": "Microsoft Office 365 GCC High",
+   "status": "FedRAMP Authorized",
+   "authorization": 3,
+   "reuse": 5,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "Not Active",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "2022-01-10T20:00:00.000Z",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "2023-12-22T20:00:00.000Z",
+   "auth_date": "2024-12-26T20:00:00.000Z",
+   "auth_type": "Agency",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "Not In Process",
+   "fedramp_auth": "2024-12-26T20:00:00.000Z",
+   "annual_assessment": "04/07",
+   "independent_assessor": "Kratos",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Government Community Cloud",
+   "impact_level": "High",
+   "impact_level_number": "5",
+   "leveraged_systems": [
+    {
+     "id": "FR2035056105",
+     "csp": "Bluescape",
+     "cso": "Bluescape with n8n for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1603307884",
+     "csp": "e-Builder, A Trimble Company",
+     "cso": "Trimble Unity Construct Government Edition",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    }
+   ],
+   "agency_authorizations": [
+    "Department of Justice",
+    "Federal Energy Regulatory Commission",
+    "United States Marshals Service"
+   ],
+   "agency_reuse": [
+    "22-007",
+    "22-016-01",
+    "22-016-07"
+   ],
+   "service_desc": "Office 365 GCC High is a Software as a Service offering with government specific instances of some services including Exchange Online, SharePoint Online, OneDrive for Business, Skype for Business, and Microsoft Teams. The government specific instances are designated for the sole use of U.S federal, tribal, state, and local government customers, U.S. government contractors, and Federally Funded Research and Development Centers (FFRDCs). Office 365 delivers customers with familiar productivity, communication and collaboration capabilities all in a service that is reliable, secure and able to rapidly scale up or down to meet variable resource demands. \n\nThe Office 365 GCC High environment delivers compliance with Defense Federal Acquisition Regulations Supplement (DFARS) and International Traffic in Arms Regulations (ITAR).",
+   "fedramp_msg": "N/A",
+   "sales_email": "",
+   "security_email": "O365FedRAMP@microsoft.com",
+   "website": "https://www.office.com/",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Collaboration",
+    "Communication",
+    "Data Management",
+    "Storage"
+   ],
+   "service_last_90": [
+    ""
+   ],
+   "all_others": [
+    ""
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-High filter-auth-type-Agency filter-deployment-model-Government-Community-Cloud filter-small-business-No filter-assessor-Kratos filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Collaboration filter-business-function-Communication filter-business-function-Data-Management filter-business-function-Storage"
+  }
+ },
+ "first_with": {
+  "date": "2025-12-09",
+  "source": "https://github.com/GSA/marketplace-fedramp-gov-data/blob/6324e994950b5a3c0845b568be89e7c2835d966d/data.json",
+  "record": {
+   "id": "FR1824057433",
+   "name": "Microsoft",
+   "csp": "Microsoft",
+   "cso": "Microsoft 365 Government Community Cloud-High ",
+   "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Microsoft%20Logo.png",
+   "service_offering": "Microsoft 365 Government Community Cloud-High ",
+   "status": "FedRAMP Authorized",
+   "authorization": 3,
+   "reuse": 5,
+   "ready_status": "Not Active",
+   "ready_date": "No FRR Date",
+   "ip_jab_status": "Not Active",
+   "ip_jab_date": "Not Active",
+   "ip_prog_status": "Not Active",
+   "ip_prog_date": "Not Active",
+   "ip_prog_date2": "Not Active",
+   "ip_agency_status": "Not Active",
+   "ip_agency_date": "2022-01-10T20:00:00.000Z",
+   "ip_pmo_status": "Not Active",
+   "ip_pmo_date": "2023-12-22T20:00:00.000Z",
+   "auth_date": "2024-12-26T20:00:00.000Z",
+   "auth_type": "Agency",
+   "fedramp_ready": "No FRR Date",
+   "partnering_agency": "Not In Process",
+   "fedramp_auth": "2024-12-26T20:00:00.000Z",
+   "annual_assessment": "04/07",
+   "independent_assessor": "Kratos",
+   "service_model": [
+    "SaaS"
+   ],
+   "deployment_model": "Government Community Cloud",
+   "impact_level": "High",
+   "impact_level_number": "5",
+   "leveraged_systems": [
+    {
+     "id": "FR2035056105",
+     "csp": "Bluescape",
+     "cso": "Bluescape with n8n for Government",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    },
+    {
+     "id": "F1603307884",
+     "csp": "e-Builder, A Trimble Company",
+     "cso": "Trimble Unity Construct Government Edition",
+     "status": "FedRAMP Authorized",
+     "impact_level": "Moderate",
+     "impact_level_number": "4"
+    }
+   ],
+   "agency_authorizations": [
+    "Department of Justice",
+    "Federal Energy Regulatory Commission",
+    "United States Marshals Service"
+   ],
+   "agency_reuse": [
+    "22-007",
+    "22-016-01",
+    "22-016-07"
+   ],
+   "service_desc": "Microsoft 365 (M365) Government Community Cloud-High (GCC-H) is a product family of cloud-hosted messaging and collaboration services. These cloud-based services are designed to provide organizations with streamlined communication, high availability, comprehensive security, and simplified information technology (IT) management. M365 GCC-H provides the interactivity of on-premises client and server applications with the flexibility and scalability of web-based services. M365 leverages Azure as the IaaS/PaaS for the underlying infrastructure and hardware. Therefore, M365 relies on Azure-inherited services. For more information on these Azure services, refer to the Azure ATO package.",
+   "fedramp_msg": "N/A",
+   "sales_email": "",
+   "security_email": "O365FedRAMP@microsoft.com",
+   "website": "https://www.microsoft.com/microsoft-365/government",
+   "uei": "",
+   "small_business": "No",
+   "business_function": [
+    "Analytics",
+    "Collaboration",
+    "Communication",
+    "Data Management",
+    "Storage"
+   ],
+   "service_last_90": [
+    "Microsoft 365 Copilot"
+   ],
+   "all_others": [
+    "Containers on Substrate-Managed Intelligent Clusters (COSMIC) (including Microsoft Search in Bing (MSB), Meeting Intelligence (MEET), Universal Print, Universal Print Volume Add-on, Profile Card (aka Loki), Hauk, Thor)",
+    "Customer Insight and Analysis (CIA) (A.K.A. Usage Reports)",
+    "Exchange Online (EXO) (including Exchange Kiosk (2 GB mailbox), Exchange Plan 1 (50 GB mailbox), Exchange Plan 2 (100 GB mailbox), Calendar, Auto-expanding email archive, Exchange Online Protection, Public folder mailboxes, Resource mailboxes, Inactive mailboxes, Microsoft Bookings, Microsoft Search, Personal insights in Teams, Customer Key, Personal Data Encryption, Customer Lockbox, Exchange Archiving)",
+    "Microsoft Purview and MDO (including Adoption Score, Compliance Management, Manual retention labels, Basic org-wide or location-wide retention policies, Rules-based automatic retention policies, Machine Learning-based retention, Teams message retention policies, Records Management, Basic Message Encryption, Advanced Message Encryption, DLP for emails & files, DLP for Teams chat, Endpoint DLP, Microsoft Defender for Office 365 Plan 2, Safe Documents, eDiscovery (Standard) (including Hold and Export),  Litigation Hold, eDiscovery (Premium),  Audit (Standard),  Audit (Premium),  Microsoft Purview Insider Risk Management, Communication Compliance, Information Barriers, Microsoft Defender Suite GCCH, Microsoft Purview Suite GCCH, Microsoft 365 G5 Info Protection and Governance, Microsoft 365 G5 Insider Risk Management, Microsoft Purview Insider Risk Management forensic evidence, Microsoft 365 G5 eDiscovery and Audit, Microsoft Defender Suite Add-on FLW for GCCH, Microsoft 365 Purview Suite Add-on FLW for GCCH, Microsoft 365 F5 Security + Compliance, Microsoft 365 F5 Information Protection and Governance, Microsoft 365 F5 Insider Risk Management, Microsoft 365 F5 eDiscovery and Audit, Microsoft Defender for Office 365 Plan 1, Microsoft Defender for Office 365 Plan 2, Premium Assessments add-on for Compliance Manager, Priva Privacy Risk Management, Priva Subject Rights Requests, Microsoft Purview Data Loss Prevention (for email and files), 10-year Audit Log Retention)",
+    "Microsoft Teams (MS Teams) (including Unlimited chat, Online meetings, Live Events, Webinars, Screen sharing and custom backgrounds, Record meetings, Priority notifications, Teams Phone Standard (via Direct Routing), Audio Conferencing (via Direct Routing)",
+    "ObjectStore",
+    "Office 365 Suite User Experience (SUE) (including Admin Center to Administer M365, manage core service settings from M365, Windows PowerShell to Manage M365)",
+    "Office Intelligent Services (IS) (including Install apps on up to 5 PCs/Mac + 5 tablets + 5 smartphones, Microsoft Forms, Microsoft Planner, Microsoft To Do, Shared computer activation for Microsoft 365 apps)",
+    "Office Service Infrastructure (OSI)",
+    "Office for Web (including Microsoft 365 for the web, Visio for the web, Microsoft Editor premium features, Multilingual user interface for Microsoft 365 apps)",
+    "OneDrive SharePoint (ODSP) (including SharePoint Kiosk (2 GB OneDrive storage), SharePoint Plan 1 (1 TB OneDrive storage), SharePoint Plan 2 (unlimited OneDrive storage), Microsoft Stream (on SharePoint), Microsoft Lists, SharePoint Advanced Management, Extra Graph Connector Capacity, Office 365 Extra File Storage)",
+    "Profile Data Roaming Service (PDRS)",
+    "Substrate Intelligence Platform (SIP)",
+    "Terminal Service Gateway (TSG)",
+    "Torus",
+    "Windows 365 (W365)"
+   ],
+   "filter_classes": " filter-status-FedRAMP-Authorized filter-impact-level-High filter-auth-type-Agency filter-deployment-model-Government-Community-Cloud filter-small-business-No filter-assessor-Kratos filter-service-model-SaaS filter-business-function-Analytics filter-business-function-Collaboration filter-business-function-Communication filter-business-function-Data-Management filter-business-function-Storage"
+  }
+ }
+}

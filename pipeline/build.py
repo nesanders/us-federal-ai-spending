@@ -212,7 +212,7 @@ write("unnamed_generative_ai_leads.csv", ["award_id", "agency", "recipient", "am
 # ---------- html ----------
 pages = {}
 FONTS = "https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-NAV = [("index.html", "Overview"), ("vendors/index.html", "Vendors"), ("departments/index.html", "Departments"), ("uses/index.html", "Uses"), ("contracts/index.html", "Contracts"), ("about.html", "Methods and data")]
+NAV = [("index.html", "Overview"), ("vendors/index.html", "Vendors"), ("departments/index.html", "Departments"), ("uses/index.html", "Uses"), ("trials.html", "Trials"), ("fedramp.html", "FedRAMP"), ("contracts/index.html", "Contracts"), ("about.html", "Methods and data")]
 
 
 def page(path, title, body, lede="", crumb=None, intro=""):
@@ -378,6 +378,7 @@ page("index.html", "Federal AI Spending", "".join([
         chart("Departments and agencies with a contract", "Running count of those that have signed at least one contract naming the product.", months, vtime("n", withc), fmt="count"),
         chart("Reported use cases", INV_NOTE, YL, [(v, invn(v), slot(v), f"@/vendors/{VSLUG[v]}.html") for v in VENDORS[:5]], fmt="count"),
         chart("Departments and agencies reporting use", "Those with at least one use case naming the product. Off-the-shelf tools are left out because only 2025 collected them this way.", YL, [(v, inva(v), slot(v), f"@/vendors/{VSLUG[v]}.html") for v in VENDORS[:5]], fmt="count"))),
+    section("more", "What drove the change?", "", grid(card('<h3><a href="trials.html">From free trials to paid use</a></h3><p class="note">Which agencies went on to pay after $1 offers, and which stopped.</p>'), card('<h3><a href="fedramp.html">FedRAMP authorization</a></h3><p class="note">When each product cleared the government security review.</p>'))),
     section("departments", "Which departments are buying?", 'The 12 with the most money committed. <a href="departments/index.html">See all departments and agencies</a>.', '<div class="card-grid single">', chart("Money committed by department", "Contracts naming one tracked product.", [a.replace("Department of ", "").replace("the ", "") for a in topd], dept_stack, "bar"), "</div>"),
     section("uses", "What is it used for?", 'By the topic each agency chose in OMB\'s 2025 inventory. A use case naming two vendors counts once for each. <a href="uses/index.html">See every topic and tool use</a>.', '<div class="card-grid single">', chart("Use cases by topic", "Contract records do not state a use, so dollars cannot be split this way.", tl, topic_stack, "bar", "count"), "</div>"),
     section("contracts", "Largest contracts", 'Select a contract for its full record. <a href="contracts/index.html">See all contracts</a>.', card(contract_table(contracts[:12])))]),
@@ -493,9 +494,216 @@ page("about.html", "Methods and data", "".join([
     section("uses", "How use was counted", "", f'<ul class="notes"><li>OMB publishes a yearly inventory of federal AI use cases. We searched the text of each entry for product names in the 2023 ({invtotal[2023]:,} entries), 2024 ({invtotal[2024]:,}) and 2025 ({invtotal[2025]:,}) files.</li><li>Most entries leave the vendor blank, so these counts are minimums. The questions also changed each year, which affects the trend.</li><li>Entries naming Azure OpenAI count as OpenAI, even though Microsoft is the seller.</li><li>For 2025, agencies also listed common off-the-shelf uses with a license range. The range covers every product named on that line. Google Maps and similar tools are left out.</li></ul>'),
     section("missing", "What is missing", "", '<ul class="notes"><li>AI bundled into Microsoft, Google, Amazon or other software and cloud contracts that do not name it.</li><li>Pentagon prototype agreements with OpenAI, Google, Anthropic and xAI, each worth up to $200 million. They are not in USAspending.</li><li>Recent Defense Department contracts, which are published after a delay. The Defense Department also does not take part in the use inventory.</li><li>Classified work, purchase-card buys, subcontracts, grants, and state or local spending.</li><li>Use at deep discount. Several vendors offered agencies access for $1 or less in 2025 and 2026, so low spending does not mean low use.</li></ul>'),
     section("context", "Everything paid directly to these companies", "All contract obligations, AI or not. Shown for scale only: do not read the Microsoft, Amazon, Google or Carahsoft figures as AI spending.", card(table([("Company", "")] + [(f"FY{y}" + (" to date" if y == 2027 else ""), "num") for y in range(2023, 2028)], [[h(r)] + [m_(round(c[y])) for y in range(2023, 2028)] for r, c in sorted(direct.items())]))),
-    section("sources", "Source records", "", f'<ul class="notes"><li><a href="{REPO}/tree/main/data/raw/usaspending">USAspending responses</a>: {len(manifest)} files, saved exactly as received. The <a href="{REPO}/blob/main/data/raw/usaspending/manifest.csv">manifest</a> lists each request, time and SHA-256 hash.</li><li><a href="{REPO}/tree/main/data/raw/omb">OMB inventories</a>: exact copies, with the commit each came from.</li><li><a href="{REPO}/tree/main/data/processed">Processed tables</a> as CSV, and the <a href="{REPO}/tree/main/pipeline">code</a> that builds this site from the saved records.</li><li>The Copilot list price is from <a href="https://secureframe.com/marketplace/microsoft/m365-copilot-gcc-sub-add-on">a reseller listing</a>, and the free year from <a href="https://www.gsa.gov/about-us/newsroom/news-releases/multibillion-dollar-gsa-onegov-agreement-with-microsoft-brings-steep-discounts-09022025">GSA\'s announcement</a>. Pentagon ceilings are from <a href="https://www.ai.mil/News/PR-View/Article/4242822/cdao-announces-partnerships-with-frontier-ai-companies-to-address-national-secu/">the Pentagon\'s announcement</a>. The ChatGPT credit code is from <a href="https://www.carahsoft.com/openai/gsa-onegov">Carahsoft</a>. We read these four through search summaries and did not archive them.</li></ul>'),
+    section("sources", "Source records", "", f'<ul class="notes"><li><a href="{REPO}/tree/main/data/raw/usaspending">USAspending responses</a>: {len(manifest)} files, saved exactly as received. The <a href="{REPO}/blob/main/data/raw/usaspending/manifest.csv">manifest</a> lists each request, time and SHA-256 hash.</li><li><a href="{REPO}/tree/main/data/raw/omb">OMB inventories</a>: exact copies, with the commit each came from.</li><li><a href="{REPO}/tree/main/data/raw/fedramp">FedRAMP marketplace data</a>: exact copies, plus extracts showing when each AI product was first listed.</li><li><a href="{REPO}/tree/main/data/processed">Processed tables</a> as CSV, and the <a href="{REPO}/tree/main/pipeline">code</a> that builds this site from the saved records.</li><li>The Copilot list price is from <a href="https://secureframe.com/marketplace/microsoft/m365-copilot-gcc-sub-add-on">a reseller listing</a>, and the free year from <a href="https://www.gsa.gov/about-us/newsroom/news-releases/multibillion-dollar-gsa-onegov-agreement-with-microsoft-brings-steep-discounts-09022025">GSA\'s announcement</a>. Pentagon ceilings are from <a href="https://www.ai.mil/News/PR-View/Article/4242822/cdao-announces-partnerships-with-frontier-ai-companies-to-address-national-secu/">the Pentagon\'s announcement</a>. The ChatGPT credit code is from <a href="https://www.carahsoft.com/openai/gsa-onegov">Carahsoft</a>. We read these four through search summaries and did not archive them.</li></ul>'),
     section("disclosure", "Disclosure", "", '<p class="lede">The data pipeline and the text on this site were produced with Claude, which is made by Anthropic, one of the vendors compared here. The matching rules and every rejected match are public so that others can check them.</p>')]),
     "Where the records come from, how they were matched, and what they leave out.")
+
+# ---------- trials and FedRAMP ----------
+from datetime import date as D
+day = lambda s: D.fromisoformat(s[:10])
+nice = lambda s: f"{day(s):%b} {day(s).day}, {day(s).year}"
+A = lambda u, t: f'<a href="{u}">{h(t)}</a>'
+GSAN = "https://www.gsa.gov/about-gsa/newsroom/news-releases/"
+NG = "https://www.nextgov.com/acquisition/2026/"
+# vendor: (trial price, first offered, last day, what followed, sources)
+OFFERS = {
+    "OpenAI": ("$1 per agency for a year", "2025-08-06", "2026-09-30", "From October 1, 2026: pay by usage at 50% off, through December 2028", [(GSAN + "gsa-expands-onegov-ai-offerings-with-discounted-openais-chatgpt-09102026", "GSA")]),
+    "Anthropic": ("$1", "2025-08-12", "2026-10-31", "Announced October 27, 2026: pay by usage at 40% off, through January 2029", [(NG + "10/gsa-unveils-token-based-onegov-pricing-claude/416855/", "Nextgov"), ("https://fedscoop.com/gsa-onegov-deal-claude-anthropic/", "FedScoop")]),
+    "Google Gemini / Vertex AI": ("$0.47 per agency", "2025-08-21", "2027-02-28", "Still running. Extended twice, now to February 28, 2027", [(NG + "11/google-extends-gemini-onegov-deal-three-months/417304/", "Nextgov")]),
+    "Microsoft Copilot": ("Free for up to 12 months with the top license (G5)", "2025-09-02", "2026-09-30", "Sign-up closed in September 2026. A free year started then could run into September 2027", [("https://www.gsa.gov/about-us/newsroom/news-releases/multibillion-dollar-gsa-onegov-agreement-with-microsoft-brings-steep-discounts-09022025", "GSA")]),
+    "Perplexity": ("$0.25 per agency", "2025-11-19", "2027-04-30", "Still running", [("https://origin-www.gsa.gov/about-us/newsroom/news-releases/gsa-perplexity-sign-first-direct-to-gov-deal-11192025", "GSA")]),
+    "xAI Grok": ("$0.42 per agency for 18 months", "2025-09-25", "2027-03-31", "Still running", [("https://origin-www.gsa.gov/artificial-intelligence/buy-ai", "GSA")]),
+}
+
+
+def phase(c):
+    """(kind, start, end) for one contract. kind: trial, paid or void."""
+    run = peak = 0
+    end = (c["d"]["period_of_performance"].get("end_date") or c["signed"])[:10]
+    stopped = None
+    for t in c["tx"]:
+        run += t["federal_action_obligation"] or 0
+        peak = max(peak, run)
+        if re.search("TERMINATION FOR CONVENIENCE|NO COST CANCELLATION", t["description"] or ""):
+            stopped = min(stopped or "9", t["action_date"])
+    if peak > 1 and run <= 1 and not stopped:
+        return "void", c["signed"], c["signed"], None  # money added, then taken back
+    return "trial" if peak <= 1 else "paid", c["signed"], min(end, stopped) if stopped else end, stopped
+
+
+began = lambda x: min(x[1], (x[4]["d"]["period_of_performance"].get("start_date") or x[1])[:10])  # some orders are signed after work starts
+OUTCOMES = ["Trial became a paid contract", "Trial still running", "Trial ended, no paid contract found", "Paid before the offer and still paying", "Started paying after the offer began",
+            "Paid contract ended, no new one found", "Bought recently, end date unclear", "Reports use, no contract found"]
+pairs = []
+for v, (_, o0, _, _, _) in OFFERS.items():
+    for a in agencies:
+        _, cs, us, ts = pick(v, a)
+        ph = sorted([(*phase(c), c) for c in cs], key=lambda x: x[1])
+        ph = [x for x in ph if x[0] != "void" and not x[4]["scope"].startswith("Services")]  # consulting is not a subscription
+        rep = any(u["stage"] in LIVE for u in us) or bool(ts)
+        tr, pd = [x for x in ph if x[0] == "trial"], [x for x in ph if x[0] == "paid"]
+        live = [x for x in pd if x[2] >= asof]
+        # a paid purchase lasting two weeks or less usually records a delivery date, not how long use lasts
+        vague = [x for x in pd if (day(x[2]) - day(began(x))).days <= 14 and not x[3] and x[1] > "2026-01-01"]
+        if tr and any(x[1] >= tr[0][1] for x in live):
+            o = 0
+        elif any(x[2] >= asof for x in tr):
+            o = 1
+        elif tr and not pd:
+            o = 2
+        elif live:
+            o = 3 if pd[0][1] < o0 else 4
+        elif vague:
+            o = 6
+        elif pd:
+            o = 5
+        elif rep:
+            o = 7
+        else:
+            continue
+        pairs.append({"v": v, "a": a, "o": o, "ph": ph, "rep": rep, "paid": sum(x[4]["obligated"] for x in pd), "stop": max((x[3] for x in ph if x[3]), default=None)})
+n_o = lambda o, v=None: sum(p["o"] in (o if isinstance(o, tuple) else (o,)) and v in (None, p["v"]) for p in pairs)
+write("trial_outcomes.csv", "vendor,agency,outcome,reported_use_in_2025_inventory,first_trial_order,first_paid_contract,latest_paid_end,paid_obligated".split(","),
+      [[p["v"], p["a"], OUTCOMES[p["o"]], p["rep"], next((x[1] for x in p["ph"] if x[0] == "trial"), ""), next((x[1] for x in p["ph"] if x[0] == "paid"), ""), max((x[2] for x in p["ph"] if x[0] == "paid"), default=""), p["paid"]] for p in pairs])
+
+
+def lanes(rows, t0, t1, label, marks=()):
+    """rows: [(label html, [(kind, start, end, slot, tooltip, href)])]. Dates on a fixed-width track that scrolls on small screens."""
+    span = (day(t1) - day(t0)).days
+    X = lambda s: max(0, min(100, 100 * (day(s) - day(t0)).days / span))
+    ticks = "".join(f'<span class="tick" style="left:{X(f"{y}-{m:02}-01"):.2f}%">{D(y, m, 1):%b %Y}</span>' for y in range(int(t0[:4]), int(t1[:4]) + 1) for m in (1, 7) if t0 <= f"{y}-{m:02}-01" < t1)
+    out = [f'<div class="lane axis"><div class="lane-label"></div><div class="track">{ticks}</div></div>']
+    for lab, items in rows:
+        if items is None:
+            out.append(f'<h3 class="lane-group">{lab}</h3>')
+            continue
+        b = []
+        for kind, s, e, sl, tip, href in items:
+            if kind == "shade":
+                b.append(f'<i class="shade" style="left:{X(s):.2f}%;width:{X(e)-X(s):.2f}%"></i>')
+            else:
+                w = f"width:max(6px,{X(e)-X(s):.2f}%);" if kind in ("trial", "paid") else ""
+                b.append(f'<a class="mark {kind}" href="{href}" title="{h(tip)}" aria-label="{h(tip)}" style="left:{X(s):.2f}%;{w}--c:var(--v{sl})"></a>')
+        b.append(f'<i class="now" style="left:{X(asof):.2f}%"></i>')
+        out.append(f'<div class="lane"><div class="lane-label">{lab}</div><div class="track">{"".join(b)}</div></div>')
+    return f'<div class="scroll-wrap"><div class="lanes" role="group" aria-label="{h(label)}">{"".join(out)}</div></div>'
+
+
+rows = []
+for v, (_, o0, o1, _, _) in OFFERS.items():
+    ps = sorted([p for p in pairs if p["v"] == v and p["ph"]], key=lambda p: (p["o"], p["ph"][0][1]))
+    if not ps:
+        continue
+    rows.append((vlink(v), None))
+    for p in ps:
+        rows.append((f'{alink(p["a"])}<small>{OUTCOMES[p["o"]]}</small>', [("shade", o0, o1, 0, "", "")] + [
+            (k, began((k, s, e, st, c)), e, slot(v), f'{"Trial or no-cost order" if k == "trial" else "Paid contract, " + money(c["obligated"])}: {nice(began((k, s, e, st, c)))} to {nice(e)}{", ended early" if st else ""}', f'@/contracts/{c["slug"]}.html') for k, s, e, st, c in p["ph"]]))
+KEY = ('<ul class="legend lane-key"><li><i class="k-trial"></i>Order for $1 or less</li><li><i class="k-paid"></i>Paid contract</li><li><i class="k-shade"></i>Near-free price on offer</li><li><i class="k-now"></i>Records retrieved</li></ul>')
+
+fcc = {v: next(p for p in pairs if p["v"] == v and p["a"] == "Federal Communications Commission") for v in ("OpenAI", "Anthropic", "Google Gemini / Vertex AI")}
+FT = []
+for v, p in fcc.items():
+    for k, s, e, st, c in p["ph"]:
+        FT.append((s, f'<span class="nowrap">{nice(s)}</span>', vlink(v), clink(c), "Trial" if k == "trial" else "Paid", (money(max(0, c["tx"][0]["federal_action_obligation"] or 0)) if c["tx"][0]["federal_action_obligation"] != .45 else "$0.45"), f'{"Canceled " if st else "Ran to " if e < asof else "Runs to "}{nice(e)}'))
+newpay = [p for p in pairs if p["o"] in (0, 4)]
+fall = [x for p in pairs for x in p["ph"] if x[0] == "paid" and "2026-09-01" <= x[1] <= asof]
+paying = {v: n_o((0, 3, 4), v) for v in OFFERS}
+page("trials.html", "From free trials to paid use", "".join([
+    tiles(tile("Trials that became paid", n_o(0), "with both steps in the contract records"),
+          tile("Started paying after the offer began", n_o(4), "with no trial order on record"),
+          tile("Paid contract ended", n_o(5), "and no new one found"),
+          tile("Use reported, no contract", n_o(7), "so we can't tell what happened")),
+    '<div class="callout"><strong>Most trials left no contract record.</strong> Only the Federal Communications Commission has $1 orders naming these products in USAspending. For every other agency we can see when it started paying, but not whether it had a trial first. Finding no contract does not mean an agency stopped using a product. Each count is one agency and one vendor, so an agency can appear more than once.</div>',
+    section("offers", "What was offered?", "Prices the General Services Administration negotiated for all agencies.", card(table([("Vendor", ""), ("Trial price", ""), ("Offered from", ""), ("Last day", ""), ("What came next", ""), ("Source", "")],
+        [[vlink(v), h(p), (f'<span class="nowrap">{nice(a)}</span>', a.replace("-", "")), (f'<span class="nowrap">{nice(b)}</span>', b.replace("-", "")), h(n), ", ".join(A(u, t) for u, t in src)] for v, (p, a, b, n, src) in OFFERS.items()]) + '<p class="note">These terms come from GSA and news coverage read through search summaries. We have not archived the pages.</p>')),
+    section("outcomes", "What happened next?", "The latest status for each agency and vendor.", card(table([("Outcome", "")] + [(v.split(" /")[0].replace(" Grok", "").replace("Microsoft ", ""), "num") for v in OFFERS],
+        [[OUTCOMES[o]] + [str(n_o(o, v)) for v in OFFERS] for o in range(8)]))),
+    section("fcc", "One agency's full path", "The FCC is the only agency whose records show the whole sequence. It ordered trials of three products, then paid for two. The third trial is still running.",
+            card(table([("Ordered", ""), ("Vendor", ""), ("Contract", ""), ("Type", ""), ("First amount", "num"), ("How long", "")], [list(x[1:]) for x in sorted(FT, key=lambda x: x[0])]) +
+                 '<p class="note">The FCC canceled its first Claude trial on March 11, 2026, less than two weeks after agencies were told to stop using Claude. It ordered a new trial on May 5, after a court blocked that directive.</p>')),
+    section("timeline", "Contract timeline by agency", "Every agency with a contract for a product that had a near-free offer. Select a bar for the contract.", card(KEY + lanes(rows, "2024-01-01", "2028-01-01", "Contract periods by agency", ()) + '<p class="note">Copilot consulting contracts are left out. Very short bars usually mark a purchase whose record gives a delivery date, not an end of use.</p>')),
+    section("stops", "Who stopped?", "", card('<ul class="notes">'
+        f'<li><strong>Claude, by order.</strong> On February 27, 2026 the White House told agencies to stop using Claude. {A("https://www.technology.org/2026/03/03/us-government-dumps-anthropic-state-treasury-and-hhs-jump-ship-to-openai/", "State, Treasury and Health and Human Services dropped it")}. A court blocked the order in late March and {A("https://www.techradar.com/pro/orwellian-notion-federal-workers-can-access-claude-ai-after-judge-ditches-trumps-anthropic-ban", "some agencies restored access")}. Health and Human Services signed $9M in Claude contracts in October. We found no new Claude contract at State or Treasury.</li>'
+        '<li><strong>Agency for International Development.</strong> It ended its ChatGPT and Gemini contracts early in February 2025, as the agency was being shut down and before the near-free offers began.</li>'
+        f'<li><strong>Everyone else.</strong> For {sum(p["o"] == 5 and p["a"] != "Agency for International Development" and (p["v"], p["a"]) != ("Anthropic", "Department of State") for p in pairs)} other agency and vendor pairs, the last paid contract ended and we found no new one. Some of that use may have moved into a trial, a shared platform such as GSA\'s USAi, or a larger software contract. The records do not say.</li></ul>')),
+    section("pairs", "Every agency and vendor", "", card(table([("Department", ""), ("Vendor", ""), ("Outcome", ""), ("In 2025 use inventory", ""), ("First paid contract", ""), ("Money committed", "num")],
+        [[alink(p["a"]), vlink(p["v"]), OUTCOMES[p["o"]], "Yes" if p["rep"] else "No", next((clink(x[4], nice(x[1])) for x in p["ph"] if x[0] == "paid"), "–"), nz(p["paid"], any(x[0] == "paid" for x in p["ph"]))] for p in sorted(pairs, key=lambda p: (p["o"], p["v"], p["a"]))], True)))]),
+    "Vendors offered agencies AI tools for $1 or less in 2025 and 2026. This page tracks who went on to pay, who stopped, and where the records go quiet.")
+
+FR = {r["service"]: r for r in csv.DictReader(open(RAW / "fedramp/first_listed.csv"))}
+log = json.loads((RAW / "fedramp/fedramp-status-changelog.json").read_bytes())["data"]
+log = log if isinstance(log, list) else next(iter(log.values()))
+
+
+def logged(pid, to, cls=None):
+    m = [r for r in log if r["product_id"] == pid and r["to_status"] == to and cls in (None, r["cert_class"])]
+    assert len(m) == 1, (pid, to, cls, m)
+    return m[0]["transition_date"][:10]
+
+
+CL, FF = raw("fedramp/fedramp-status-changelog.json", "FedRAMP changelog"), lambda k: raw(f"fedramp/first_listed/{k}.json", "FedRAMP listing history")
+own = lambda pid, cls=None: logged(pid, "FedRAMP Certified", cls)
+AWSN = "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-bedrock-models-fedramp-high-dod-il-4-5-govcloud/"
+# (vendor, product, level, date, basis, evidence)
+IN = "Added to {}"
+MS = [
+    ("OpenAI", "Azure OpenAI, sold by Microsoft (commercial cloud)", "High", FR["azure-openai-commercial"]["first_version_with"], IN.format("Microsoft Azure"), FF("azure-openai-commercial")),
+    ("OpenAI", "Azure OpenAI, sold by Microsoft (government cloud)", "High", FR["azure-openai-government"]["first_version_with"], IN.format("Azure Government"), FF("azure-openai-government")),
+    ("OpenAI", "ChatGPT Enterprise and API", "Low", own("FR2533155773"), "Its own", CL),
+    ("OpenAI", "ChatGPT Enterprise and API", "Moderate", FR["chatgpt-moderate"]["first_version_with"], "Its own, upgraded", FF("chatgpt-moderate")),
+    ("Anthropic", "Claude models in Amazon Bedrock (GovCloud)", "High", "2025-05-23", IN.format("AWS GovCloud"), A(AWSN, "Amazon announcement, May 2025")),
+    ("Anthropic", "Claude for Government", "High", FR["claude-for-government"]["first_version_with"], IN.format("Palantir Federal Cloud Service"), FF("claude-for-government")),
+    ("Microsoft Copilot", "Copilot Studio (government cloud)", "High", FR["copilot-studio-government"]["first_version_with"], IN.format("Azure Government"), FF("copilot-studio-government")),
+    ("Microsoft Copilot", "Microsoft 365 Copilot (GCC)", "Moderate", FR["copilot-gcc"]["first_version_with"], IN.format("Microsoft 365 GCC"), FF("copilot-gcc")),
+    ("Microsoft Copilot", "Microsoft 365 Copilot (GCC High)", "High", FR["copilot-gcc-high"]["first_version_with"], IN.format("Microsoft 365 GCC High"), FF("copilot-gcc-high")),
+    ("Google Gemini / Vertex AI", "Gemini app and Gemini in Workspace", "High", FR["gemini-workspace"]["first_version_with"], IN.format("Google Workspace"), FF("gemini-workspace")),
+    ("Google Gemini / Vertex AI", "Generative AI on Vertex AI", "High", FR["vertex-generative-ai"]["first_version_with"], IN.format("Google Cloud"), FF("vertex-generative-ai")),
+    ("Google Gemini / Vertex AI", "Gemini for Government", "Low", own("FR2604952026"), "Its own", CL),
+    ("Perplexity", "Perplexity Enterprise and API", "Low", own("FR2604643715", "Class B"), "Its own", CL),
+    ("Perplexity", "Perplexity Enterprise and API", "Moderate", own("FR2604643715", "Class C"), "Its own, upgraded", CL),
+    ("Amazon Bedrock / Q", "Amazon Bedrock (US East/West)", "Moderate", FR["bedrock-east-west"]["first_version_with"], IN.format("AWS US East/West"), FF("bedrock-east-west")),
+    ("Amazon Bedrock / Q", "Amazon Bedrock (GovCloud)", "High", FR["bedrock-govcloud"]["first_version_with"], IN.format("AWS GovCloud"), FF("bedrock-govcloud")),
+    ("Amazon Bedrock / Q", "Amazon Q Business", "Moderate", FR["amazon-q-business"]["first_version_with"], IN.format("AWS US East/West"), FF("amazon-q-business")),
+    ("Meta Llama", "Llama models in Amazon Bedrock (GovCloud)", "High", "2025-05-23", IN.format("AWS GovCloud"), A(AWSN, "Amazon announcement, May 2025")),
+]
+PEND = [("xAI Grok", "Grok for Government", "High", logged("FR2618542150", "Agency Authorization In Process"), "In process with an agency sponsor. Not authorized.", CL),
+        ("Anthropic", "Claude Enterprise and API", "Not set", logged("FR2633053633", "Initial Implementation"), "Application filed. Not authorized.", CL + ", " + raw("fedramp/products/FR2633053633.json", "application"))]
+dcell = lambda d, day_known=True: (f'<span class="nowrap">{nice(d) if day_known else "May 2025"}</span>', d.replace("-", ""))
+write("fedramp_milestones.csv", "vendor,product,level,date,basis,status".split(","), [[*m[:5], "authorized"] for m in MS] + [[*m[:5], "not authorized"] for m in PEND])
+first = {v: min((m for m in MS if m[0] == v), key=lambda m: m[3]) for v in VENDORS if any(m[0] == v for m in MS)}
+fown = {v: min((m for m in MS if m[0] == v and m[4].startswith("Its own")), key=lambda m: m[3], default=None) for v in VENDORS}
+frows = []
+for v in VENDORS:
+    frows.append((vlink(v), None))
+    ms = [m for m in MS + PEND if m[0] == v]
+    for prod in dict.fromkeys(m[1] for m in ms):
+        it = [m for m in ms if m[1] == prod]
+        frows.append((f'<span>{h(prod)}</span><small>{h(" then ".join(m[2] for m in it) if it[0] in MS else "Not authorized")}</small>',
+                      [("dot" if m in MS else "ring", m[3], m[3], slot(v), f"{m[2]}: {nice(m[3]) if 'May 2025' not in m[5] else 'May 2025'}. {m[4]}", "#dates") for m in it]))
+KEYDATE = {"OpenAI": ("ChatGPT Enterprise", own("FR2533155773")), "Anthropic": ("Claude for Government", FR["claude-for-government"]["first_version_with"]), "Microsoft Copilot": ("Microsoft 365 Copilot (GCC)", FR["copilot-gcc"]["first_version_with"]),
+           "Google Gemini / Vertex AI": ("Gemini app and Vertex AI", FR["gemini-workspace"]["first_version_with"]), "Perplexity": ("Perplexity Enterprise", own("FR2604643715", "Class B"))}
+ba = []
+for v, (n, d0) in KEYDATE.items():
+    cs = pick(v)[1]
+    tx = [(t["action_date"], t["federal_action_obligation"] or 0) for c in cs for t in c["tx"]]
+    ba.append([vlink(v), h(n), dcell(d0), str(sum(c["signed"] < d0 for c in cs)), str(sum(c["signed"] >= d0 for c in cs)), m_(sum(x for d, x in tx if d < d0)), m_(sum(x for d, x in tx if d >= d0))])
+page("fedramp.html", "FedRAMP authorization", "".join([
+    '<div class="callout"><strong>FedRAMP is the government\'s security review for cloud software.</strong> Levels run from Low to Moderate to High, by how sensitive the data can be. A product can get its own authorization, or be added to a larger one that already exists. Many AI products took the second route, so the date on the larger authorization can be years older than the AI product.</div>',
+    section("timeline", "When was each product authorized?", "", card('<ul class="legend lane-key"><li><i class="k-dot"></i>Authorized or added to an authorization</li><li><i class="k-ring"></i>Started, not authorized</li><li><i class="k-now"></i>Records retrieved</li></ul>' + lanes(frows, "2023-07-01", "2027-01-01", "FedRAMP dates by product"))),
+    section("dates", "All dates", "Oldest first.", card(table([("Date", ""), ("Vendor", ""), ("Product", ""), ("Level", ""), ("How", ""), ("Evidence", "")],
+        [[dcell(m[3], "May 2025" not in m[5]), vlink(m[0]), h(m[1]), h(m[2]), h(m[4]), m[5]] for m in sorted(MS, key=lambda m: m[3])]))),
+    section("pending", "Not authorized yet", "", card(table([("Started", ""), ("Vendor", ""), ("Product", ""), ("Level sought", ""), ("Status", ""), ("Evidence", "")], [[dcell(m[3]), vlink(m[0]), h(m[1]), h(m[2]), h(m[4]), m[5]] for m in PEND]))),
+    section("contracts", "Did contracts follow authorization?", "Contracts naming each vendor, before and after a key product was authorized.", card(table([("Vendor", ""), ("Product", ""), ("Authorized", ""), ("Contracts before", "num"), ("Contracts after", "num"), ("Committed before", "num"), ("Committed after", "num")], ba) +
+        '<p class="note">This shows timing, not cause. Near-free offers and new products arrived in the same period. A contract signed earlier did not necessarily break a rule: agencies can approve software themselves, and OpenAI models were already available through Azure.</p>')),
+    section("method", "How the dates were found", "", card('<ul class="notes"><li><strong>Its own authorization:</strong> the date in FedRAMP\'s status changelog.</li><li><strong>Added to a larger one:</strong> the first day FedRAMP\'s public listing named the AI product. We compared daily versions of that listing back to February 2023. The real approval can be earlier. Google announced its March 2025 approvals about a week before they appeared.</li>'
+        '<li><strong>ChatGPT:</strong> FedRAMP\'s listing showed Low until late April 2026, then Moderate. FedRAMP\'s changelog now shows only Moderate, dated to January.</li>'
+        '<li><strong>Bedrock models:</strong> Amazon announced Claude and Llama approval in May 2025. We know the month, not the day, and have not archived the page.</li>'
+        f'<li><strong>Not covered:</strong> Defense Department approvals, which use a separate system.</li></ul><p class="note">Saved records: {A(REPO + "/tree/main/data/raw/fedramp", "FedRAMP data")}, with source commits and hashes. The main listing file was last updated on November 16, 2026, and the changelog on December 23.</p>'))]),
+    "When each AI product cleared the government's cloud security review, from FedRAMP's own records.")
+for p in pairs:
+    if p["stop"]:
+        print("ended early:", p["v"], p["a"], p["stop"])
+print({OUTCOMES[o]: [n_o(o, v) for v in OFFERS] for o in range(8)})
 
 keep = set()
 for p, t in pages.items():
