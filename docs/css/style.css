@@ -126,3 +126,10 @@ h3.lane-group { margin: 20px 0 4px; font-size: 1rem; }
 .lane-key { margin-bottom: 12px; }
 .lane-key li { display: flex; align-items: center; gap: 6px; }
 .table-block + .note, .scroll-wrap + .note { margin-top: 12px; }
+.cite { font-size: 0.86em; color: var(--text-muted); }
+.cite a { color: var(--accent); }
+.track .stop { border: 0; height: 16px; margin: -8px 0 0 -6px; }
+.track .stop::before { content: "\00d7"; font: 700 20px/16px sans-serif; color: var(--text-primary); background: var(--surface-1); display: block; border-radius: 50%; }
+.lane-key .k-stop { font-size: 1.1rem; line-height: 1; }
+.track .ring { z-index: 2; }
+.track .mark { text-decoration: none; }
