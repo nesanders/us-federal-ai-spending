@@ -35,6 +35,13 @@ SOURCES = {
     "perplexity-moderate": ("FedScoop", "FedRAMP 20x picks up steam with first full ‘Class C’ certification to AI company", "2026-11-03", FS + "fedramp-20x-first-full-class-c-certification-ai-company/", ""),
     "gemini-extension": ("Nextgov/FCW", "Google extends Gemini OneGov deal for three months", "2026-11-18", NG + "acquisition/2026/11/google-extends-gemini-onegov-deal-three-months/417304/", ""),
     "cftc": ("FedScoop", "CFTC announces intent to buy Anthropic services without open competition", "2026-12-09", FS + "cftc-sole-source-anthropic-claude-carahsoft/", ""),
+    "ban-ruling": ("FedScoop", "Trump administration attempts to punish, ban Anthropic were unlawful, judge rules", "2026-08-28", FS + "anthropic-government-ban-court-ruling/", ""),
+    "ban-responses": ("FedScoop", "Anthropic faces different government responses as Pentagon battle continues", "2026-09-04", FS + "anthropic-government-responses-pentagon-battle-continues-claude/", ""),
+    "dod-ruling": ("Nextgov/FCW", "Anthropic loses legal fight to shed DOD's designation as a 'supply-chain risk'", "2026-09-28", NG + "acquisition/2026/09/anthropic-lawsuit-supply-chain-risk/416255/", ""),
+    "dod-ruling-law": ("Holland & Knight", "D.C. Circuit Upholds Exclusion of Anthropic from DOW Supply Chain Under FASCSA", "", "https://www.hklaw.com/en/insights/publications/2026/09/dc-circuit-upholds-exclusion-of-anthropic-from-dow-supply-chain", ""),
+    "pentagon-200m": ("Nextgov/FCW", "Pentagon awards multiple companies $200M contracts for AI tools", "2025-07-14", NG + "acquisition/2025/07/pentagon-awards-multiple-companies-200m-contracts-ai-tools/406698/", ""),
+    "copilot-gov-price": ("Secureframe", "Microsoft 365 Copilot GCC Add-on Pricing", "", "https://secureframe.com/marketplace/microsoft/m365-copilot-gcc-sub-add-on", ""),
+    "copilot-price": ("Microsoft", "Microsoft Copilot Plans and Pricing - Enterprise", "", "https://www.microsoft.com/en-us/copilot/pricing/enterprise", ""),
     "aws-models": ("Amazon", "Amazon Bedrock models get FedRAMP High and DoD IL-4/5 approval in AWS GovCloud (US)", "2025-05-23", "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-bedrock-models-fedramp-high-dod-il-4-5-govcloud/", ""),
     "chatgpt-guide": ("Carahsoft", "OpenAI Government Solution Offer purchase guide (PDF)", "", "https://static.carahsoft.com/concrete/files/4817/7619/8131/Purchase_Guide_One_Pager_OpenAI_-_FINAL.pdf", ""),
     "fr-openai": ("FedRAMP", "Marketplace listing: ChatGPT Enterprise and API Platform", "2026-12-23", "https://www.fedramp.gov/marketplace/products/FR2533155773/", "fr_openai"),
@@ -43,6 +50,7 @@ SOURCES = {
     "fr-claude": ("FedRAMP", "Marketplace listing: Claude", "2026-12-23", "https://www.fedramp.gov/marketplace/products/FR2633053633/", "fr_claude"),
 }
 OA, AN, CP, GO, PX = "OpenAI", "Anthropic", "Microsoft Copilot", "Google Gemini / Vertex AI", "Perplexity"
+DOD, DOE = "Department of Defense", "Department of Energy"
 HHS, OPM, TRE, STA = "Department of Health and Human Services", "Office of Personnel Management", "Department of the Treasury", "Department of State"
 DHS, NASA, DOC, CFTC, FCC, DOT = "Department of Homeland Security", "National Aeronautics and Space Administration", "Department of Commerce", "Commodity Futures Trading Commission", "Federal Communications Commission", "Department of Transportation"
 # Trials that news reports document but no contract record shows: (vendor, agency): (start, source)
@@ -69,6 +77,9 @@ NOTES = [
     (AN, FCC, ["273FCC27F0012"], [], "This order followed GSA's new usage-based price for Claude, announced October 27, 2026.", ["claude-pricing"]),
     (OA, FCC, ["273FCC27F0001"], [], "This order followed GSA's new usage-based price for ChatGPT, which began October 1, 2026.", ["gsa-openai-2026"]),
     (GO, FCC, ["273FCC26F0038"], [], "GSA's price for Gemini was $0.47 per agency, now extended to February 28, 2027.", ["gemini-extension", "gsa-google-2025"]),
+    (AN, DOD, [], [], "A federal appeals court ruled on September 25, 2026 that the Pentagon may bar Claude from its own work.", ["dod-ruling", "dod-ruling-law"]),
+    (AN, DOE, [], [], "Energy's top IT official said in 2026 that &ldquo;everybody wants&rdquo; Claude, and that the department first bought it in 2024. We found no 2024 contract that names it.", ["ban-responses"]),
+    (AN, None, [], [], "On August 27, 2026 a federal judge ruled that the February directive and one of the Pentagon's two designations were unlawful retaliation.", ["ban-ruling"]),
     (GO, DOT, [], [], "Transportation chose Google Workspace under a five-year, $89 million contract. It is not in our totals because no record we found for it names Gemini.", ["onegov-review"]),
     (OA, TRE, ["2099AC26F00014"], [], "Carahsoft, the seller here, lists &ldquo;Advanced Model Unit&rdquo; packs as an add-on to ChatGPT Enterprise, under the code CHATGPTAMU.", ["chatgpt-guide"]),
 ]
