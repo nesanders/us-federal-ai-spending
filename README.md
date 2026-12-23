@@ -2,7 +2,7 @@
 
 A static site showing what U.S. federal agencies spend on ChatGPT, Claude, Copilot, Gemini and other AI products, and where they say they use them.
 
-**Site:** https://nesanders.github.io/us-federal-ai-spending/ (served from `main`, folder `/docs`)
+**Site:** https://nsanders.me/us-federal-ai-spending/ (served from `main`, folder `/docs`)
 
 Every vendor, department, use, contract and reported use case has its own page. Contract pages link to the exact source responses they were built from.
 
