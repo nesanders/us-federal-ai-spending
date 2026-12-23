@@ -1,0 +1,370 @@
+omb_row,vendor,agency,use,products,license_band
+4,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft 365 Copilot GCC,1-100
+5,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,Prioritizing and categorizing incoming emails using AI,Microsoft 365 Copilot GCC,1-100
+6,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,"Editing images, videos, or other public affairs materials using AI",Microsoft 365 Copilot GCC,1-100
+8,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft 365 Copilot GCC,1-100
+9,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,Improving the quality of written communications using AI tools,Microsoft 365 Copilot GCC,1-100
+10,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,Summarizing the key points of a lengthy report using AI,Microsoft 365 Copilot GCC,1-100
+12,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,Using AI-assisted tools in word processors,Microsoft 365 Copilot GCC,1-100
+14,Microsoft Copilot,Committee for Purchase From People Who Are Blind or Significantly Disabled,Searching for agency information using a knowledge retrieval system,Microsoft 365 Copilot GCC,1-100
+22,Microsoft Copilot,Court Services and Offender Supervision Agency,Scheduling internal-to-government meetings or appointments or setting reminders using AI,Microsoft M365 Copilot AI,1001-5000
+23,Microsoft Copilot,Court Services and Offender Supervision Agency,Logging and analyzing time spent on tasks using AI-powered time management tools,Microsoft M365 Copilot AI,1001-5000
+24,Microsoft Copilot,Court Services and Offender Supervision Agency,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft M365 Copilot AI,1001-5000
+25,Microsoft Copilot,Court Services and Offender Supervision Agency,Prioritizing and categorizing incoming emails using AI,Microsoft M365 Copilot AI,1001-5000
+26,Microsoft Copilot,Court Services and Offender Supervision Agency,"Editing images, videos, or other public affairs materials using AI","Adobe Firefly, Microsoft M365 Copilot AI",1001-5000
+27,Microsoft Copilot,Court Services and Offender Supervision Agency,Scheduling and managing social media posts using AI,Microsoft M365 Copilot AI,1001-5000
+28,OpenAI,Court Services and Offender Supervision Agency,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Microsoft M365 Copilot AI, FS Pro",1001-5000
+28,Microsoft Copilot,Court Services and Offender Supervision Agency,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Microsoft M365 Copilot AI, FS Pro",1001-5000
+29,Microsoft Copilot,Court Services and Offender Supervision Agency,Improving the quality of written communications using AI tools,"Grammarly, Microsoft M365 Copilot AI, FS Pro",1001-5000
+30,OpenAI,Court Services and Offender Supervision Agency,Summarizing the key points of a lengthy report using AI,"ChatGPT, Microsoft M365 Copilot AI",1001-5000
+30,Microsoft Copilot,Court Services and Offender Supervision Agency,Summarizing the key points of a lengthy report using AI,"ChatGPT, Microsoft M365 Copilot AI",1001-5000
+31,Microsoft Copilot,Court Services and Offender Supervision Agency,Creating visual representations of data sets for reports or presentations using AI,Microsoft M365 Copilot AI,1001-5000
+32,Microsoft Copilot,Court Services and Offender Supervision Agency,Using AI-assisted tools in word processors,"Grammarly, Microsoft M365 Copilot AI, FS Pro",1001-5000
+33,Microsoft Copilot,Court Services and Offender Supervision Agency,Generating code using AI,Microsoft M365 Copilot AI,1001-5000
+34,OpenAI,Court Services and Offender Supervision Agency,Searching for agency information using a knowledge retrieval system,"ChatGPT, Microsoft M365 Copilot AI",1001-5000
+34,Microsoft Copilot,Court Services and Offender Supervision Agency,Searching for agency information using a knowledge retrieval system,"ChatGPT, Microsoft M365 Copilot AI",1001-5000
+52,Microsoft Copilot,Department of Agriculture,Using AI-assisted tools in word processors,Microsoft Copilot,101-1000
+53,Microsoft Copilot,Department of Agriculture,Generating code using AI,GitHub Copilot,101-1000
+54,Microsoft Copilot,Department of Agriculture,Searching for agency information using a knowledge retrieval system,Microsoft Copilot Chat,"50,000+"
+68,Microsoft Copilot,Department of Commerce,"Generating first drafts of documents, briefing, or communication materials using AI","MS 365 Copilot, Copilot Chat, PRISM/Bidscale",1-100
+69,OpenAI,Department of Commerce,Improving the quality of written communications using AI tools,"Open AI, Salesforce Agentforce","50,000+"
+71,OpenAI,Department of Commerce,Creating visual representations of data sets for reports or presentations using AI,"MS Copilot, ChatGPT",1-100
+71,Microsoft Copilot,Department of Commerce,Creating visual representations of data sets for reports or presentations using AI,"MS Copilot, ChatGPT",1-100
+73,OpenAI,Department of Commerce,Generating code using AI,"GitLab Duo, ChatGPT",101-1000
+74,OpenAI,Department of Commerce,Searching for agency information using a knowledge retrieval system,"AWS Bedrock, Azure OpenAI - Simple Chat, Salesforce Agentforce",1001-5000
+74,Amazon Bedrock / Q,Department of Commerce,Searching for agency information using a knowledge retrieval system,"AWS Bedrock, Azure OpenAI - Simple Chat, Salesforce Agentforce",1001-5000
+88,OpenAI,Department of Energy,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+88,Anthropic,Department of Energy,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+88,Google Gemini / Vertex AI,Department of Energy,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+88,Microsoft Copilot,Department of Energy,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+89,OpenAI,Department of Energy,Improving the quality of written communications using AI tools,"ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+89,Anthropic,Department of Energy,Improving the quality of written communications using AI tools,"ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+89,Google Gemini / Vertex AI,Department of Energy,Improving the quality of written communications using AI tools,"ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+89,Microsoft Copilot,Department of Energy,Improving the quality of written communications using AI tools,"ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+94,OpenAI,Department of Energy,Searching for agency information using a knowledge retrieval system,"OpenText Content Server, ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+94,Anthropic,Department of Energy,Searching for agency information using a knowledge retrieval system,"OpenText Content Server, ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+94,Google Gemini / Vertex AI,Department of Energy,Searching for agency information using a knowledge retrieval system,"OpenText Content Server, ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+94,Microsoft Copilot,Department of Energy,Searching for agency information using a knowledge retrieval system,"OpenText Content Server, ChatGPT Enterprise, Microsoft CoPilot, Gemini, Claude,","10,000-50,000"
+102,Microsoft Copilot,Department of Health and Human Services,Scheduling internal-to-government meetings or appointments or setting reminders using AI,"Microsoft Outlook, Microsoft Teams, Microsoft 365 Copilot","5001-10,000"
+103,Microsoft Copilot,Department of Health and Human Services,Logging and analyzing time spent on tasks using AI-powered time management tools,"Asana, Microsoft 365 Copilot, Monday.com",1-100
+104,OpenAI,Department of Health and Human Services,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI","Microsoft Teams, Microsoft 365 Copilot, ChatGPT, CHIRP, Otter AI, Slack","10,000-50,000"
+104,Microsoft Copilot,Department of Health and Human Services,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI","Microsoft Teams, Microsoft 365 Copilot, ChatGPT, CHIRP, Otter AI, Slack","10,000-50,000"
+105,Microsoft Copilot,Department of Health and Human Services,Prioritizing and categorizing incoming emails using AI,"Microsoft Outlook, Microsoft 365 Copilot","5001-10,000"
+106,OpenAI,Department of Health and Human Services,"Editing images, videos, or other public affairs materials using AI","Adobe Firefly, Gemini, Microsoft 365 Copilot, DALL-E, Biorender, Canva, ChatGPT","5001-10,000"
+106,Google Gemini / Vertex AI,Department of Health and Human Services,"Editing images, videos, or other public affairs materials using AI","Adobe Firefly, Gemini, Microsoft 365 Copilot, DALL-E, Biorender, Canva, ChatGPT","5001-10,000"
+106,Microsoft Copilot,Department of Health and Human Services,"Editing images, videos, or other public affairs materials using AI","Adobe Firefly, Gemini, Microsoft 365 Copilot, DALL-E, Biorender, Canva, ChatGPT","5001-10,000"
+107,OpenAI,Department of Health and Human Services,Scheduling and managing social media posts using AI,"Sprout Social, ChatGPT, xAI gov",101-1000
+107,xAI Grok,Department of Health and Human Services,Scheduling and managing social media posts using AI,"Sprout Social, ChatGPT, xAI gov",101-1000
+108,OpenAI,Department of Health and Human Services,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft 365 Copilot Chat, Microsoft 365 Copilot, AWS, ChatGPT, Gemini, xAI gov, CHIRP, Claude, EndNote, Microsoft Azure, Synthesia, Zotero, Credal + Claude and GPT API","10,000-50,000"
+108,Anthropic,Department of Health and Human Services,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft 365 Copilot Chat, Microsoft 365 Copilot, AWS, ChatGPT, Gemini, xAI gov, CHIRP, Claude, EndNote, Microsoft Azure, Synthesia, Zotero, Credal + Claude and GPT API","10,000-50,000"
+108,Google Gemini / Vertex AI,Department of Health and Human Services,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft 365 Copilot Chat, Microsoft 365 Copilot, AWS, ChatGPT, Gemini, xAI gov, CHIRP, Claude, EndNote, Microsoft Azure, Synthesia, Zotero, Credal + Claude and GPT API","10,000-50,000"
+108,Microsoft Copilot,Department of Health and Human Services,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft 365 Copilot Chat, Microsoft 365 Copilot, AWS, ChatGPT, Gemini, xAI gov, CHIRP, Claude, EndNote, Microsoft Azure, Synthesia, Zotero, Credal + Claude and GPT API","10,000-50,000"
+108,xAI Grok,Department of Health and Human Services,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft 365 Copilot Chat, Microsoft 365 Copilot, AWS, ChatGPT, Gemini, xAI gov, CHIRP, Claude, EndNote, Microsoft Azure, Synthesia, Zotero, Credal + Claude and GPT API","10,000-50,000"
+109,OpenAI,Department of Health and Human Services,Improving the quality of written communications using AI tools,"Microsoft 365 Copilot Chat, Grammarly, Microsoft 365 Copilot, ChatGPT, Perplexity, Stanford Storm, CHIRP, Credal + Claude and GPT API","10,000-50,000"
+109,Anthropic,Department of Health and Human Services,Improving the quality of written communications using AI tools,"Microsoft 365 Copilot Chat, Grammarly, Microsoft 365 Copilot, ChatGPT, Perplexity, Stanford Storm, CHIRP, Credal + Claude and GPT API","10,000-50,000"
+109,Microsoft Copilot,Department of Health and Human Services,Improving the quality of written communications using AI tools,"Microsoft 365 Copilot Chat, Grammarly, Microsoft 365 Copilot, ChatGPT, Perplexity, Stanford Storm, CHIRP, Credal + Claude and GPT API","10,000-50,000"
+109,Perplexity,Department of Health and Human Services,Improving the quality of written communications using AI tools,"Microsoft 365 Copilot Chat, Grammarly, Microsoft 365 Copilot, ChatGPT, Perplexity, Stanford Storm, CHIRP, Credal + Claude and GPT API","10,000-50,000"
+110,OpenAI,Department of Health and Human Services,Summarizing the key points of a lengthy report using AI,"Microsoft 365 Copilot Chat, Consensus, Adobe AI Assistant, ChatGPT, Perplexity, Claude, Cortellis, OFF-X, Gemini, Gemma (open LLM, Google Deep Mind), Microsoft 365 Copilot, scite.AI","10,000-50,000"
+110,Anthropic,Department of Health and Human Services,Summarizing the key points of a lengthy report using AI,"Microsoft 365 Copilot Chat, Consensus, Adobe AI Assistant, ChatGPT, Perplexity, Claude, Cortellis, OFF-X, Gemini, Gemma (open LLM, Google Deep Mind), Microsoft 365 Copilot, scite.AI","10,000-50,000"
+110,Google Gemini / Vertex AI,Department of Health and Human Services,Summarizing the key points of a lengthy report using AI,"Microsoft 365 Copilot Chat, Consensus, Adobe AI Assistant, ChatGPT, Perplexity, Claude, Cortellis, OFF-X, Gemini, Gemma (open LLM, Google Deep Mind), Microsoft 365 Copilot, scite.AI","10,000-50,000"
+110,Microsoft Copilot,Department of Health and Human Services,Summarizing the key points of a lengthy report using AI,"Microsoft 365 Copilot Chat, Consensus, Adobe AI Assistant, ChatGPT, Perplexity, Claude, Cortellis, OFF-X, Gemini, Gemma (open LLM, Google Deep Mind), Microsoft 365 Copilot, scite.AI","10,000-50,000"
+110,Perplexity,Department of Health and Human Services,Summarizing the key points of a lengthy report using AI,"Microsoft 365 Copilot Chat, Consensus, Adobe AI Assistant, ChatGPT, Perplexity, Claude, Cortellis, OFF-X, Gemini, Gemma (open LLM, Google Deep Mind), Microsoft 365 Copilot, scite.AI","10,000-50,000"
+111,OpenAI,Department of Health and Human Services,Creating visual representations of data sets for reports or presentations using AI,"Tableau, Biorender, ChatGPT, Microsoft 365 Copilot, Gemini",1001-5000
+111,Google Gemini / Vertex AI,Department of Health and Human Services,Creating visual representations of data sets for reports or presentations using AI,"Tableau, Biorender, ChatGPT, Microsoft 365 Copilot, Gemini",1001-5000
+111,Microsoft Copilot,Department of Health and Human Services,Creating visual representations of data sets for reports or presentations using AI,"Tableau, Biorender, ChatGPT, Microsoft 365 Copilot, Gemini",1001-5000
+112,OpenAI,Department of Health and Human Services,Using AI-assisted tools in word processors,"Microsoft Word, Microsoft 365 Copilot, Grammarly, ChatGPT, Gemini, Signals ELN","10,000-50,000"
+112,Google Gemini / Vertex AI,Department of Health and Human Services,Using AI-assisted tools in word processors,"Microsoft Word, Microsoft 365 Copilot, Grammarly, ChatGPT, Gemini, Signals ELN","10,000-50,000"
+112,Microsoft Copilot,Department of Health and Human Services,Using AI-assisted tools in word processors,"Microsoft Word, Microsoft 365 Copilot, Grammarly, ChatGPT, Gemini, Signals ELN","10,000-50,000"
+113,OpenAI,Department of Health and Human Services,Generating code using AI,"Credal + Claude and GPT API, Amazon Q Developer, GitHub Copilot, Anaconda AI Navigator, ChatGPT, Claude, Gemini, IntelliJ IDEA Ult, Logi AI Prompt Builder, Microsoft 365 Copilot, Plantir Foundry, Sourcegraph","5001-10,000"
+113,Anthropic,Department of Health and Human Services,Generating code using AI,"Credal + Claude and GPT API, Amazon Q Developer, GitHub Copilot, Anaconda AI Navigator, ChatGPT, Claude, Gemini, IntelliJ IDEA Ult, Logi AI Prompt Builder, Microsoft 365 Copilot, Plantir Foundry, Sourcegraph","5001-10,000"
+113,Google Gemini / Vertex AI,Department of Health and Human Services,Generating code using AI,"Credal + Claude and GPT API, Amazon Q Developer, GitHub Copilot, Anaconda AI Navigator, ChatGPT, Claude, Gemini, IntelliJ IDEA Ult, Logi AI Prompt Builder, Microsoft 365 Copilot, Plantir Foundry, Sourcegraph","5001-10,000"
+113,Microsoft Copilot,Department of Health and Human Services,Generating code using AI,"Credal + Claude and GPT API, Amazon Q Developer, GitHub Copilot, Anaconda AI Navigator, ChatGPT, Claude, Gemini, IntelliJ IDEA Ult, Logi AI Prompt Builder, Microsoft 365 Copilot, Plantir Foundry, Sourcegraph","5001-10,000"
+113,Amazon Bedrock / Q,Department of Health and Human Services,Generating code using AI,"Credal + Claude and GPT API, Amazon Q Developer, GitHub Copilot, Anaconda AI Navigator, ChatGPT, Claude, Gemini, IntelliJ IDEA Ult, Logi AI Prompt Builder, Microsoft 365 Copilot, Plantir Foundry, Sourcegraph","5001-10,000"
+114,OpenAI,Department of Health and Human Services,Searching for agency information using a knowledge retrieval system,"Credal + Claude and GPT API, Palantir Foundry, Googla Appliance, Microsoft 365 Copilot Chat, ChatGPT, Gemini, Microsoft 365 Copilot, ScanSnap AI, ServiceNow","10,000-50,000"
+114,Anthropic,Department of Health and Human Services,Searching for agency information using a knowledge retrieval system,"Credal + Claude and GPT API, Palantir Foundry, Googla Appliance, Microsoft 365 Copilot Chat, ChatGPT, Gemini, Microsoft 365 Copilot, ScanSnap AI, ServiceNow","10,000-50,000"
+114,Google Gemini / Vertex AI,Department of Health and Human Services,Searching for agency information using a knowledge retrieval system,"Credal + Claude and GPT API, Palantir Foundry, Googla Appliance, Microsoft 365 Copilot Chat, ChatGPT, Gemini, Microsoft 365 Copilot, ScanSnap AI, ServiceNow","10,000-50,000"
+114,Microsoft Copilot,Department of Health and Human Services,Searching for agency information using a knowledge retrieval system,"Credal + Claude and GPT API, Palantir Foundry, Googla Appliance, Microsoft 365 Copilot Chat, ChatGPT, Gemini, Microsoft 365 Copilot, ScanSnap AI, ServiceNow","10,000-50,000"
+115,OpenAI,Department of Health and Human Services,Identifying and cataloging items in a storage room using AI-driven image recognition,"Microsoft AI Builder, Azure OpenAI Service, Google Lens",101-1000
+116,OpenAI,Department of Health and Human Services,"Managing or implementing security controls for information systems (e.g., cybersecurity) using AI","Crowdstrike, Purvue, Microsoft Defender, Absolute, ChatGPT, Cylance, BigFix, Ivanti, Palo Alto Firewall, SentinelOne","50,000+"
+125,Microsoft Copilot,Department of Homeland Security,Prioritizing and categorizing incoming emails using AI,M365 Copilot,101-1000
+126,Google Gemini / Vertex AI,Department of Homeland Security,"Editing images, videos, or other public affairs materials using AI",Flow aka Veo 3; Firefly,101-1000
+128,Microsoft Copilot,Department of Homeland Security,"Generating first drafts of documents, briefing, or communication materials using AI","OpenWebUI, Bedrock, Copilot Chat, Ask Hamilton, NIPRGPT, CamoGPT, AcqBot","10,000-50,000"
+128,Amazon Bedrock / Q,Department of Homeland Security,"Generating first drafts of documents, briefing, or communication materials using AI","OpenWebUI, Bedrock, Copilot Chat, Ask Hamilton, NIPRGPT, CamoGPT, AcqBot","10,000-50,000"
+129,Microsoft Copilot,Department of Homeland Security,Improving the quality of written communications using AI tools,"OpenWebUI, Bedrock, Copilot Chat, Ask Hamilton, NIPRGPT, CamoGPT, AcqBot","10,000-50,000"
+129,Amazon Bedrock / Q,Department of Homeland Security,Improving the quality of written communications using AI tools,"OpenWebUI, Bedrock, Copilot Chat, Ask Hamilton, NIPRGPT, CamoGPT, AcqBot","10,000-50,000"
+130,Microsoft Copilot,Department of Homeland Security,Summarizing the key points of a lengthy report using AI,"OpenWebUI, Bedrock, Copilot Chat, Ask Hamilton, NIPRGPT, CamoGPT, AcqBot","10,000-50,000"
+130,Amazon Bedrock / Q,Department of Homeland Security,Summarizing the key points of a lengthy report using AI,"OpenWebUI, Bedrock, Copilot Chat, Ask Hamilton, NIPRGPT, CamoGPT, AcqBot","10,000-50,000"
+131,Microsoft Copilot,Department of Homeland Security,Creating visual representations of data sets for reports or presentations using AI,"Azure Synapse Analytics, Copilot","5001-10,000"
+132,Microsoft Copilot,Department of Homeland Security,Using AI-assisted tools in word processors,"Adobe Premiere Spech to Text, Copilot","5001-10,000"
+133,Microsoft Copilot,Department of Homeland Security,Generating code using AI,"Poolside, Copilot, Ask Hamilton, Github Copilot, AI Foundry, Powerautomate AI Builder, CamoGPT, NIPRGPT",1001-5000
+134,Google Gemini / Vertex AI,Department of Homeland Security,Searching for agency information using a knowledge retrieval system,"RelativityOne, ServiceNow, Einstein, Vertex AI, Copilot,","50,000+"
+134,Microsoft Copilot,Department of Homeland Security,Searching for agency information using a knowledge retrieval system,"RelativityOne, ServiceNow, Einstein, Vertex AI, Copilot,","50,000+"
+136,Microsoft Copilot,Department of Homeland Security,"Managing or implementing security controls for information systems (e.g., cybersecurity) using AI","Andesite, Microsoft Security Copilot",101-1000
+144,Microsoft Copilot,Department of Housing and Urban Development,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft Copilot,1-100
+148,Microsoft Copilot,Department of Housing and Urban Development,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,1-100
+149,Microsoft Copilot,Department of Housing and Urban Development,Improving the quality of written communications using AI tools,Microsoft Copilot,1-100
+150,Microsoft Copilot,Department of Housing and Urban Development,Summarizing the key points of a lengthy report using AI,Microsoft Copilot,1-100
+151,Microsoft Copilot,Department of Housing and Urban Development,Creating visual representations of data sets for reports or presentations using AI,Microsoft Copilot,1-100
+152,Microsoft Copilot,Department of Housing and Urban Development,Using AI-assisted tools in word processors,Microsoft Copilot,1-100
+154,Microsoft Copilot,Department of Housing and Urban Development,Searching for agency information using a knowledge retrieval system,Microsoft Copilot,1-100
+166,OpenAI,Department of State,"Editing images, videos, or other public affairs materials using AI","HeyGen, ChatGPT","5001-10,000"
+168,OpenAI,Department of State,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Gemini, Claude, Grammarly","5001-10,000"
+168,Anthropic,Department of State,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Gemini, Claude, Grammarly","5001-10,000"
+168,Google Gemini / Vertex AI,Department of State,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Gemini, Claude, Grammarly","5001-10,000"
+169,OpenAI,Department of State,Improving the quality of written communications using AI tools,"Grammarly, ChatGPT, Gemini, Claude, NotebookLM","5001-10,000"
+169,Anthropic,Department of State,Improving the quality of written communications using AI tools,"Grammarly, ChatGPT, Gemini, Claude, NotebookLM","5001-10,000"
+169,Google Gemini / Vertex AI,Department of State,Improving the quality of written communications using AI tools,"Grammarly, ChatGPT, Gemini, Claude, NotebookLM","5001-10,000"
+170,OpenAI,Department of State,Summarizing the key points of a lengthy report using AI,"ChatGPT, Gemini, Claude, Grammarly, Perplexity, NotebookLM","5001-10,000"
+170,Anthropic,Department of State,Summarizing the key points of a lengthy report using AI,"ChatGPT, Gemini, Claude, Grammarly, Perplexity, NotebookLM","5001-10,000"
+170,Google Gemini / Vertex AI,Department of State,Summarizing the key points of a lengthy report using AI,"ChatGPT, Gemini, Claude, Grammarly, Perplexity, NotebookLM","5001-10,000"
+170,Perplexity,Department of State,Summarizing the key points of a lengthy report using AI,"ChatGPT, Gemini, Claude, Grammarly, Perplexity, NotebookLM","5001-10,000"
+171,Google Gemini / Vertex AI,Department of State,Creating visual representations of data sets for reports or presentations using AI,"NotebookLM, HeyGen",1-100
+173,OpenAI,Department of State,Generating code using AI,"ChatGPT, Claude",1001-5000
+173,Anthropic,Department of State,Generating code using AI,"ChatGPT, Claude",1001-5000
+174,OpenAI,Department of State,Searching for agency information using a knowledge retrieval system,"ChatGPT, Claude","5001-10,000"
+174,Anthropic,Department of State,Searching for agency information using a knowledge retrieval system,"ChatGPT, Claude","5001-10,000"
+178,OpenAI,Department of State,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Gemini, NotebookLM, Perplexity",1001-5000
+178,Anthropic,Department of State,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Gemini, NotebookLM, Perplexity",1001-5000
+178,Google Gemini / Vertex AI,Department of State,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Gemini, NotebookLM, Perplexity",1001-5000
+178,Perplexity,Department of State,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Gemini, NotebookLM, Perplexity",1001-5000
+186,Microsoft Copilot,Department of the Interior,"Editing images, videos, or other public affairs materials using AI",Microsoft Copilot,1-100
+188,Microsoft Copilot,Department of the Interior,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,1-100
+189,Microsoft Copilot,Department of the Interior,Improving the quality of written communications using AI tools,Synthesia; Microsoft Copilot & Copilot Chat,"50,000+"
+190,Microsoft Copilot,Department of the Interior,Summarizing the key points of a lengthy report using AI,Microsoft Copilot,101-1000
+193,Anthropic,Department of the Interior,Generating code using AI,GitHub Copilot for Visual Studio; Schoology; Claude Code; Splunk AI Assistant for SPL (Splunk Search Processing Language),101-1000
+193,Microsoft Copilot,Department of the Interior,Generating code using AI,GitHub Copilot for Visual Studio; Schoology; Claude Code; Splunk AI Assistant for SPL (Splunk Search Processing Language),101-1000
+208,OpenAI,Department of Labor,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Gemini, Claude",Not reported
+208,Anthropic,Department of Labor,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Gemini, Claude",Not reported
+208,Google Gemini / Vertex AI,Department of Labor,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Gemini, Claude",Not reported
+210,OpenAI,Department of Labor,Summarizing the key points of a lengthy report using AI,"ChatGPT, Perplexity",Not reported
+210,Perplexity,Department of Labor,Summarizing the key points of a lengthy report using AI,"ChatGPT, Perplexity",Not reported
+212,Microsoft Copilot,Department of Labor,Using AI-assisted tools in word processors,"Grammarly, Microsoft Copilot",Not reported
+213,Microsoft Copilot,Department of Labor,Generating code using AI,"Poolside, GitHub Copilot",Not reported
+214,OpenAI,Department of Labor,Searching for agency information using a knowledge retrieval system,"ChatGPT, Gemini, Claude",Not reported
+214,Anthropic,Department of Labor,Searching for agency information using a knowledge retrieval system,"ChatGPT, Gemini, Claude",Not reported
+214,Google Gemini / Vertex AI,Department of Labor,Searching for agency information using a knowledge retrieval system,"ChatGPT, Gemini, Claude",Not reported
+234,Amazon Bedrock / Q,Department of Transportation,Searching for agency information using a knowledge retrieval system,"Databricks, Bedrock, Foundry",101-1000
+268,Microsoft Copilot,Department of Veterans Affairs,"Generating first drafts of documents, briefing, or communication materials using AI","Power Automate AI Builder, Microsoft Dynamics D365 CoPilot, Microsoft Copilot Chat","50,000+"
+273,Microsoft Copilot,Department of Veterans Affairs,Generating code using AI,GitHub Copilot,1001-5000
+288,OpenAI,Department of Veterans Affairs,"Generating first drafts of documents, briefing, or communication materials using AI",ChatGPT,Not reported
+290,OpenAI,Department of Veterans Affairs,Summarizing the key points of a lengthy report using AI,OpenAI,Not reported
+292,Microsoft Copilot,Department of Veterans Affairs,Using AI-assisted tools in word processors,Microsoft Copilot,Not reported
+293,Microsoft Copilot,Department of Veterans Affairs,Generating code using AI,Github Copilot,Not reported
+304,OpenAI,Environmental Protection Agency,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI","Microsoft365 Copilot, Azure Open AI","10,000-50,000"
+304,Microsoft Copilot,Environmental Protection Agency,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI","Microsoft365 Copilot, Azure Open AI","10,000-50,000"
+305,Microsoft Copilot,Environmental Protection Agency,Prioritizing and categorizing incoming emails using AI,Microsoft365 Copilot,1-100
+308,OpenAI,Environmental Protection Agency,"Generating first drafts of documents, briefing, or communication materials using AI","Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+308,Microsoft Copilot,Environmental Protection Agency,"Generating first drafts of documents, briefing, or communication materials using AI","Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+309,OpenAI,Environmental Protection Agency,Improving the quality of written communications using AI tools,"Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+309,Microsoft Copilot,Environmental Protection Agency,Improving the quality of written communications using AI tools,"Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+310,OpenAI,Environmental Protection Agency,Summarizing the key points of a lengthy report using AI,"Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+310,Microsoft Copilot,Environmental Protection Agency,Summarizing the key points of a lengthy report using AI,"Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+311,OpenAI,Environmental Protection Agency,Creating visual representations of data sets for reports or presentations using AI,"Azure OpenAI, Microsoft365 Copilot, Qlik Predict","10,000-50,000"
+311,Microsoft Copilot,Environmental Protection Agency,Creating visual representations of data sets for reports or presentations using AI,"Azure OpenAI, Microsoft365 Copilot, Qlik Predict","10,000-50,000"
+312,Microsoft Copilot,Environmental Protection Agency,Using AI-assisted tools in word processors,Microsoft365 Copilot,1-100
+313,OpenAI,Environmental Protection Agency,Generating code using AI,"GitHub Copilot, Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+313,Microsoft Copilot,Environmental Protection Agency,Generating code using AI,"GitHub Copilot, Azure OpenAI, Microsoft365 Copilot","10,000-50,000"
+314,Microsoft Copilot,Environmental Protection Agency,Searching for agency information using a knowledge retrieval system,"Relativity, Microsoft365 Copilot, Google Search","10,000-50,000"
+322,Microsoft Copilot,Export-Import Bank of the U.S.,Scheduling internal-to-government meetings or appointments or setting reminders using AI,Microsoft M365 Copilot AI,101-1000
+323,Microsoft Copilot,Export-Import Bank of the U.S.,Logging and analyzing time spent on tasks using AI-powered time management tools,Microsoft M365 Copilot AI,101-1000
+324,Microsoft Copilot,Export-Import Bank of the U.S.,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft M365 Copilot AI,101-1000
+325,Microsoft Copilot,Export-Import Bank of the U.S.,Prioritizing and categorizing incoming emails using AI,Microsoft M365 Copilot AI,101-1000
+326,Microsoft Copilot,Export-Import Bank of the U.S.,"Editing images, videos, or other public affairs materials using AI",Microsoft M365 Copilot AI,101-1000
+327,Microsoft Copilot,Export-Import Bank of the U.S.,Scheduling and managing social media posts using AI,Microsoft M365 Copilot AI,101-1000
+328,Microsoft Copilot,Export-Import Bank of the U.S.,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft M365 Copilot AI,101-1000
+329,Microsoft Copilot,Export-Import Bank of the U.S.,Improving the quality of written communications using AI tools,Microsoft M365 Copilot AI,101-1000
+330,Microsoft Copilot,Export-Import Bank of the U.S.,Summarizing the key points of a lengthy report using AI,Microsoft M365 Copilot AI,101-1000
+331,Microsoft Copilot,Export-Import Bank of the U.S.,Creating visual representations of data sets for reports or presentations using AI,Microsoft M365 Copilot AI,101-1000
+332,Microsoft Copilot,Export-Import Bank of the U.S.,Using AI-assisted tools in word processors,Microsoft M365 Copilot AI,101-1000
+333,Microsoft Copilot,Export-Import Bank of the U.S.,Generating code using AI,Microsoft M365 Copilot AI,101-1000
+334,Microsoft Copilot,Export-Import Bank of the U.S.,Searching for agency information using a knowledge retrieval system,Microsoft M365 Copilot AI,101-1000
+364,Microsoft Copilot,Federal Communications Commission,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft Teams integrated with Microsoft Copilot,1001-5000
+368,Microsoft Copilot,Federal Communications Commission,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,101-1000
+369,Microsoft Copilot,Federal Communications Commission,Improving the quality of written communications using AI tools,Microsoft Copilot,101-1000
+370,Microsoft Copilot,Federal Communications Commission,Summarizing the key points of a lengthy report using AI,Microsoft Copilot,101-1000
+372,Microsoft Copilot,Federal Communications Commission,Using AI-assisted tools in word processors,Microsoft Copilot,101-1000
+373,OpenAI,Federal Communications Commission,Generating code using AI,"Microsoft Copilot, AWS Q Developer, Microsoft Azure Open AI",101-1000
+373,Microsoft Copilot,Federal Communications Commission,Generating code using AI,"Microsoft Copilot, AWS Q Developer, Microsoft Azure Open AI",101-1000
+373,Amazon Bedrock / Q,Federal Communications Commission,Generating code using AI,"Microsoft Copilot, AWS Q Developer, Microsoft Azure Open AI",101-1000
+386,Microsoft Copilot,Federal Deposit Insurance Corporation,"Editing images, videos, or other public affairs materials using AI","Photoshop, Adobe Premier, Microsoft Paint Limited Copilot","5001-10,000"
+393,Microsoft Copilot,Federal Deposit Insurance Corporation,Generating code using AI,"GitHub Copilot, Appian",101-1000
+408,OpenAI,Federal Energy Regulatory Commission,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft 365 Copilot, Azure Open AI",101-1000
+408,Microsoft Copilot,Federal Energy Regulatory Commission,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft 365 Copilot, Azure Open AI",101-1000
+410,OpenAI,Federal Energy Regulatory Commission,Summarizing the key points of a lengthy report using AI,"Microsoft 365 Copilot, Azure Open AI",101-1000
+410,Microsoft Copilot,Federal Energy Regulatory Commission,Summarizing the key points of a lengthy report using AI,"Microsoft 365 Copilot, Azure Open AI",101-1000
+412,Microsoft Copilot,Federal Energy Regulatory Commission,Using AI-assisted tools in word processors,Microsoft 365 Copilot,101-1000
+413,Microsoft Copilot,Federal Energy Regulatory Commission,Generating code using AI,GitHub Copilot,1-100
+414,Microsoft Copilot,Federal Energy Regulatory Commission,Searching for agency information using a knowledge retrieval system,Microsoft 365 Copilot,101-1000
+428,Microsoft Copilot,Federal Housing Finance Agency,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft Copilot, Microsoft 365 suite (Teams, SharePoint, Excel, PowerPoint, Word), Apple iOS",101-1000
+432,Microsoft Copilot,Federal Housing Finance Agency,Using AI-assisted tools in word processors,Microsoft Copilot,1-100
+434,Microsoft Copilot,Federal Housing Finance Agency,Searching for agency information using a knowledge retrieval system,Microsoft Copilot,1-100
+444,Microsoft Copilot,Federal Labor Relations Authority,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft Copilot / Teams,Not reported
+448,OpenAI,Federal Labor Relations Authority,"Generating first drafts of documents, briefing, or communication materials using AI",ChatGPT,1-100
+449,OpenAI,Federal Labor Relations Authority,Improving the quality of written communications using AI tools,ChatGPT,1-100
+450,OpenAI,Federal Labor Relations Authority,Summarizing the key points of a lengthy report using AI,ChatGPT,1-100
+451,OpenAI,Federal Labor Relations Authority,Creating visual representations of data sets for reports or presentations using AI,ChatGPT,1-100
+452,Microsoft Copilot,Federal Labor Relations Authority,Using AI-assisted tools in word processors,Microsoft Copilot,1-100
+454,OpenAI,Federal Labor Relations Authority,Searching for agency information using a knowledge retrieval system,"ChatGPT, Notebook LLM, Gemini",1-100
+454,Google Gemini / Vertex AI,Federal Labor Relations Authority,Searching for agency information using a knowledge retrieval system,"ChatGPT, Notebook LLM, Gemini",1-100
+484,Microsoft Copilot,Federal Trade Commission,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",CoPilot,1001-5000
+485,Microsoft Copilot,Federal Trade Commission,Prioritizing and categorizing incoming emails using AI,CoPilot,1001-5000
+488,Microsoft Copilot,Federal Trade Commission,"Generating first drafts of documents, briefing, or communication materials using AI",CoPilot,1001-5000
+490,Microsoft Copilot,Federal Trade Commission,Summarizing the key points of a lengthy report using AI,CoPilot; Relativity Technology Assisted Review,1001-5000
+492,Microsoft Copilot,Federal Trade Commission,Using AI-assisted tools in word processors,CoPilot,1001-5000
+504,Google Gemini / Vertex AI,General Services Administration,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Gemini for Google Workspace,"10,000-50,000"
+506,Google Gemini / Vertex AI,General Services Administration,"Editing images, videos, or other public affairs materials using AI",Gemini for Google Workspace,"10,000-50,000"
+508,Google Gemini / Vertex AI,General Services Administration,"Generating first drafts of documents, briefing, or communication materials using AI",Gemini for Google Workspace,"10,000-50,000"
+509,Google Gemini / Vertex AI,General Services Administration,Improving the quality of written communications using AI tools,Gemini for Google Workspace,Not reported
+510,Google Gemini / Vertex AI,General Services Administration,Summarizing the key points of a lengthy report using AI,Gemini for Google Workspace,"10,000-50,000"
+512,Google Gemini / Vertex AI,General Services Administration,Using AI-assisted tools in word processors,Gemini for Google Workspace,"10,000-50,000"
+513,Microsoft Copilot,General Services Administration,Generating code using AI,Github Copilot,101-1000
+514,Anthropic,General Services Administration,Searching for agency information using a knowledge retrieval system,"Claude, Meta and Gemini LLM models through USAi","5001-10,000"
+514,Google Gemini / Vertex AI,General Services Administration,Searching for agency information using a knowledge retrieval system,"Claude, Meta and Gemini LLM models through USAi","5001-10,000"
+529,Microsoft Copilot,Morris K. Udall and Stewart L. Udall Foundation,Improving the quality of written communications using AI tools,Microsoft CoPilot,1-100
+532,Microsoft Copilot,Morris K. Udall and Stewart L. Udall Foundation,Using AI-assisted tools in word processors,Microsoft CoPilot,1-100
+548,Google Gemini / Vertex AI,National Aeronautics and Space Administration,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft Copilot, Gemini, Azure",1001-5000
+548,Microsoft Copilot,National Aeronautics and Space Administration,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft Copilot, Gemini, Azure",1001-5000
+549,Microsoft Copilot,National Aeronautics and Space Administration,Improving the quality of written communications using AI tools,Microsoft Copilot,1-100
+550,OpenAI,National Aeronautics and Space Administration,Summarizing the key points of a lengthy report using AI,"Microsoft Copilot, Gemini, Azure, OpenAI, Box",1001-5000
+550,Google Gemini / Vertex AI,National Aeronautics and Space Administration,Summarizing the key points of a lengthy report using AI,"Microsoft Copilot, Gemini, Azure, OpenAI, Box",1001-5000
+550,Microsoft Copilot,National Aeronautics and Space Administration,Summarizing the key points of a lengthy report using AI,"Microsoft Copilot, Gemini, Azure, OpenAI, Box",1001-5000
+552,Microsoft Copilot,National Aeronautics and Space Administration,Using AI-assisted tools in word processors,Microsoft Copilot,1001-5000
+554,Google Gemini / Vertex AI,National Aeronautics and Space Administration,Searching for agency information using a knowledge retrieval system,Gemini,1-100
+558,OpenAI,National Aeronautics and Space Administration,Curating news articles and updates based on user preferences using AI,"Azure, OpenAI",1-100
+560,Amazon Bedrock / Q,National Aeronautics and Space Administration,Finding and booking travel accommodations using AI-powered platforms,AWS Bedrock,1-100
+582,Microsoft Copilot,National Endowment for the Arts,Scheduling internal-to-government meetings or appointments or setting reminders using AI,Microsoft CoPilot,101-1000
+584,Microsoft Copilot,National Endowment for the Arts,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft CoPilot,101-1000
+585,Microsoft Copilot,National Endowment for the Arts,Prioritizing and categorizing incoming emails using AI,Microsoft CoPilot,101-1000
+588,OpenAI,National Endowment for the Arts,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft CoPilot, ChatGPT",101-1000
+588,Microsoft Copilot,National Endowment for the Arts,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft CoPilot, ChatGPT",101-1000
+590,OpenAI,National Endowment for the Arts,Summarizing the key points of a lengthy report using AI,"Microsoft CoPilot, ChatGPT",101-1000
+590,Microsoft Copilot,National Endowment for the Arts,Summarizing the key points of a lengthy report using AI,"Microsoft CoPilot, ChatGPT",101-1000
+591,OpenAI,National Endowment for the Arts,Creating visual representations of data sets for reports or presentations using AI,"Microsoft CoPilot, ChatGPT",101-1000
+591,Microsoft Copilot,National Endowment for the Arts,Creating visual representations of data sets for reports or presentations using AI,"Microsoft CoPilot, ChatGPT",101-1000
+592,Microsoft Copilot,National Endowment for the Arts,Using AI-assisted tools in word processors,Microsoft Copilot,101-1000
+593,Microsoft Copilot,National Endowment for the Arts,Generating code using AI,Github Copilot,1-100
+594,Microsoft Copilot,National Endowment for the Arts,Searching for agency information using a knowledge retrieval system,Microsoft Copilot,101-1000
+602,Microsoft Copilot,National Endowment for the Humanities,Scheduling internal-to-government meetings or appointments or setting reminders using AI,Microsoft Copilot,1-100
+604,Microsoft Copilot,National Endowment for the Humanities,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft Copilot,1-100
+605,Microsoft Copilot,National Endowment for the Humanities,Prioritizing and categorizing incoming emails using AI,Microsoft Copilot,1-100
+608,Microsoft Copilot,National Endowment for the Humanities,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,1-100
+609,Microsoft Copilot,National Endowment for the Humanities,Improving the quality of written communications using AI tools,Microsoft Copilot,1-100
+610,OpenAI,National Endowment for the Humanities,Summarizing the key points of a lengthy report using AI,"Microsoft Copilot, Azure OpenAI",1-100
+610,Microsoft Copilot,National Endowment for the Humanities,Summarizing the key points of a lengthy report using AI,"Microsoft Copilot, Azure OpenAI",1-100
+612,Microsoft Copilot,National Endowment for the Humanities,Using AI-assisted tools in word processors,Microsoft Copilot,1-100
+614,Microsoft Copilot,National Endowment for the Humanities,Searching for agency information using a knowledge retrieval system,Microsoft Copilot,1-100
+632,Microsoft Copilot,National Indian Gaming Commission,Using AI-assisted tools in word processors,Microsoft Copilot,1-100
+648,Microsoft Copilot,National Labor Relations Board,"Generating first drafts of documents, briefing, or communication materials using AI","CoPilot, Westlaw",1-100
+649,Microsoft Copilot,National Labor Relations Board,Improving the quality of written communications using AI tools,"CoPilot, Westlaw",1-100
+650,Microsoft Copilot,National Labor Relations Board,Summarizing the key points of a lengthy report using AI,"CoPilot, Westlaw",1-100
+652,Microsoft Copilot,National Labor Relations Board,Using AI-assisted tools in word processors,CoPilot,1-100
+653,Microsoft Copilot,National Labor Relations Board,Generating code using AI,GitHub CoPilot,1-100
+654,Microsoft Copilot,National Labor Relations Board,Searching for agency information using a knowledge retrieval system,CoPilot,1-100
+657,Microsoft Copilot,National Labor Relations Board,Managing and prioritizing internal service or help desk tickets using AI,"CoPilot, ServiceNow",1-100
+664,Microsoft Copilot,National Transportation Safety Board,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI","Microsoft Teams, Microsoft Copilot, Zoom",101-1000
+668,Microsoft Copilot,National Transportation Safety Board,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,101-1000
+669,Microsoft Copilot,National Transportation Safety Board,Improving the quality of written communications using AI tools,Microsoft Copilot,101-1000
+670,Microsoft Copilot,National Transportation Safety Board,Summarizing the key points of a lengthy report using AI,Microsoft Copilot,101-1000
+672,Microsoft Copilot,National Transportation Safety Board,Using AI-assisted tools in word processors,Microsoft Copilot,101-1000
+673,Microsoft Copilot,National Transportation Safety Board,Generating code using AI,"GitHub Copilot, Power Automate",101-1000
+674,Microsoft Copilot,National Transportation Safety Board,Searching for agency information using a knowledge retrieval system,Microsoft Copilot,101-1000
+708,OpenAI,Office of Personnel Management,"Generating first drafts of documents, briefing, or communication materials using AI","Grok, MS Copilot, OpenAI ChatGPT",Not reported
+708,Microsoft Copilot,Office of Personnel Management,"Generating first drafts of documents, briefing, or communication materials using AI","Grok, MS Copilot, OpenAI ChatGPT",Not reported
+708,xAI Grok,Office of Personnel Management,"Generating first drafts of documents, briefing, or communication materials using AI","Grok, MS Copilot, OpenAI ChatGPT",Not reported
+728,Microsoft Copilot,Pension Benefit Guaranty Corporation,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,1001-5000
+730,Microsoft Copilot,Pension Benefit Guaranty Corporation,Summarizing the key points of a lengthy report using AI,Microsoft Copilot,1-100
+748,Microsoft Copilot,Securities and Exchange Commission,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft Copilot 365, Vyond for Government","5001-10,000"
+749,Microsoft Copilot,Securities and Exchange Commission,Improving the quality of written communications using AI tools,"Microsoft Copilot Studio, Microsoft Copilot 365, Systran Translate Server, Bravozone","5001-10,000"
+750,Microsoft Copilot,Securities and Exchange Commission,Summarizing the key points of a lengthy report using AI,"VAO Ally, Intelligize+ AI, Microsoft Copilot 365, Bloomberg Government, Bloomberg Law, Google AI Mode, Flashpoint Ignite AI, Flashpoint Echosec AI, Magnet Copilot","5001-10,000"
+752,Microsoft Copilot,Securities and Exchange Commission,Using AI-assisted tools in word processors,"Microsoft Copilot 365, Microsoft Copilot Studio","5001-10,000"
+753,Microsoft Copilot,Securities and Exchange Commission,Generating code using AI,"GitHub Copilot, TOAD AIExplain",101-1000
+754,Microsoft Copilot,Securities and Exchange Commission,Searching for agency information using a knowledge retrieval system,"ServiceNow HR Service Delivery, Microsoft Copilot 365, Magnet Copilot","5001-10,000"
+762,Microsoft Copilot,Small Business Administration,Scheduling internal-to-government meetings or appointments or setting reminders using AI,Microsoft CoPilot,"5001-10,000"
+763,Perplexity,Small Business Administration,Logging and analyzing time spent on tasks using AI-powered time management tools,Perplexity,1-100
+764,Microsoft Copilot,Small Business Administration,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft Copilot,"5001-10,000"
+765,Perplexity,Small Business Administration,Prioritizing and categorizing incoming emails using AI,Perplexity,1-100
+768,Google Gemini / Vertex AI,Small Business Administration,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+768,Microsoft Copilot,Small Business Administration,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+768,Perplexity,Small Business Administration,"Generating first drafts of documents, briefing, or communication materials using AI","Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+769,Google Gemini / Vertex AI,Small Business Administration,Improving the quality of written communications using AI tools,"Grammarly, Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+769,Microsoft Copilot,Small Business Administration,Improving the quality of written communications using AI tools,"Grammarly, Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+769,Perplexity,Small Business Administration,Improving the quality of written communications using AI tools,"Grammarly, Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+770,Google Gemini / Vertex AI,Small Business Administration,Summarizing the key points of a lengthy report using AI,"Perplexity, Gemini",1-100
+770,Perplexity,Small Business Administration,Summarizing the key points of a lengthy report using AI,"Perplexity, Gemini",1-100
+771,Perplexity,Small Business Administration,Creating visual representations of data sets for reports or presentations using AI,"Perplexity, Tableau AI",1-100
+772,Google Gemini / Vertex AI,Small Business Administration,Using AI-assisted tools in word processors,"Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+772,Microsoft Copilot,Small Business Administration,Using AI-assisted tools in word processors,"Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+772,Perplexity,Small Business Administration,Using AI-assisted tools in word processors,"Microsoft CoPilot, Perplexity, Gemini","5001-10,000"
+773,Microsoft Copilot,Small Business Administration,Generating code using AI,"Github CoPilot, Amazon Q Developer, Perplexity",1-100
+773,Perplexity,Small Business Administration,Generating code using AI,"Github CoPilot, Amazon Q Developer, Perplexity",1-100
+773,Amazon Bedrock / Q,Small Business Administration,Generating code using AI,"Github CoPilot, Amazon Q Developer, Perplexity",1-100
+774,Google Gemini / Vertex AI,Small Business Administration,Searching for agency information using a knowledge retrieval system,"Microsoft CoPilot, Perplexity, Gemini, Salesforce Einstein","5001-10,000"
+774,Microsoft Copilot,Small Business Administration,Searching for agency information using a knowledge retrieval system,"Microsoft CoPilot, Perplexity, Gemini, Salesforce Einstein","5001-10,000"
+774,Perplexity,Small Business Administration,Searching for agency information using a knowledge retrieval system,"Microsoft CoPilot, Perplexity, Gemini, Salesforce Einstein","5001-10,000"
+785,Microsoft Copilot,Surface Transportation Board,Prioritizing and categorizing incoming emails using AI,Copilot for MS 365,101-1000
+788,Microsoft Copilot,Surface Transportation Board,"Generating first drafts of documents, briefing, or communication materials using AI",Copilot for MS 365,101-1000
+789,Microsoft Copilot,Surface Transportation Board,Improving the quality of written communications using AI tools,Copilot for MS 365,101-1000
+790,Microsoft Copilot,Surface Transportation Board,Summarizing the key points of a lengthy report using AI,Copilot for MS 365,101-1000
+791,Microsoft Copilot,Surface Transportation Board,Creating visual representations of data sets for reports or presentations using AI,Copilot for MS 365,101-1000
+792,Microsoft Copilot,Surface Transportation Board,Using AI-assisted tools in word processors,Copilot for MS 365,101-1000
+794,Microsoft Copilot,Surface Transportation Board,Searching for agency information using a knowledge retrieval system,Copilot for MS 365,101-1000
+804,Microsoft Copilot,Tennessee Valley Authority,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft Copilot,101-1000
+805,Microsoft Copilot,Tennessee Valley Authority,Prioritizing and categorizing incoming emails using AI,Microsoft Copilot,101-1000
+808,Microsoft Copilot,Tennessee Valley Authority,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,101-1000
+809,Microsoft Copilot,Tennessee Valley Authority,Improving the quality of written communications using AI tools,Microsoft Copilot,101-1000
+810,Microsoft Copilot,Tennessee Valley Authority,Summarizing the key points of a lengthy report using AI,Microsoft Copilot,101-1000
+811,Microsoft Copilot,Tennessee Valley Authority,Creating visual representations of data sets for reports or presentations using AI,Microsoft Copilot,Not reported
+812,Microsoft Copilot,Tennessee Valley Authority,Using AI-assisted tools in word processors,Microsoft Copilot,101-1000
+813,Microsoft Copilot,Tennessee Valley Authority,Generating code using AI,"Github Copilot, AWS Q",Not reported
+813,Amazon Bedrock / Q,Tennessee Valley Authority,Generating code using AI,"Github Copilot, AWS Q",Not reported
+814,Microsoft Copilot,Tennessee Valley Authority,Searching for agency information using a knowledge retrieval system,"Microsoft CoPilot, ServiceNow, Dataiku",Not reported
+825,OpenAI,Election Assistance Commission,Prioritizing and categorizing incoming emails using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+825,Anthropic,Election Assistance Commission,Prioritizing and categorizing incoming emails using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+825,Microsoft Copilot,Election Assistance Commission,Prioritizing and categorizing incoming emails using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+825,Perplexity,Election Assistance Commission,Prioritizing and categorizing incoming emails using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+826,OpenAI,Election Assistance Commission,"Editing images, videos, or other public affairs materials using AI","ChatGPT, Claude, Copilot",1-100
+826,Anthropic,Election Assistance Commission,"Editing images, videos, or other public affairs materials using AI","ChatGPT, Claude, Copilot",1-100
+826,Microsoft Copilot,Election Assistance Commission,"Editing images, videos, or other public affairs materials using AI","ChatGPT, Claude, Copilot",1-100
+828,OpenAI,Election Assistance Commission,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Claude, Copilot, Perplexity",1-100
+828,Anthropic,Election Assistance Commission,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Claude, Copilot, Perplexity",1-100
+828,Microsoft Copilot,Election Assistance Commission,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Claude, Copilot, Perplexity",1-100
+828,Perplexity,Election Assistance Commission,"Generating first drafts of documents, briefing, or communication materials using AI","ChatGPT, Claude, Copilot, Perplexity",1-100
+829,OpenAI,Election Assistance Commission,Improving the quality of written communications using AI tools,"ChatGPT, Claude, Copilot, Perplexity",1-100
+829,Anthropic,Election Assistance Commission,Improving the quality of written communications using AI tools,"ChatGPT, Claude, Copilot, Perplexity",1-100
+829,Microsoft Copilot,Election Assistance Commission,Improving the quality of written communications using AI tools,"ChatGPT, Claude, Copilot, Perplexity",1-100
+829,Perplexity,Election Assistance Commission,Improving the quality of written communications using AI tools,"ChatGPT, Claude, Copilot, Perplexity",1-100
+830,OpenAI,Election Assistance Commission,Summarizing the key points of a lengthy report using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+830,Anthropic,Election Assistance Commission,Summarizing the key points of a lengthy report using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+830,Microsoft Copilot,Election Assistance Commission,Summarizing the key points of a lengthy report using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+830,Perplexity,Election Assistance Commission,Summarizing the key points of a lengthy report using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+831,OpenAI,Election Assistance Commission,Creating visual representations of data sets for reports or presentations using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+831,Anthropic,Election Assistance Commission,Creating visual representations of data sets for reports or presentations using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+831,Microsoft Copilot,Election Assistance Commission,Creating visual representations of data sets for reports or presentations using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+831,Perplexity,Election Assistance Commission,Creating visual representations of data sets for reports or presentations using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+832,Microsoft Copilot,Election Assistance Commission,Using AI-assisted tools in word processors,"Grammarly, Copilot",1-100
+833,OpenAI,Election Assistance Commission,Generating code using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+833,Anthropic,Election Assistance Commission,Generating code using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+833,Microsoft Copilot,Election Assistance Commission,Generating code using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+833,Perplexity,Election Assistance Commission,Generating code using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+834,Microsoft Copilot,Election Assistance Commission,Searching for agency information using a knowledge retrieval system,Copilot,1-100
+836,Microsoft Copilot,Election Assistance Commission,"Managing or implementing security controls for information systems (e.g., cybersecurity) using AI","Crowdstrike Falcon, Microsoft Defender, Copilot",1-100
+838,OpenAI,Election Assistance Commission,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+838,Anthropic,Election Assistance Commission,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+838,Microsoft Copilot,Election Assistance Commission,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+838,Perplexity,Election Assistance Commission,Curating news articles and updates based on user preferences using AI,"ChatGPT, Claude, Copilot, Perplexity",1-100
+844,Microsoft Copilot,United States International Trade Commission,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI","M365 Copilot, Teams",1-100
+845,Microsoft Copilot,United States International Trade Commission,Prioritizing and categorizing incoming emails using AI,M365 Copilot,1-100
+846,Microsoft Copilot,United States International Trade Commission,"Editing images, videos, or other public affairs materials using AI",M365 Copilot,1-100
+848,Microsoft Copilot,United States International Trade Commission,"Generating first drafts of documents, briefing, or communication materials using AI",M365 Copilot,1-100
+849,Microsoft Copilot,United States International Trade Commission,Improving the quality of written communications using AI tools,M365 Copilot,1-100
+850,Microsoft Copilot,United States International Trade Commission,Summarizing the key points of a lengthy report using AI,M365 Copilot,1-100
+851,Microsoft Copilot,United States International Trade Commission,Creating visual representations of data sets for reports or presentations using AI,M365 Copilot,1-100
+852,Microsoft Copilot,United States International Trade Commission,Using AI-assisted tools in word processors,M365 Copilot,1-100
+853,Microsoft Copilot,United States International Trade Commission,Generating code using AI,M365 Copilot,1-100
+854,Microsoft Copilot,United States International Trade Commission,Searching for agency information using a knowledge retrieval system,M365 Copilot,1-100
+864,Microsoft Copilot,Office of Special Counsel,"Transcribing, summarizing, or other efforts that improve the accessibility of a virtual meeting or interview using AI",Microsoft Copilot,101-1000
+868,Microsoft Copilot,Office of Special Counsel,"Generating first drafts of documents, briefing, or communication materials using AI",Microsoft Copilot,101-1000
+869,Microsoft Copilot,Office of Special Counsel,Improving the quality of written communications using AI tools,Microsoft Copilot,101-1000
+870,Microsoft Copilot,Office of Special Counsel,Summarizing the key points of a lengthy report using AI,Microsoft Copilot,101-1000
+872,Microsoft Copilot,Office of Special Counsel,Using AI-assisted tools in word processors,Microsoft Copilot,101-1000
+892,Microsoft Copilot,United States Trade and Development Agency,Using AI-assisted tools in word processors,Microsoft Copilot,101-1000

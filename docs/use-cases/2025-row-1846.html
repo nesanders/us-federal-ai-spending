@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenAIMeta: Generative AI CDC Metadata Query Application | Federal AI Spending</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<nav class="toc" aria-label="Site"><a href="../index.html">Overview</a><a href="../vendors/index.html">Vendors</a><a href="../departments/index.html">Departments</a><a href="../uses/index.html">Uses</a><a href="../contracts/index.html">Contracts</a><a href="../about.html">Methods and data</a></nav>
+<a class="back-link" href="../uses/index.html">&larr; All uses</a>
+<h1>GenAIMeta: Generative AI CDC Metadata Query Application</h1>
+
+</div></header>
+<main class="wrap">
+<p class="lead-links"><a href="../vendors/openai.html">OpenAI</a> &middot; <a href="../departments/department-of-health-and-human-services.html">Department of Health and Human Services</a></p><section id="details" class="block"><h2>Reported details</h2><div class="card"><dl class="facts wide"><div><dt>Bureau</dt><dd>HHS/CDC</dd></div><div><dt>Stage</dt><dd>Pilot</dd></div><div><dt>Topic</dt><dd><a href="../uses/topic-health-and-medical.html">Health and Medical</a></dd></div><div><dt>Problem it solves</dt><dd>Metadata plays a crucial role in enhancing public understanding and usage of CDC data. Usable metadata are essential not only for making data easy to find, understand, and use on data.cdc.gov but also for synchronizing with other federal catalogs. Metadata on data.cdc.gov spans 1,056 datasets with ~20 fields each, syncing nightly with federal catalogs. Manual validation, normalization and monitoring of this volume, and the inconsistent quality and completeness of those fields creates bottlenecks for data discovery, governance and downstream analytics. The aim is to leverage EDAV’s Azure OpenAI-powered models to automate metadata validation, standardization and monitoring at scale, replacing error-prone manual checks with real-time, AI-driven oversight.</dd></div><div><dt>Expected benefits</dt><dd>Objective:  
+Phase 1- Automate metadata validation and monitoring on data.cdc.gov using EDAV’s Azure OpenAI API 
+Phase 2 - Make useful AI agents that are user centric and make application of the tool broader with tested agent efficacy 
+ 
+Evaluation: 
+Approach: 
+
+Asked both general and domain-trained models the same set of real-world questions. 
+
+Benchmarked responses on four metrics: 
+
+Accuracy: Match to ideal answers 
+
+Relevance: Alignment with user needs 
+
+Clarity: Readability and actionability 
+
+Completeness: Coverage of all aspects of the question 
+ 
+
+Results: 
+
+Domain-trained models outscored general models on every metric. 
+
+Trained models delivered more precise, context-aware, and fully-formed answers. 
+
+General models tended toward vague or overly broad responses. 
+ 
+
+Conclusion: 
+
+Targeted, domain-specific training significantly boosts an LLM’s ability to meet specialized user requirements. 
+
+ 
+
+Key Benefits: 
+
+Actionable insights for better decision-making during time-sensitive scenarios. 
+
+Optimized resource allocation for improved efficiency. 
+
+Enhanced trust in decision-making frameworks through consistent performance.</dd></div><div><dt>What it produces</dt><dd>Phase -1 Implementation 
+?	EDAV’s Azure AI Infrastructure 
+•	Ingest and preprocess data from data.cdc.gov 
+•	Extract vector embeddings for model training 
+•	Build and fine-tune LLM and ML models focused on metadata usage and quality monitoring 
+?	Monitoring Dashboard 
+•	Connects directly to Azure AI outputs 
+•	Provides real-time data-quality checks and metadata health metrics 
+•	Features interactive interfaces for key metrics and insights 
+ 
+Phase-2 Implementation 
+ 
+?	Domain-Specific Model Training 
+•	Built a targeted dataset of real-world questions with paired ideal answers 
+•	Fine-tuned and evaluated models against accuracy, relevance, clarity and completeness benchmarks 
+ 
+?	Multi-User, Multi-Agent Framework 
+•	Deployed specialized agents for distinct roles 
+•	Enabled simultaneous support for diverse users including data-quality managers, data scientists, epidemiologists, etc. ensuring scalable, task-focused collaboration</dd></div><div><dt>Operational date</dt><dd>Jan-25</dd></div><div><dt>How it was obtained</dt><dd>Contracting and In House</dd></div><div><dt>AI type</dt><dd>Generative AI</dd></div><div><dt>High impact</dt><dd>Not High-impact</dd></div><div><dt>Authority to operate</dt><dd>Yes</dd></div><div><dt>System</dt><dd>EDAV (Enterprise Data Analytics and Visualization Platform)</dd></div><div><dt>Personal information</dt><dd>No</dd></div><div><dt>Custom code</dt><dd>No</dd></div></dl></div></section><section id="match" class="block"><h2>Why each vendor is listed</h2><p class=lede>The text that matched, with some context.</p><div class="card"><div class="table-block"><div class="scroll-wrap"><table class="data-table"><thead><tr><th class="sortable " scope="col"><button type="button">Vendor</button></th><th class="sortable " scope="col"><button type="button">Matching text</button></th></tr></thead><tbody><tr><td class=""><a href="../vendors/openai.html">OpenAI</a></td><td class="">overy, governance and downstream analytics. The aim is to leverage EDAV’s Azure OpenAI-powered models to automate metadata validation, standardization and monitoring</td></tr></tbody></table></div></div></div></section><p class="note">Row 1846 of <a href="https://github.com/nesanders/us-federal-ai-spending/blob/main/data/raw/omb/2025/2025_individually_reported_AI_use_cases.csv">OMB 2025 inventory file</a>.</p>
+</main>
+<footer class="site"><div class="wrap">Contract records from USAspending.gov, retrieved 2026-12-23. AI use from OMB inventories for 2023 to 2025. Totals are minimums. <a href="../about.html">Methods and data</a> &middot; <a href="https://github.com/nesanders/us-federal-ai-spending">Source code and raw records</a></div></footer>
+<script src="../js/chart.umd.min.js"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>

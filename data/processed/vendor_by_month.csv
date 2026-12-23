@@ -1,0 +1,313 @@
+vendor,month,cumulative_obligated,cumulative_agencies_with_contract
+OpenAI,2023-10,50000.0,1
+OpenAI,2023-11,50000.0,1
+OpenAI,2023-12,50000.0,1
+OpenAI,2024-01,50000.0,1
+OpenAI,2024-02,50000.0,1
+OpenAI,2024-03,52771.4,2
+OpenAI,2024-04,52771.4,2
+OpenAI,2024-05,52771.4,2
+OpenAI,2024-06,56771.4,2
+OpenAI,2024-07,239771.4,3
+OpenAI,2024-08,311590.4,4
+OpenAI,2024-09,447466.58,6
+OpenAI,2024-10,447466.58,6
+OpenAI,2024-11,566052.36,7
+OpenAI,2024-12,602502.36,7
+OpenAI,2025-01,602502.36,7
+OpenAI,2025-02,855185.96,8
+OpenAI,2025-03,868067.96,9
+OpenAI,2025-04,857210.68,9
+OpenAI,2025-05,857210.68,9
+OpenAI,2025-06,857210.68,9
+OpenAI,2025-07,945980.68,9
+OpenAI,2025-08,983980.68,9
+OpenAI,2025-09,2644593.69,10
+OpenAI,2025-10,2644593.69,10
+OpenAI,2025-11,2644593.69,10
+OpenAI,2025-12,2644593.69,10
+OpenAI,2026-01,2644593.69,10
+OpenAI,2026-02,2639934.36,11
+OpenAI,2026-03,2836934.36,11
+OpenAI,2026-04,2946334.36,12
+OpenAI,2026-05,2946334.36,12
+OpenAI,2026-06,2946334.36,12
+OpenAI,2026-07,4833879.36,12
+OpenAI,2026-08,8867029.36,12
+OpenAI,2026-09,14851495.13,16
+OpenAI,2026-10,15944828.46,16
+OpenAI,2026-11,16204828.46,18
+OpenAI,2026-12,16354828.46,18
+Anthropic,2023-10,0,0
+Anthropic,2023-11,0,0
+Anthropic,2023-12,0,0
+Anthropic,2024-01,0,0
+Anthropic,2024-02,0,0
+Anthropic,2024-03,0,0
+Anthropic,2024-04,0,0
+Anthropic,2024-05,0,0
+Anthropic,2024-06,0,0
+Anthropic,2024-07,0,0
+Anthropic,2024-08,0,0
+Anthropic,2024-09,0,0
+Anthropic,2024-10,0,0
+Anthropic,2024-11,0,0
+Anthropic,2024-12,0,0
+Anthropic,2025-01,0,0
+Anthropic,2025-02,0,0
+Anthropic,2025-03,0,0
+Anthropic,2025-04,0,0
+Anthropic,2025-05,0,0
+Anthropic,2025-06,0,0
+Anthropic,2025-07,0,0
+Anthropic,2025-08,0,0
+Anthropic,2025-09,0,0
+Anthropic,2025-10,0,0
+Anthropic,2025-11,0,0
+Anthropic,2025-12,0,0
+Anthropic,2026-01,0,0
+Anthropic,2026-02,18961.0,2
+Anthropic,2026-03,18960.0,2
+Anthropic,2026-04,18960.0,2
+Anthropic,2026-05,18961.0,2
+Anthropic,2026-06,18961.0,2
+Anthropic,2026-07,18962.0,2
+Anthropic,2026-08,18962.0,2
+Anthropic,2026-09,917501.46,3
+Anthropic,2026-10,10120505.82,7
+Anthropic,2026-11,11241505.82,8
+Anthropic,2026-12,11930305.82,11
+Microsoft Copilot,2023-10,0,0
+Microsoft Copilot,2023-11,0,0
+Microsoft Copilot,2023-12,0,0
+Microsoft Copilot,2024-01,0,0
+Microsoft Copilot,2024-02,0,0
+Microsoft Copilot,2024-03,0,0
+Microsoft Copilot,2024-04,0,0
+Microsoft Copilot,2024-05,0,0
+Microsoft Copilot,2024-06,0,0
+Microsoft Copilot,2024-07,74000.0,1
+Microsoft Copilot,2024-08,74000.0,1
+Microsoft Copilot,2024-09,74000.0,1
+Microsoft Copilot,2024-10,74000.0,1
+Microsoft Copilot,2024-11,94700.6,1
+Microsoft Copilot,2024-12,94700.6,1
+Microsoft Copilot,2025-01,94700.6,1
+Microsoft Copilot,2025-02,94700.6,1
+Microsoft Copilot,2025-03,98174.4,2
+Microsoft Copilot,2025-04,98174.4,2
+Microsoft Copilot,2025-05,99706.9,3
+Microsoft Copilot,2025-06,99706.9,3
+Microsoft Copilot,2025-07,570137.98,4
+Microsoft Copilot,2025-08,608137.48,5
+Microsoft Copilot,2025-09,691456.0,6
+Microsoft Copilot,2025-10,691456.0,6
+Microsoft Copilot,2025-11,691456.0,6
+Microsoft Copilot,2025-12,2015545.88,6
+Microsoft Copilot,2026-01,2015545.88,6
+Microsoft Copilot,2026-02,2015545.88,6
+Microsoft Copilot,2026-03,2015545.88,6
+Microsoft Copilot,2026-04,2027646.68,8
+Microsoft Copilot,2026-05,2027646.68,8
+Microsoft Copilot,2026-06,2927645.78,9
+Microsoft Copilot,2026-07,2927645.78,9
+Microsoft Copilot,2026-08,2952081.78,10
+Microsoft Copilot,2026-09,3132031.78,11
+Microsoft Copilot,2026-10,3132031.78,11
+Microsoft Copilot,2026-11,3132031.78,11
+Microsoft Copilot,2026-12,3301947.18,11
+Google Gemini / Vertex AI,2023-10,0,0
+Google Gemini / Vertex AI,2023-11,0,0
+Google Gemini / Vertex AI,2023-12,0,0
+Google Gemini / Vertex AI,2024-01,0,0
+Google Gemini / Vertex AI,2024-02,0,0
+Google Gemini / Vertex AI,2024-03,43200.0,1
+Google Gemini / Vertex AI,2024-04,43200.0,1
+Google Gemini / Vertex AI,2024-05,43200.0,1
+Google Gemini / Vertex AI,2024-06,43200.0,1
+Google Gemini / Vertex AI,2024-07,43200.0,1
+Google Gemini / Vertex AI,2024-08,43200.0,1
+Google Gemini / Vertex AI,2024-09,129600.0,1
+Google Gemini / Vertex AI,2024-10,129600.0,1
+Google Gemini / Vertex AI,2024-11,129600.0,1
+Google Gemini / Vertex AI,2024-12,968487.4,2
+Google Gemini / Vertex AI,2025-01,968487.4,2
+Google Gemini / Vertex AI,2025-02,968487.4,2
+Google Gemini / Vertex AI,2025-03,968487.4,2
+Google Gemini / Vertex AI,2025-04,968487.4,2
+Google Gemini / Vertex AI,2025-05,968487.4,2
+Google Gemini / Vertex AI,2025-06,968487.4,2
+Google Gemini / Vertex AI,2025-07,968487.4,2
+Google Gemini / Vertex AI,2025-08,968487.4,2
+Google Gemini / Vertex AI,2025-09,1409447.0,3
+Google Gemini / Vertex AI,2025-10,1409447.0,3
+Google Gemini / Vertex AI,2025-11,1409447.0,3
+Google Gemini / Vertex AI,2025-12,1409447.0,3
+Google Gemini / Vertex AI,2026-01,1977447.0,3
+Google Gemini / Vertex AI,2026-02,1977447.0,3
+Google Gemini / Vertex AI,2026-03,1977447.45,4
+Google Gemini / Vertex AI,2026-04,1977447.45,4
+Google Gemini / Vertex AI,2026-05,1977447.45,4
+Google Gemini / Vertex AI,2026-06,1977447.45,4
+Google Gemini / Vertex AI,2026-07,1977447.45,4
+Google Gemini / Vertex AI,2026-08,2591547.68,4
+Google Gemini / Vertex AI,2026-09,3056847.68,5
+Google Gemini / Vertex AI,2026-10,3056847.68,5
+Google Gemini / Vertex AI,2026-11,3056847.68,5
+Google Gemini / Vertex AI,2026-12,3056847.68,5
+Perplexity,2023-10,0,0
+Perplexity,2023-11,0,0
+Perplexity,2023-12,0,0
+Perplexity,2024-01,0,0
+Perplexity,2024-02,0,0
+Perplexity,2024-03,0,0
+Perplexity,2024-04,0,0
+Perplexity,2024-05,0,0
+Perplexity,2024-06,0,0
+Perplexity,2024-07,0,0
+Perplexity,2024-08,0,0
+Perplexity,2024-09,0,0
+Perplexity,2024-10,0,0
+Perplexity,2024-11,0,0
+Perplexity,2024-12,0,0
+Perplexity,2025-01,0,0
+Perplexity,2025-02,0,0
+Perplexity,2025-03,0,0
+Perplexity,2025-04,0,0
+Perplexity,2025-05,0,0
+Perplexity,2025-06,0,0
+Perplexity,2025-07,0,0
+Perplexity,2025-08,0,0
+Perplexity,2025-09,0,0
+Perplexity,2025-10,0,0
+Perplexity,2025-11,0,0
+Perplexity,2025-12,0,0
+Perplexity,2026-01,0,0
+Perplexity,2026-02,0,0
+Perplexity,2026-03,0,0
+Perplexity,2026-04,0,0
+Perplexity,2026-05,0,0
+Perplexity,2026-06,1613750.0,2
+Perplexity,2026-07,1613750.0,2
+Perplexity,2026-08,1613750.0,2
+Perplexity,2026-09,1613750.0,2
+Perplexity,2026-10,1613750.0,2
+Perplexity,2026-11,1613750.0,2
+Perplexity,2026-12,1613750.0,2
+xAI Grok,2023-10,0,0
+xAI Grok,2023-11,0,0
+xAI Grok,2023-12,0,0
+xAI Grok,2024-01,0,0
+xAI Grok,2024-02,0,0
+xAI Grok,2024-03,0,0
+xAI Grok,2024-04,0,0
+xAI Grok,2024-05,0,0
+xAI Grok,2024-06,0,0
+xAI Grok,2024-07,0,0
+xAI Grok,2024-08,0,0
+xAI Grok,2024-09,0,0
+xAI Grok,2024-10,0,0
+xAI Grok,2024-11,0,0
+xAI Grok,2024-12,0,0
+xAI Grok,2025-01,0,0
+xAI Grok,2025-02,0,0
+xAI Grok,2025-03,0,0
+xAI Grok,2025-04,0,0
+xAI Grok,2025-05,0,0
+xAI Grok,2025-06,0,0
+xAI Grok,2025-07,0,0
+xAI Grok,2025-08,0,0
+xAI Grok,2025-09,0,0
+xAI Grok,2025-10,0,0
+xAI Grok,2025-11,0,0
+xAI Grok,2025-12,0,0
+xAI Grok,2026-01,0,0
+xAI Grok,2026-02,0,0
+xAI Grok,2026-03,0,0
+xAI Grok,2026-04,0,0
+xAI Grok,2026-05,0,0
+xAI Grok,2026-06,0,0
+xAI Grok,2026-07,0,0
+xAI Grok,2026-08,0,0
+xAI Grok,2026-09,0,0
+xAI Grok,2026-10,0,0
+xAI Grok,2026-11,0,0
+xAI Grok,2026-12,0,0
+Amazon Bedrock / Q,2023-10,0,0
+Amazon Bedrock / Q,2023-11,0,0
+Amazon Bedrock / Q,2023-12,0,0
+Amazon Bedrock / Q,2024-01,0,0
+Amazon Bedrock / Q,2024-02,0,0
+Amazon Bedrock / Q,2024-03,0,0
+Amazon Bedrock / Q,2024-04,0,0
+Amazon Bedrock / Q,2024-05,0,0
+Amazon Bedrock / Q,2024-06,0,0
+Amazon Bedrock / Q,2024-07,0,0
+Amazon Bedrock / Q,2024-08,0,0
+Amazon Bedrock / Q,2024-09,0,0
+Amazon Bedrock / Q,2024-10,0,0
+Amazon Bedrock / Q,2024-11,0,0
+Amazon Bedrock / Q,2024-12,0,0
+Amazon Bedrock / Q,2025-01,0,0
+Amazon Bedrock / Q,2025-02,0,0
+Amazon Bedrock / Q,2025-03,0,0
+Amazon Bedrock / Q,2025-04,0,0
+Amazon Bedrock / Q,2025-05,0,0
+Amazon Bedrock / Q,2025-06,0,0
+Amazon Bedrock / Q,2025-07,0,0
+Amazon Bedrock / Q,2025-08,0,0
+Amazon Bedrock / Q,2025-09,0,0
+Amazon Bedrock / Q,2025-10,0,0
+Amazon Bedrock / Q,2025-11,0,0
+Amazon Bedrock / Q,2025-12,0,0
+Amazon Bedrock / Q,2026-01,0,0
+Amazon Bedrock / Q,2026-02,0,0
+Amazon Bedrock / Q,2026-03,0,0
+Amazon Bedrock / Q,2026-04,0,0
+Amazon Bedrock / Q,2026-05,0,0
+Amazon Bedrock / Q,2026-06,0,0
+Amazon Bedrock / Q,2026-07,0,0
+Amazon Bedrock / Q,2026-08,0,0
+Amazon Bedrock / Q,2026-09,0,0
+Amazon Bedrock / Q,2026-10,0,0
+Amazon Bedrock / Q,2026-11,0,0
+Amazon Bedrock / Q,2026-12,0,0
+Meta Llama,2023-10,0,0
+Meta Llama,2023-11,0,0
+Meta Llama,2023-12,0,0
+Meta Llama,2024-01,0,0
+Meta Llama,2024-02,0,0
+Meta Llama,2024-03,0,0
+Meta Llama,2024-04,0,0
+Meta Llama,2024-05,0,0
+Meta Llama,2024-06,0,0
+Meta Llama,2024-07,0,0
+Meta Llama,2024-08,0,0
+Meta Llama,2024-09,0,0
+Meta Llama,2024-10,0,0
+Meta Llama,2024-11,0,0
+Meta Llama,2024-12,0,0
+Meta Llama,2025-01,0,0
+Meta Llama,2025-02,0,0
+Meta Llama,2025-03,0,0
+Meta Llama,2025-04,0,0
+Meta Llama,2025-05,0,0
+Meta Llama,2025-06,0,0
+Meta Llama,2025-07,0,0
+Meta Llama,2025-08,0,0
+Meta Llama,2025-09,0,0
+Meta Llama,2025-10,0,0
+Meta Llama,2025-11,0,0
+Meta Llama,2025-12,0,0
+Meta Llama,2026-01,0,0
+Meta Llama,2026-02,0,0
+Meta Llama,2026-03,0,0
+Meta Llama,2026-04,0,0
+Meta Llama,2026-05,0,0
+Meta Llama,2026-06,0,0
+Meta Llama,2026-07,0,0
+Meta Llama,2026-08,0,0
+Meta Llama,2026-09,0,0
+Meta Llama,2026-10,0,0
+Meta Llama,2026-11,0,0
+Meta Llama,2026-12,0,0

@@ -67,7 +67,7 @@ def use_matches(text):
     t = re.sub(_STRIP, " ", re.sub(r"\s+", " ", text), flags=re.I)
     out = {}
     for v, p in USE.items():
-        m = re.search(".{0,80}(" + p + ").{0,80}", t, re.I)
+        m = re.search(p, t, re.I)
         if m:
-            out[v] = m.group(0).strip()
+            out[v] = t[max(0, m.start() - 80):m.end() + 80].strip()
     return out
