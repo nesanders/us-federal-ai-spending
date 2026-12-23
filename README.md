@@ -21,6 +21,7 @@ Every vendor, department, use, contract and reported use case has its own page. 
 | `data/raw/usaspending/manifest.csv` | URL, request body, time, size and SHA-256 for each response |
 | `data/raw/omb/` | Exact copies of OMB's 2023, 2024 and 2025 AI use case inventories, with source commits and hashes |
 | `data/raw/fedramp/` | Exact copies of FedRAMP's marketplace data, plus extracts showing when each AI product was first listed |
+| `data/raw/sellers/` | Each seller's total federal contracts by fiscal year, from `pipeline/fetch_sellers.py` |
 | `data/raw/web/` | Saved copies of the government pages cited, with hashes |
 | `data/processed/` | CSVs behind the site, including every rejected match and its reason |
 | `pipeline/rules.py` | Product matching and exclusion rules |

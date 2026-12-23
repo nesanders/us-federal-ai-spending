@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).parent))
 from rules import COTS, VENDORS, classify, scope, use_matches
-from sources import NOTES, REPORTED_STOPS, REPORTED_TRIALS, RETRIEVED, SOURCES
+from sources import NOTES, REPORTED_STOPS, REPORTED_TRIALS, RETRIEVED, SELLER_NOTES, SOURCES
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW, OUT, DOCS = ROOT / "data/raw", ROOT / "data/processed", ROOT / "docs"
@@ -45,7 +45,7 @@ def money(x):
 
 
 def short(x):
-    return f"${x/1e6:,.1f}M".replace(".0M", "M") if abs(x) >= 1e6 else f"${x/1e3:,.0f}K" if abs(x) >= 1e4 else money(x)
+    return f"${x/1e9:,.1f}B" if abs(x) >= 1e9 else f"${x/1e6:,.1f}M".replace(".0M", "M") if abs(x) >= 1e6 else f"${x/1e3:,.0f}K" if abs(x) >= 1e4 else money(x)
 
 
 # ---------- load ----------
@@ -76,6 +76,24 @@ for i, (r, files) in found.items():
                       "obligated": d["total_obligation"] or 0, "ceiling": d["base_and_all_options"] or 0, "outlay": d.get("total_account_outlay"),
                       "tx": tx, "d": d, "files": sorted(files)})
 contracts.sort(key=lambda c: -c["obligated"])
+
+# ---------- sellers ----------
+SELLER = {"CARAHSOFT": "Carahsoft", "FCN": "FCN", "THE DASTON": "Daston", "RESOLUTE": "Resolute Solutions", "REGAN": "Regan Technologies", "FOUR POINTS": "Four Points Technology", "THUNDERCAT": "ThunderCat Technology",
+          "MINBURN": "Minburn Technology Group", "GENERAL DYNAMICS": "General Dynamics IT", "GOVSMART": "GovSmart", "TRUETANDEM": "TrueTandem", "DELL": "Dell", "STERLING": "Sterling Computers", "PLANET": "Planet Technologies",
+          "PN AUTOMATION": "PN Automation", "ASK SAGE": "Ask Sage", "SOFTWARE INFORMATION": "Software Information Resource", "NEW TECH": "New Tech Solutions", "JAMTECH": "JamTech Enterprises", "INSIGHT": "Insight Public Sector",
+          "OPENAI": "OpenAI", "ANTHROPIC": "Anthropic", "PERPLEXITY": "Perplexity"}
+federal = defaultdict(Counter)  # all federal contract obligations, from each seller's unique ID
+seller_files = defaultdict(list)
+name_of = lambda n: next(v for k, v in SELLER.items() if n.startswith(k))
+for m in csv.DictReader(open(RAW / "sellers/manifest.csv")):
+    seller_files[name_of(m["seller"])].append(m)
+    for x in load("sellers/" + m["file"])["results"]:
+        federal[name_of(m["seller"])][int(x["time_period"]["fiscal_year"])] += x["aggregated_amount"]
+for c in contracts:
+    c["seller"] = name_of(c["d"]["recipient"]["recipient_name"])
+    n = (c["d"].get("latest_transaction_contract_data") or {}).get("number_of_offers_received")
+    c["offers"] = int(n) if n and n != "999" else None  # 999 is a placeholder
+sellers = sorted({c["seller"] for c in contracts}, key=lambda s: -sum(c["obligated"] for c in contracts if c["seller"] == s))
 
 uses, inv = [], defaultdict(lambda: defaultdict(set))  # inv[vendor][year] = {(agency, row)}
 INV = {2023: ("omb/2024/2023_consolidated_ai_inventory_raw.csv", "utf-8-sig", "Agency"),
@@ -214,7 +232,7 @@ write("unnamed_generative_ai_leads.csv", ["award_id", "agency", "recipient", "am
 # ---------- html ----------
 pages = {}
 FONTS = "https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-NAV = [("index.html", "Overview"), ("vendors/index.html", "Vendors"), ("departments/index.html", "Departments"), ("uses/index.html", "Uses"), ("trials.html", "Trials"), ("fedramp.html", "FedRAMP"), ("contracts/index.html", "Contracts"), ("about.html", "Methods and data")]
+NAV = [("index.html", "Overview"), ("vendors/index.html", "Vendors"), ("departments/index.html", "Departments"), ("uses/index.html", "Uses"), ("resellers/index.html", "Resellers"), ("trials.html", "Trials"), ("fedramp.html", "FedRAMP"), ("contracts/index.html", "Contracts"), ("about.html", "Methods and data")]
 
 
 def page(path, title, body, lede="", crumb=None, intro=""):
@@ -256,6 +274,7 @@ vlink = lambda v: f'<a href="@/vendors/{VSLUG[v]}.html">{h(v)}</a>' if v in VSLU
 alink = lambda a: f'<a href="@/departments/{ASLUG[a]}.html">{h(a)}</a>'
 clink = lambda c, t=None: f'<a href="@/contracts/{c["slug"]}.html">{h(t or c["piid"])}</a>'
 ulink = lambda u: f'<a href="@/use-cases/{u["slug"]}.html">{h(u["name"])}</a>'
+slink = lambda s: f'<a href="@/resellers/{slug(s)}.html">{h(s)}</a>'
 A = lambda u, t: f'<a href="{u}">{h(t)}</a>'
 raw = lambda p, t=None: f'<a href="{REPO}/blob/main/data/raw/{quote(p)}">{h(t or p)}</a>'
 
@@ -296,7 +315,7 @@ m_ = lambda x: (money(x), x if x is not None else -1)
 def contract_table(cs, vendor=True, dept=True, filt=False):
     heads = [("Contract", "")] + ([("Vendor", "")] if vendor else []) + ([("Department", "")] if dept else []) + [("What the record says", ""), ("Seller", ""), ("Signed", ""), ("Obligated", "num"), ("Ceiling", "num")]
     return table(heads, [[clink(c)] + ([" / ".join(map(vlink, c["vendors"]))] if vendor else []) + ([alink(c["agency"])] if dept else []) +
-                         [h(c["desc"][:110] + ("…" if len(c["desc"]) > 110 else "")), h(c["recipient"]), f'<span class="nowrap">{h(c["signed"])}</span>', m_(c["obligated"]), m_(c["ceiling"])] for c in cs], filt, "No contract record names this product.")
+                         [h(c["desc"][:110] + ("…" if len(c["desc"]) > 110 else "")), slink(c["seller"]), f'<span class="nowrap">{h(c["signed"])}</span>', m_(c["obligated"]), m_(c["ceiling"])] for c in cs], filt, "No contract record names this product.")
 
 
 def use_table(us, vendor=True, dept=True, filt=False):
@@ -397,7 +416,7 @@ page("index.html", "Federal AI Spending", "".join([
         chart("Departments and agencies with a contract", "Running count of those that have signed at least one contract naming the product.", months, vtime("n", withc), fmt="count"),
         chart("Reported use cases", INV_NOTE, YL, [(v, invn(v), slot(v), f"@/vendors/{VSLUG[v]}.html") for v in VENDORS[:5]], fmt="count"),
         chart("Departments and agencies reporting use", "Those with at least one use case naming the product. Off-the-shelf tools are left out because only 2025 collected them this way.", YL, [(v, inva(v), slot(v), f"@/vendors/{VSLUG[v]}.html") for v in VENDORS[:5]], fmt="count"))),
-    section("more", "What drove the change?", "", grid(card('<h3><a href="trials.html">From free trials to paid use</a></h3><p class="note">Which agencies went on to pay after $1 offers, and which stopped.</p>'), card('<h3><a href="fedramp.html">FedRAMP authorization</a></h3><p class="note">When each product cleared the government security review.</p>'))),
+    section("more", "Look closer", "", grid(card('<h3><a href="trials.html">From free trials to paid use</a></h3><p class="note">Which agencies went on to pay after $1 offers, and which stopped.</p>'), card('<h3><a href="fedramp.html">FedRAMP authorization</a></h3><p class="note">When each product cleared the government security review.</p>'), card('<h3><a href="resellers/index.html">Who sells AI to the government</a></h3><p class="note">Most of it is bought through resellers, led by Carahsoft.</p>'))),
     section("departments", "Which departments are buying?", 'The 12 with the most money committed. <a href="departments/index.html">See all departments and agencies</a>.', '<div class="card-grid single">', chart("Money committed by department", "Contracts naming one tracked product.", [a.replace("Department of ", "").replace("the ", "") for a in topd], dept_stack, "bar"), "</div>"),
     section("uses", "What is it used for?", 'By the topic each agency chose in OMB\'s 2025 inventory. A use case naming two vendors counts once for each. <a href="uses/index.html">See every topic and tool use</a>.', '<div class="card-grid single">', chart("Use cases by topic", "Contract records do not state a use, so dollars cannot be split this way.", tl, topic_stack, "bar", "count"), "</div>"),
     section("contracts", "Largest contracts", 'Select a contract for its full record. <a href="contracts/index.html">See all contracts</a>.', card(contract_table(contracts[:12])))]),
@@ -478,7 +497,7 @@ for c in contracts:
         why += " It names several vendors, so its dollars are not counted toward any one of them."
     if c["scope"].startswith("Bundled"):
         why += " It also covers other software. The full amount is counted because the record does not split it."
-    facts = [("Seller", h(c["recipient"])), ("Parent company", h(r.get("parent_recipient_name"))), ("Bought from", h(c["channel"])), ("Type of purchase", h(c["scope"])), ("Contract type", h((d.get("type_description") or "").capitalize())),
+    facts = [("Seller", f'{h(c["recipient"])} ({slink(c["seller"])})'), ("Parent company in the record", h(r.get("parent_recipient_name"))), ("Bought from", h(c["channel"])), ("Type of purchase", h(c["scope"])), ("Contract type", h((d.get("type_description") or "").capitalize())),
              ("Ordered under", h(" ".join(x for x in [p.get("piid"), p.get("agency_name") and f"({p['agency_name']})"] if x))), ("Awarding office", h(off("awarding_agency"))), ("Funding office", h(off("funding_agency"))),
              ("Start", date(pop.get("start_date"))), ("End", date(pop.get("end_date"))), ("Latest possible end", date(pop.get("potential_end_date"))), ("Place of performance", h(", ".join(x.title() if len(x) > 2 else x for x in [pl.get("city_name"), pl.get("state_code")] if x))),
              ("Product or service code", h(" ".join(x for x in [l.get("product_or_service_code"), l.get("product_or_service_description")] if x))), ("Industry code", h(" ".join(x for x in [l.get("naics"), l.get("naics_description")] if x))),
@@ -517,7 +536,7 @@ page("about.html", "Methods and data", "".join([
     section("uses", "How use was counted", "", f'<ul class="notes"><li>OMB publishes a yearly inventory of federal AI use cases. We searched the text of each entry for product names in the 2023 ({invtotal[2023]:,} entries), 2024 ({invtotal[2024]:,}) and 2025 ({invtotal[2025]:,}) files.</li><li>Most entries leave the vendor blank, so these counts are minimums. The questions also changed each year, which affects the trend.</li><li>Entries naming Azure OpenAI count as OpenAI, even though Microsoft is the seller.</li><li>For 2025, agencies also listed common off-the-shelf uses with a license range. The range covers every product named on that line. Google Maps and similar tools are left out.</li></ul>'),
     section("missing", "What is missing", "", '<ul class="notes"><li>AI bundled into Microsoft, Google, Amazon or other software and cloud contracts that do not name it.</li><li>Pentagon prototype agreements with OpenAI, Google, Anthropic and xAI, each worth up to $200 million ' + cite("pentagon-200m") + '. They are not in USAspending.</li><li>Recent Defense Department contracts, which are published after a delay. The Defense Department also does not take part in the use inventory.</li><li>Classified work, purchase-card buys, subcontracts, grants, and state or local spending.</li><li>Use at deep discount. Several vendors offered agencies access for $1 or less in 2025 and 2026, so low spending does not mean low use.</li></ul>'),
     section("context", "Everything paid directly to these companies", "All contract obligations, AI or not. Shown for scale only: do not read the Microsoft, Amazon, Google or Carahsoft figures as AI spending.", card(table([("Company", "")] + [(f"FY{y}" + (" to date" if y == 2027 else ""), "num") for y in range(2023, 2028)], [[h(r)] + [m_(round(c[y])) for y in range(2023, 2028)] for r, c in sorted(direct.items())]))),
-    section("sources", "Source records", "", f'<ul class="notes"><li><a href="{REPO}/tree/main/data/raw/usaspending">USAspending responses</a>: {len(manifest)} files, saved exactly as received. The <a href="{REPO}/blob/main/data/raw/usaspending/manifest.csv">manifest</a> lists each request, time and SHA-256 hash.</li><li><a href="{REPO}/tree/main/data/raw/omb">OMB inventories</a>: exact copies, with the commit each came from.</li><li><a href="{REPO}/tree/main/data/raw/fedramp">FedRAMP marketplace data</a>: exact copies, plus extracts showing when each AI product was first listed.</li><li><a href="{REPO}/tree/main/data/processed">Processed tables</a> as CSV, and the <a href="{REPO}/tree/main/pipeline">code</a> that builds this site from the saved records.</li><li>News articles and announcements are cited beside each claim and listed below. We saved copies of the <a href="{REPO}/tree/main/data/raw/web">government pages</a>. News articles are copyrighted, so we link to them and do not keep copies here.</li><li>The Copilot price is one reseller&rsquo;s government price. Microsoft&rsquo;s own price for business customers is $30 a month, or $360 a year {cite("copilot-price")}. The Pentagon ceilings come from news coverage, because the Pentagon&rsquo;s page refuses automated requests.</li></ul>'),
+    section("sources", "Source records", "", f'<ul class="notes"><li><a href="{REPO}/tree/main/data/raw/usaspending">USAspending responses</a>: {len(manifest)} files, saved exactly as received. The <a href="{REPO}/blob/main/data/raw/usaspending/manifest.csv">manifest</a> lists each request, time and SHA-256 hash.</li><li><a href="{REPO}/tree/main/data/raw/sellers">Seller totals</a>: each seller&rsquo;s federal contracts by fiscal year, saved as received.</li><li><a href="{REPO}/tree/main/data/raw/omb">OMB inventories</a>: exact copies, with the commit each came from.</li><li><a href="{REPO}/tree/main/data/raw/fedramp">FedRAMP marketplace data</a>: exact copies, plus extracts showing when each AI product was first listed.</li><li><a href="{REPO}/tree/main/data/processed">Processed tables</a> as CSV, and the <a href="{REPO}/tree/main/pipeline">code</a> that builds this site from the saved records.</li><li>News articles and announcements are cited beside each claim and listed below. We saved copies of the <a href="{REPO}/tree/main/data/raw/web">government pages</a>. News articles are copyrighted, so we link to them and do not keep copies here.</li><li>The Copilot price is one reseller&rsquo;s government price. Microsoft&rsquo;s own price for business customers is $30 a month, or $360 a year {cite("copilot-price")}. The Pentagon ceilings come from news coverage, because the Pentagon&rsquo;s page refuses automated requests.</li></ul>'),
     section("articles", "Articles and announcements cited", f"Each was opened and read on {when(RETRIEVED)}.", card(table([("Published", ""), ("Publisher", ""), ("Title", "")], [[(f'<span class="nowrap">{when(d)}</span>', (d or "0").replace("-", "")), h(p), A(h(u), t) + (f' &middot; {raw(f"web/{f}.html", "saved copy")}' if f else "")] for p, t, d, u, f in sorted(SOURCES.values(), key=lambda x: x[2])]))),
     section("disclosure", "Disclosure", "", '<p class="lede">The data pipeline and the text on this site were produced with Claude, which is made by Anthropic, one of the vendors compared here. The matching rules and every rejected match are public so that others can check them.</p>')]),
     "Where the records come from, how they were matched, and what they leave out.")
@@ -734,6 +753,50 @@ for p in pairs:
     if p["stop"]:
         print("ended early:", p["v"], p["a"], p["stop"])
 print({OUTCOMES[o]: [n_o(o, v) for v in OFFERS] for o in range(8)})
+
+# ---------- sellers ----------
+tot = sum(c["obligated"] for c in contracts)
+of = lambda f: [c for c in contracts if f(c)]
+ob = lambda cs: sum(c["obligated"] for c in cs)
+CH = [("Carahsoft", of(lambda c: c["seller"] == "Carahsoft"), 9), ("Other resellers and integrators", of(lambda c: c["seller"] != "Carahsoft" and c["channel"] != "Direct"), 10), ("Direct from the AI company", of(lambda c: c["channel"] == "Direct"), 11)]
+offer = lambda cs: (sum(c["offers"] == 1 for c in cs), sum((c["offers"] or 0) > 1 for c in cs), sum(c["offers"] is None for c in cs))
+one, many, unk = offer(contracts)
+fed = lambda s, y=2026: (short(federal[s][y]), federal[s][y])
+write("sellers.csv", ["seller", "contracts", "obligated", "ceiling", "one_offer", "two_or_more_offers", "offers_not_recorded"] + [f"all_federal_fy{y}" for y in range(2023, 2027)],
+      [[s, len(cs), round(ob(cs), 2), round(sum(c["ceiling"] for c in cs), 2), *offer(cs)] + [round(federal[s][y], 2) for y in range(2023, 2027)] for s in sellers for cs in [of(lambda c: c["seller"] == s)]])
+for s_ in sellers:
+    cs = of(lambda c: c["seller"] == s_)
+    ns = [n for n in SELLER_NOTES if n[0] == s_]
+    o = offer(cs)
+    page(f"resellers/{slug(s_)}.html", s_ if cs[0]["channel"] != "Direct" else f"{s_}, sold directly", "".join([
+        tiles(tile("Money committed", money(ob(cs)), f"{ob(cs) / tot:.0%} of all we found"), tile("Contracts", len(cs)), tile("Agencies", len({c["agency"] for c in cs})), tile("Only one offer", f"{o[0]} of {len(cs)}", f"{o[2]} not recorded" if o[2] else "")),
+        section("reporting", "Related reporting", "", card('<ul class="notes">' + "".join(f"<li>{n[1]} {cite(*n[2])}</li>" for n in ns) + "</ul>")) if ns else "",
+        section("contracts", "Contracts", "", card(contract_table(cs))),
+        section("federal", "All federal contracts", "Money committed by all federal agencies, not only for AI.", card(table([("Fiscal year", ""), ("Committed", "num")], [[str(y), m_(federal[s_][y])] for y in range(2023, 2027)])
+            + f'<p class="note">Saved responses: {", ".join(raw("sellers/" + m["file"], m["seller"]) for m in seller_files[s_])}. Fiscal 2026 ended September 30, 2026.</p>'))]), crumb=("resellers/index.html", "All sellers"))
+cara = CH[0][1]
+page("resellers/index.html", "Who sells AI to the government", "".join([
+    tiles(tile("Through a reseller or integrator", f"{1 - ob(CH[2][1]) / tot:.0%}", "of the money committed"), tile("Carahsoft's share", f"{ob(cara) / tot:.0%}", f"on {len(cara)} of {len(contracts)} contracts"),
+          tile("Resellers and integrators", len({c["seller"] for c in contracts if c["channel"] != "Direct"})), tile("Only one offer", f"{one} of {len(contracts)}", f"{many} had more, {unk} not recorded")),
+    f'<div class="callout"><strong>These totals are not what AI companies earned.</strong> Contract records show what agencies agreed to pay the seller. They do not show how much reaches OpenAI, Anthropic or Microsoft. A GSA official said reseller markups often amount to 5% to 7% {cite("reseller-review")}.</div>',
+    section("time", "How agencies buy", "", '<div class="card-grid single">', chart("Money committed, by type of seller", "Running total by month. December 2026 is partial.", months, [(n, cum(cs), k, None) for n, cs, k in CH]), "</div>"),
+    section("matrix", "Which sellers carry which products?", "Money committed. Select a seller for its contracts.", card(table([("Seller", "")] + [(v.replace("Microsoft ", "").replace(" / Vertex AI", ""), "num") for v in withc] + [("Total", "num"), ("Contracts", "num")],
+        [[slink(s_)] + [nz(ob(x), len(x)) for v in withc for x in [[c for c in cs if c["vendor"] == v]]] + [m_(ob(cs)), str(len(cs))] for s_ in sellers for cs in [of(lambda c: c["seller"] == s_)]])
+        + '<p class="note">Contracts naming several vendors count in the total only. &ldquo;OpenAI&rdquo;, &ldquo;Anthropic&rdquo; and &ldquo;Perplexity&rdquo; as sellers mean the agency bought directly.</p>')),
+    section("carahsoft", "What should you know about Carahsoft?", "", card('<ul class="notes">'
+        f'<li><strong>It is the largest seller we found.</strong> {ob([c for c in cara if c["vendor"] == "OpenAI"]) / summ["OpenAI"]["obligated"]:.0%} of OpenAI money goes through it, or {ob([c for c in cara if c["vendor"] == "OpenAI" and not c["inferred"]]) / summ["OpenAI"]["named"]:.0%} without one $4M Treasury order that does not name OpenAI. For Anthropic it is {ob([c for c in cara if c["vendor"] == "Anthropic"]) / summ["Anthropic"]["obligated"]:.0%}, because Health and Human Services bought directly.</li>'
+        f'<li><strong>AI is a small part of its business.</strong> It received {short(federal["Carahsoft"][2026])} in federal contracts of all kinds in fiscal 2026, up from {short(federal["Carahsoft"][2025])} the year before.</li>'
+        + "".join(f"<li>{n[1]} {cite(*n[2])}</li>" for n in SELLER_NOTES if n[0] == "Carahsoft") + "</ul>")),
+    section("competition", "How many sellers competed?", "Offers received, as recorded on each contract.", card(table([("Type of seller", ""), ("One offer", "num"), ("Two or more", "num"), ("Not recorded", "num"), ("Money on one-offer contracts", "num")],
+        [[h(n), *map(str, offer(cs)), m_(ob([c for c in cs if c["offers"] == 1]))] for n, cs, _ in CH])
+        + '<p class="note">One offer can mean that only one company is allowed to sell the product. Many of these orders are labeled &ldquo;full and open competition&rdquo;. Orders under a GSA schedule carry that label by rule, so it does not show that several sellers bid.</p>')),
+    section("size", "How big are these sellers?", "All federal contracts in fiscal 2026, not only AI. Large sellers with little AI here may be selling Copilot inside Microsoft licenses that do not name it.", card(table([("Seller", ""), ("All federal contracts, fiscal 2026", "num"), ("AI we found, all years", "num"), ("Products", "")],
+        [[slink(s_), fed(s_), m_(ob(cs)), h(", ".join(dict.fromkeys(v.replace(" / Vertex AI", "") for c in cs for v in c["vendors"])))] for s_ in sorted(sellers, key=lambda s: -federal[s][2026]) if federal[s_][2026] > 1e7 for cs in [of(lambda c: c["seller"] == s_)]]))),
+    section("policy", "Is this changing?", "", card('<ul class="notes">'
+        f'<li>GSA wants to buy directly from technology makers and make resellers partners or subcontractors {cite("reseller-flip")}.</li>'
+        f'<li>Nearly all of its discount deals were still signed through resellers as of January 2026, because most makers have no GSA contract of their own {cite("reseller-markups")}.</li>'
+        f'<li>GSA has asked resellers to explain their markups, and may add controls on high ones {cite("gsa-markups")}.</li></ul>'))]),
+    "Agencies usually buy AI from a reseller, not from the company that makes it.")
 
 keep = set()
 for p, t in pages.items():

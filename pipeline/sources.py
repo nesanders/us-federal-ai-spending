@@ -42,6 +42,13 @@ SOURCES = {
     "pentagon-200m": ("Nextgov/FCW", "Pentagon awards multiple companies $200M contracts for AI tools", "2025-07-14", NG + "acquisition/2025/07/pentagon-awards-multiple-companies-200m-contracts-ai-tools/406698/", ""),
     "copilot-gov-price": ("Secureframe", "Microsoft 365 Copilot GCC Add-on Pricing", "", "https://secureframe.com/marketplace/microsoft/m365-copilot-gcc-sub-add-on", ""),
     "copilot-price": ("Microsoft", "Microsoft Copilot Plans and Pricing - Enterprise", "", "https://www.microsoft.com/en-us/copilot/pricing/enterprise", ""),
+    "carahsoft-raid": ("Nextgov/FCW", "FBI’s Carahsoft raid comes amid allegations of price-fixing", "2024-09-25", NG + "acquisition/2024/09/fbis-carahsoft-raid-comes-amid-allegations-price-fixing/399820/", ""),
+    "carahsoft-raid-2": ("FedScoop", "Headquarters of government IT contractor Carahsoft raided by FBI", "2024-09-24", FS + "carahsoft-gov-it-contractor-raided-by-fbi/", ""),
+    "reseller-review": ("Nextgov/FCW", "GSA expands contract reviews to resellers", "2025-06-04", NG + "acquisition/2025/06/gsa-expands-contract-reviews-resellers/405773/", ""),
+    "reseller-flip": ("FedScoop", "GSA plans to ‘flip’ the role of tech resellers with OneGov strategy", "2025-06-18", FS + "gsa-plans-to-flip-the-role-of-tech-resellers-with-onegov-strategy/", ""),
+    "reseller-markups": ("Nextgov/FCW", "GSA wants answers from resellers about markups and equipment maker relationships", "2026-01-22", NG + "acquisition/2026/01/gsa-wants-answers-resellers-about-markups-and-equipment-maker-relationships/410859/", ""),
+    "gsa-markups": ("GSA", "GSA Seeks Industry Ideas to Enhance Reseller Market Oversight and Value", "2026-01-22", GSA + "gsa-seeks-industry-ideas-to-enhance-reseller-market-oversight-and-value-01222026", "gsa_res"),
+    "protest": ("Nextgov/FCW", "Protest hits GSA’s $1-a-year agreements with OpenAI and Anthropic", "2025-08-22", NG + "acquisition/2025/08/protest-hits-gsas-1-year-agreements-openai-and-anthropic/407615/", ""),
     "aws-models": ("Amazon", "Amazon Bedrock models get FedRAMP High and DoD IL-4/5 approval in AWS GovCloud (US)", "2025-05-23", "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-bedrock-models-fedramp-high-dod-il-4-5-govcloud/", ""),
     "chatgpt-guide": ("Carahsoft", "OpenAI Government Solution Offer purchase guide (PDF)", "", "https://static.carahsoft.com/concrete/files/4817/7619/8131/Purchase_Guide_One_Pager_OpenAI_-_FINAL.pdf", ""),
     "fr-openai": ("FedRAMP", "Marketplace listing: ChatGPT Enterprise and API Platform", "2026-12-23", "https://www.fedramp.gov/marketplace/products/FR2533155773/", "fr_openai"),
@@ -82,4 +89,12 @@ NOTES = [
     (AN, None, [], [], "On August 27, 2026 a federal judge ruled that the February directive and one of the Pentagon's two designations were unlawful retaliation.", ["ban-ruling"]),
     (GO, DOT, [], [], "Transportation chose Google Workspace under a five-year, $89 million contract. It is not in our totals because no record we found for it names Gemini.", ["onegov-review"]),
     (OA, TRE, ["2099AC26F00014"], [], "Carahsoft, the seller here, lists &ldquo;Advanced Model Unit&rdquo; packs as an add-on to ChatGPT Enterprise, under the code CHATGPTAMU.", ["chatgpt-guide"]),
+]
+# (seller name, text, source keys). Shown on the seller's page.
+SELLER_NOTES = [
+    ("Carahsoft", "FedScoop reports that Carahsoft is the exclusive reseller of Claude for Government.", ["cftc"]),
+    ("Carahsoft", "GSA signed its $1 ChatGPT and Claude deals through Carahsoft, not with OpenAI or Anthropic directly. A competitor, Ask Sage, protested.", ["protest"]),
+    ("Carahsoft", "The FBI searched Carahsoft's headquarters in September 2024. The company said the search was part of an investigation into a company it had done business with in the past.", ["carahsoft-raid", "carahsoft-raid-2"]),
+    ("Carahsoft", "Separately, the Justice Department has been examining in a civil case whether Carahsoft conspired with others to rig bids and inflate prices. Carahsoft said it was cooperating. It is not known whether the search was related, and we found no charges or outcome.", ["carahsoft-raid"]),
+    ("Ask Sage", "Ask Sage sells its own platform, which gives access to several AI models. It protested GSA's $1 deals for ChatGPT and Claude in August 2025.", ["protest"]),
 ]
